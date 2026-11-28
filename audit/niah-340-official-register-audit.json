@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T19:10:17.601Z",
+  "audited_at": "2026-11-28T19:16:27.429Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 4101,
-  "unique_archive_reference_count": 4101,
+  "archive_record_count": 4201,
+  "unique_archive_reference_count": 4201,
   "counts": {
-    "MATCHED": 4101
+    "MATCHED": 4201
   },
   "all_records_matched": true,
   "results": [
@@ -41018,6 +41018,1006 @@
       "archive_id": "DUB-BLD-3604",
       "archive_name": "34 Henry Street — shop/retail outlet (NIAH 50011205)",
       "registration_number": "50011205",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3605",
+      "archive_name": "4 Moore Street — shop/retail outlet (NIAH 50011207)",
+      "registration_number": "50011207",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3606",
+      "archive_name": "3 Moore Street — shop/retail outlet (NIAH 50011208)",
+      "registration_number": "50011208",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3607",
+      "archive_name": "12 Buckingham Street Lower — house (NIAH 50011209)",
+      "registration_number": "50011209",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3608",
+      "archive_name": "39 Dorset Street Upper — house (NIAH 50011210)",
+      "registration_number": "50011210",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3609",
+      "archive_name": "38 Dorset Street Upper — house (NIAH 50011211)",
+      "registration_number": "50011211",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3610",
+      "archive_name": "80 Dorset Street Upper — house (NIAH 50011212)",
+      "registration_number": "50011212",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3611",
+      "archive_name": "106 Capel Street — library/archive (NIAH 50011217)",
+      "registration_number": "50011217",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3612",
+      "archive_name": "26 Parliament Street — house (NIAH 50020006)",
+      "registration_number": "50020006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3613",
+      "archive_name": "31 Parliament Street — house (NIAH 50020012)",
+      "registration_number": "50020012",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3614",
+      "archive_name": "10 Parliament Street — house (NIAH 50020025)",
+      "registration_number": "50020025",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3615",
+      "archive_name": "02-May Wellington Quay — print works (NIAH 50020033)",
+      "registration_number": "50020033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3616",
+      "archive_name": "13 Wellington Quay — house (NIAH 50020039)",
+      "registration_number": "50020039",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3617",
+      "archive_name": "33-34 Essex Street East — house (NIAH 50020055)",
+      "registration_number": "50020055",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3618",
+      "archive_name": "13 Eustace Street — house (NIAH 50020069)",
+      "registration_number": "50020069",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3619",
+      "archive_name": "11 Eustace Street — house (NIAH 50020072)",
+      "registration_number": "50020072",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3620",
+      "archive_name": "20 Sycamore Street — store/warehouse (NIAH 50020081)",
+      "registration_number": "50020081",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3621",
+      "archive_name": "18 Eustace Street — house (NIAH 50020107)",
+      "registration_number": "50020107",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3622",
+      "archive_name": "8A Crow Street — store/warehouse (NIAH 50020136)",
+      "registration_number": "50020136",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3623",
+      "archive_name": "5-5A Fownes Street Upper — house (NIAH 50020148)",
+      "registration_number": "50020148",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3624",
+      "archive_name": "3-3A Fownes Street Upper — house (NIAH 50020150)",
+      "registration_number": "50020150",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3625",
+      "archive_name": "46-47 Dame Street — office (NIAH 50020153)",
+      "registration_number": "50020153",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3626",
+      "archive_name": "11 Fownes Street Upper — house (NIAH 50020168)",
+      "registration_number": "50020168",
+      "status": "MATCHED",
+      "official_name": "Caf� Irie / Lucy�s Vintage Basement / Lucy�s Lounge",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3627",
+      "archive_name": "09-Nov Crown Alley — laundry (NIAH 50020173)",
+      "registration_number": "50020173",
+      "status": "MATCHED",
+      "official_name": "The Bad Ass Caf�",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3628",
+      "archive_name": "14-14A Crown Alley — house (NIAH 50020174)",
+      "registration_number": "50020174",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3629",
+      "archive_name": "7 Cope Street — house (NIAH 50020183)",
+      "registration_number": "50020183",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3630",
+      "archive_name": "12 Anglesea Street — house (NIAH 50020189)",
+      "registration_number": "50020189",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3631",
+      "archive_name": "10 Anglesea Street — house (NIAH 50020191)",
+      "registration_number": "50020191",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3632",
+      "archive_name": "08-Sep Anglesea Street — office (NIAH 50020192)",
+      "registration_number": "50020192",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3633",
+      "archive_name": "9 College Green — office (NIAH 50020197)",
+      "registration_number": "50020197",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3634",
+      "archive_name": "6 Aston Quay — shop/retail outlet (NIAH 50020203)",
+      "registration_number": "50020203",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3635",
+      "archive_name": "Aston Quay — post box (NIAH 50020214)",
+      "registration_number": "50020214",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3636",
+      "archive_name": "29 Anglesea Street — house (NIAH 50020234)",
+      "registration_number": "50020234",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3637",
+      "archive_name": "30 Anglesea Street — house (NIAH 50020235)",
+      "registration_number": "50020235",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3638",
+      "archive_name": "31-34 Trinity College — house (NIAH 50020236)",
+      "registration_number": "50020236",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3639",
+      "archive_name": "05-Jun Foster Place — house (NIAH 50020239)",
+      "registration_number": "50020239",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3640",
+      "archive_name": "03-Apr Foster Place — clubhouse (NIAH 50020240)",
+      "registration_number": "50020240",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3641",
+      "archive_name": "02-Apr College Green — clubhouse (NIAH 50020241)",
+      "registration_number": "50020241",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3642",
+      "archive_name": "Burgh Quay — quay/wharf (NIAH 50020256)",
+      "registration_number": "50020256",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0374",
+      "archive_name": "George's Quay — harbour/dock/port (NIAH 50020257)",
+      "registration_number": "50020257",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3643",
+      "archive_name": "26 Westmoreland Street — house (NIAH 50020260)",
+      "registration_number": "50020260",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3644",
+      "archive_name": "Aug-16 D�Olier Street — house (NIAH 50020265)",
+      "registration_number": "50020265",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3645",
+      "archive_name": "30 Fleet Street — house (NIAH 50020270)",
+      "registration_number": "50020270",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3646",
+      "archive_name": "29 Fleet Street — house (NIAH 50020271)",
+      "registration_number": "50020271",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3647",
+      "archive_name": "3 Burgh Quay — house (NIAH 50020279)",
+      "registration_number": "50020279",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3648",
+      "archive_name": "9 Hawkins Street — office (NIAH 50020283)",
+      "registration_number": "50020283",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3649",
+      "archive_name": "03-Apr Hawkins Street — house (NIAH 50020288)",
+      "registration_number": "50020288",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3650",
+      "archive_name": "8 Burgh Quay — house (NIAH 50020295)",
+      "registration_number": "50020295",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3651",
+      "archive_name": "32 Pearse Street — house (NIAH 50020328)",
+      "registration_number": "50020328",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3652",
+      "archive_name": "33 Pearse Street — house (NIAH 50020329)",
+      "registration_number": "50020329",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3653",
+      "archive_name": "36 Pearse Street — house (NIAH 50020332)",
+      "registration_number": "50020332",
+      "status": "MATCHED",
+      "official_name": "O�Neill�s Town House",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3654",
+      "archive_name": "37 Pearse Street — public house (NIAH 50020333)",
+      "registration_number": "50020333",
+      "status": "MATCHED",
+      "official_name": "O�Neill's Pub",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3655",
+      "archive_name": "9 City Quay — presbytery/parochial/curate's house (NIAH 50020337)",
+      "registration_number": "50020337",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3656",
+      "archive_name": "44 Townsend Street — public house (NIAH 50020343)",
+      "registration_number": "50020343",
+      "status": "MATCHED",
+      "official_name": "Ned�s of Townsend Street",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3657",
+      "archive_name": "1 Mark Street — building misc (NIAH 50020346)",
+      "registration_number": "50020346",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3658",
+      "archive_name": "42A Pearse Street — house (NIAH 50020354)",
+      "registration_number": "50020354",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3659",
+      "archive_name": "43 Pearse Street — house (NIAH 50020355)",
+      "registration_number": "50020355",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3660",
+      "archive_name": "43A Pearse Street — house (NIAH 50020356)",
+      "registration_number": "50020356",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3661",
+      "archive_name": "Pearse Street — bank/financial institution (NIAH 50020357)",
+      "registration_number": "50020357",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3662",
+      "archive_name": "30 Lombard Street — house (NIAH 50020358)",
+      "registration_number": "50020358",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3663",
+      "archive_name": "17 Lombard Street East — house (NIAH 50020362)",
+      "registration_number": "50020362",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3664",
+      "archive_name": "7 Lombard Street East — house (NIAH 50020363)",
+      "registration_number": "50020363",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3665",
+      "archive_name": "46 Pearse Street — house (NIAH 50020370)",
+      "registration_number": "50020370",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3666",
+      "archive_name": "201 Pearse Street — house (NIAH 50020396)",
+      "registration_number": "50020396",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3667",
+      "archive_name": "199 Pearse Street — house (NIAH 50020398)",
+      "registration_number": "50020398",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3668",
+      "archive_name": "194 Pearse Street — house (NIAH 50020399)",
+      "registration_number": "50020399",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3669",
+      "archive_name": "193 Pearse Street — house (NIAH 50020400)",
+      "registration_number": "50020400",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3670",
+      "archive_name": "190 Pearse Street — house (NIAH 50020403)",
+      "registration_number": "50020403",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3671",
+      "archive_name": "188-189 Pearse Street — house (NIAH 50020404)",
+      "registration_number": "50020404",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3672",
+      "archive_name": "187 Pearse Street — house (NIAH 50020405)",
+      "registration_number": "50020405",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3673",
+      "archive_name": "186 Pearse Street — house (NIAH 50020406)",
+      "registration_number": "50020406",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3674",
+      "archive_name": "185 Pearse Street — house (NIAH 50020407)",
+      "registration_number": "50020407",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3675",
+      "archive_name": "184 Pearse Street — house (NIAH 50020408)",
+      "registration_number": "50020408",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3676",
+      "archive_name": "183 Pearse Street — house (NIAH 50020409)",
+      "registration_number": "50020409",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3677",
+      "archive_name": "1 South Leinster Street — house (NIAH 50020421)",
+      "registration_number": "50020421",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3678",
+      "archive_name": "2 South Leinster Street — house (NIAH 50020422)",
+      "registration_number": "50020422",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3679",
+      "archive_name": "15 Westland Row — house (NIAH 50020431)",
+      "registration_number": "50020431",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3680",
+      "archive_name": "27 Westland Row — house (NIAH 50020443)",
+      "registration_number": "50020443",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3681",
+      "archive_name": "28 Westland Row — house (NIAH 50020444)",
+      "registration_number": "50020444",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3682",
+      "archive_name": "29 Westland Row — house (NIAH 50020445)",
+      "registration_number": "50020445",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3683",
+      "archive_name": "30 Westland Row — house (NIAH 50020446)",
+      "registration_number": "50020446",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3684",
+      "archive_name": "1 Clare Street — office (NIAH 50020453)",
+      "registration_number": "50020453",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3685",
+      "archive_name": "3 Clare Street — house (NIAH 50020454)",
+      "registration_number": "50020454",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3686",
+      "archive_name": "4 Clare Street — house (NIAH 50020455)",
+      "registration_number": "50020455",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3687",
+      "archive_name": "5 Clare Street — house (NIAH 50020456)",
+      "registration_number": "50020456",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3688",
+      "archive_name": "6 Clare Street — house (NIAH 50020457)",
+      "registration_number": "50020457",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3689",
+      "archive_name": "8 Clare Street — house (NIAH 50020459)",
+      "registration_number": "50020459",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3690",
+      "archive_name": "9 Clare Street — house (NIAH 50020460)",
+      "registration_number": "50020460",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3691",
+      "archive_name": "10 Clare Street — house (NIAH 50020461)",
+      "registration_number": "50020461",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3692",
+      "archive_name": "11 Clare Street — house (NIAH 50020462)",
+      "registration_number": "50020462",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3693",
+      "archive_name": "12 Clare Street — house (NIAH 50020463)",
+      "registration_number": "50020463",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0375",
+      "archive_name": "19-20 Creighton Street — mill (wind) (NIAH 50020475)",
+      "registration_number": "50020475",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3694",
+      "archive_name": "Hibernian Road — chimney (NIAH 50020490)",
+      "registration_number": "50020490",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3695",
+      "archive_name": "10-Dec Hanover Quay — store/warehouse (NIAH 50020495)",
+      "registration_number": "50020495",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3696",
+      "archive_name": "26 Fishamble Street — house (NIAH 50020500)",
+      "registration_number": "50020500",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3697",
+      "archive_name": "20 Fishamble Street — theatre/opera house/concert hall (NIAH 50020501)",
+      "registration_number": "50020501",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3698",
+      "archive_name": "7 Lower Exchange Street — presbytery/parochial/curate's house (NIAH 50020505)",
+      "registration_number": "50020505",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3699",
+      "archive_name": "2 Clare Street — house (NIAH 50020515)",
+      "registration_number": "50020515",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3700",
+      "archive_name": "7 D�Olier Street — house (NIAH 50020530)",
+      "registration_number": "50020530",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3701",
+      "archive_name": "6 D�Olier Street — house (NIAH 50020531)",
+      "registration_number": "50020531",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3702",
+      "archive_name": "Kilbarrack Road — post box (NIAH 50030001)",
+      "registration_number": "50030001",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

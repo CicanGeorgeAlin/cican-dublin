@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T21:49:33.433Z",
+  "audited_at": "2026-11-28T23:50:23.797Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 5301,
-  "unique_archive_reference_count": 5301,
+  "archive_record_count": 5401,
+  "unique_archive_reference_count": 5401,
   "counts": {
-    "MATCHED": 5301
+    "MATCHED": 5401
   },
   "all_records_matched": true,
   "results": [
@@ -53018,6 +53018,1006 @@
       "archive_id": "DUB-BLD-4721",
       "archive_name": "5 Mount Street Lower — house (NIAH 50100521)",
       "registration_number": "50100521",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4722",
+      "archive_name": "South Circular Road — store/warehouse (NIAH 50080021)",
+      "registration_number": "50080021",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4723",
+      "archive_name": "Saint Stephen's Green — fountain (NIAH 50100267)",
+      "registration_number": "50100267",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4724",
+      "archive_name": "6 Mount Street Lower — house (NIAH 50100522)",
+      "registration_number": "50100522",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4725",
+      "archive_name": "Stephen's Place — house (NIAH 50100525)",
+      "registration_number": "50100525",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4726",
+      "archive_name": "15 Mount Street Lower — house (NIAH 50100526)",
+      "registration_number": "50100526",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4727",
+      "archive_name": "16 Mount Street Lower — house (NIAH 50100527)",
+      "registration_number": "50100527",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4728",
+      "archive_name": "18 Mount Street Lower — house (NIAH 50100529)",
+      "registration_number": "50100529",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4729",
+      "archive_name": "19-21 Mount Street Lower — house (NIAH 50100530)",
+      "registration_number": "50100530",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4730",
+      "archive_name": "31 Mount Street Lower — house (NIAH 50100533)",
+      "registration_number": "50100533",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4731",
+      "archive_name": "1 Mount Street Upper — house (NIAH 50100537)",
+      "registration_number": "50100537",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4732",
+      "archive_name": "2 Mount Street Upper — house (NIAH 50100538)",
+      "registration_number": "50100538",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4733",
+      "archive_name": "3 Mount Street Upper — house (NIAH 50100539)",
+      "registration_number": "50100539",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4734",
+      "archive_name": "4 Mount Street Upper — house (NIAH 50100540)",
+      "registration_number": "50100540",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4735",
+      "archive_name": "5 Mount Street Upper — house (NIAH 50100541)",
+      "registration_number": "50100541",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4736",
+      "archive_name": "6 Mount Street Upper — house (NIAH 50100542)",
+      "registration_number": "50100542",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4737",
+      "archive_name": "7 Mount Street Upper — house (NIAH 50100543)",
+      "registration_number": "50100543",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4738",
+      "archive_name": "8 Mount Street Upper — house (NIAH 50100544)",
+      "registration_number": "50100544",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4739",
+      "archive_name": "9 Mount Street Upper — house (NIAH 50100545)",
+      "registration_number": "50100545",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4740",
+      "archive_name": "10 Mount Street Upper — house (NIAH 50100546)",
+      "registration_number": "50100546",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4741",
+      "archive_name": "11 Mount Street Upper — house (NIAH 50100547)",
+      "registration_number": "50100547",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4742",
+      "archive_name": "12 Mount Street Upper — house (NIAH 50100548)",
+      "registration_number": "50100548",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4743",
+      "archive_name": "13 Mount Street Upper — house (NIAH 50100549)",
+      "registration_number": "50100549",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4744",
+      "archive_name": "14 Mount Street Upper — house (NIAH 50100550)",
+      "registration_number": "50100550",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4745",
+      "archive_name": "15 Mount Street Upper — house (NIAH 50100551)",
+      "registration_number": "50100551",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4746",
+      "archive_name": "16 Mount Street Upper — house (NIAH 50100552)",
+      "registration_number": "50100552",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4747",
+      "archive_name": "17 Mount Street Upper — house (NIAH 50100553)",
+      "registration_number": "50100553",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4748",
+      "archive_name": "18 Mount Street Upper — house (NIAH 50100554)",
+      "registration_number": "50100554",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4749",
+      "archive_name": "19 Mount Street Upper — house (NIAH 50100555)",
+      "registration_number": "50100555",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4750",
+      "archive_name": "20 Mount Street Upper — house (NIAH 50100556)",
+      "registration_number": "50100556",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4751",
+      "archive_name": "21 Mount Street Upper — house (NIAH 50100557)",
+      "registration_number": "50100557",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4752",
+      "archive_name": "22 Mount Street Upper — house (NIAH 50100558)",
+      "registration_number": "50100558",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4753",
+      "archive_name": "23 Mount Street Upper — house (NIAH 50100559)",
+      "registration_number": "50100559",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4754",
+      "archive_name": "24 Mount Street Upper — house (NIAH 50100560)",
+      "registration_number": "50100560",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4755",
+      "archive_name": "25 Mount Street Upper — house (NIAH 50100561)",
+      "registration_number": "50100561",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4756",
+      "archive_name": "26 Mount Street Upper — house (NIAH 50100562)",
+      "registration_number": "50100562",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4757",
+      "archive_name": "27 Mount Street Upper — house (NIAH 50100563)",
+      "registration_number": "50100563",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4758",
+      "archive_name": "28 Mount Street Upper — house (NIAH 50100564)",
+      "registration_number": "50100564",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4759",
+      "archive_name": "29 Mount Street Upper — house (NIAH 50100565)",
+      "registration_number": "50100565",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4760",
+      "archive_name": "30 Mount Street Upper — house (NIAH 50100566)",
+      "registration_number": "50100566",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4761",
+      "archive_name": "31 Mount Street Upper — house (NIAH 50100567)",
+      "registration_number": "50100567",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4762",
+      "archive_name": "32 Mount Street Upper — house (NIAH 50100568)",
+      "registration_number": "50100568",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4763",
+      "archive_name": "1 Mount Street Crescent — house (NIAH 50100569)",
+      "registration_number": "50100569",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4764",
+      "archive_name": "2 Mount Street Crescent — house (NIAH 50100570)",
+      "registration_number": "50100570",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4765",
+      "archive_name": "3 Mount Street Crescent — house (NIAH 50100571)",
+      "registration_number": "50100571",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4766",
+      "archive_name": "4 Mount Street Crescent — house (NIAH 50100572)",
+      "registration_number": "50100572",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4767",
+      "archive_name": "5 Mount Street Crescent — house (NIAH 50100573)",
+      "registration_number": "50100573",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4768",
+      "archive_name": "6 Mount Street Crescent — house (NIAH 50100574)",
+      "registration_number": "50100574",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4769",
+      "archive_name": "7 Mount Street Crescent — house (NIAH 50100575)",
+      "registration_number": "50100575",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4770",
+      "archive_name": "8 Mount Street Crescent — house (NIAH 50100576)",
+      "registration_number": "50100576",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4771",
+      "archive_name": "9 Mount Street Crescent — house (NIAH 50100577)",
+      "registration_number": "50100577",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4772",
+      "archive_name": "10 Mount Street Crescent — house (NIAH 50100578)",
+      "registration_number": "50100578",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4773",
+      "archive_name": "6 Warrington Place — house (NIAH 50100580)",
+      "registration_number": "50100580",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4774",
+      "archive_name": "7 Warrington Place — house (NIAH 50100581)",
+      "registration_number": "50100581",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4775",
+      "archive_name": "8 Warrington Place — house (NIAH 50100582)",
+      "registration_number": "50100582",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4776",
+      "archive_name": "9 Warrington Place — house (NIAH 50100583)",
+      "registration_number": "50100583",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4777",
+      "archive_name": "10 Warrington Place — house (NIAH 50100584)",
+      "registration_number": "50100584",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4778",
+      "archive_name": "13 Warrington Place — house (NIAH 50100586)",
+      "registration_number": "50100586",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4779",
+      "archive_name": "14 Warrington Place — house (NIAH 50100587)",
+      "registration_number": "50100587",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4780",
+      "archive_name": "15 Warrington Place — house (NIAH 50100588)",
+      "registration_number": "50100588",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4781",
+      "archive_name": "16 Warrington Place — house (NIAH 50100589)",
+      "registration_number": "50100589",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4782",
+      "archive_name": "17 Warrington Place — house (NIAH 50100590)",
+      "registration_number": "50100590",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4783",
+      "archive_name": "18 Warrington Place — house (NIAH 50100591)",
+      "registration_number": "50100591",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4784",
+      "archive_name": "19 Warrington Place — house (NIAH 50100592)",
+      "registration_number": "50100592",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4785",
+      "archive_name": "Fitzwilliam Street Lower — post box (NIAH 50100596)",
+      "registration_number": "50100596",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4786",
+      "archive_name": "54 Mount Street Upper — house (NIAH 50100607)",
+      "registration_number": "50100607",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4787",
+      "archive_name": "53 Mount Street Upper — house (NIAH 50100608)",
+      "registration_number": "50100608",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4788",
+      "archive_name": "51 Mount Street Upper — house (NIAH 50100610)",
+      "registration_number": "50100610",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4789",
+      "archive_name": "50 Mount Street Upper — house (NIAH 50100611)",
+      "registration_number": "50100611",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4790",
+      "archive_name": "49 Mount Street Upper — house (NIAH 50100612)",
+      "registration_number": "50100612",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4791",
+      "archive_name": "48 Mount Street Upper — house (NIAH 50100613)",
+      "registration_number": "50100613",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4792",
+      "archive_name": "47 Mount Street Upper — house (NIAH 50100614)",
+      "registration_number": "50100614",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4793",
+      "archive_name": "46 Mount Street Upper — house (NIAH 50100615)",
+      "registration_number": "50100615",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4794",
+      "archive_name": "45 Mount Street Upper — house (NIAH 50100616)",
+      "registration_number": "50100616",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4795",
+      "archive_name": "44 Mount Street Upper — house (NIAH 50100617)",
+      "registration_number": "50100617",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4796",
+      "archive_name": "43 Mount Street Upper — house (NIAH 50100618)",
+      "registration_number": "50100618",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4797",
+      "archive_name": "42 Mount Street Upper — house (NIAH 50100619)",
+      "registration_number": "50100619",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4798",
+      "archive_name": "41 Mount Street Upper — house (NIAH 50100620)",
+      "registration_number": "50100620",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4799",
+      "archive_name": "40 Mount Street Upper — house (NIAH 50100621)",
+      "registration_number": "50100621",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4800",
+      "archive_name": "39 Mount Street Upper — house (NIAH 50100622)",
+      "registration_number": "50100622",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4801",
+      "archive_name": "38 Mount Street Upper — house (NIAH 50100623)",
+      "registration_number": "50100623",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4802",
+      "archive_name": "37 Mount Street Upper — house (NIAH 50100624)",
+      "registration_number": "50100624",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4803",
+      "archive_name": "36 Mount Street Upper — house (NIAH 50100625)",
+      "registration_number": "50100625",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4804",
+      "archive_name": "35 Mount Street Upper — house (NIAH 50100626)",
+      "registration_number": "50100626",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4805",
+      "archive_name": "34 Mount Street Upper — house (NIAH 50100627)",
+      "registration_number": "50100627",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4806",
+      "archive_name": "12 Fitzwilliam Street Lower — house (NIAH 50100629)",
+      "registration_number": "50100629",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4807",
+      "archive_name": "43-44 Baggot Street Lower — house (NIAH 50100630)",
+      "registration_number": "50100630",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4808",
+      "archive_name": "47-48 Baggot Street Lower — house (NIAH 50100633)",
+      "registration_number": "50100633",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4809",
+      "archive_name": "60 Baggot Street Lower — house (NIAH 50100638)",
+      "registration_number": "50100638",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4810",
+      "archive_name": "61 Baggot Street Lower — house (NIAH 50100639)",
+      "registration_number": "50100639",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4811",
+      "archive_name": "62 Baggot Street Lower — house (NIAH 50100640)",
+      "registration_number": "50100640",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4812",
+      "archive_name": "63 Baggot Street Lower — house (NIAH 50100641)",
+      "registration_number": "50100641",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4813",
+      "archive_name": "1 Herbert Street — house (NIAH 50100644)",
+      "registration_number": "50100644",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4814",
+      "archive_name": "2 Herbert Street — house (NIAH 50100645)",
+      "registration_number": "50100645",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4815",
+      "archive_name": "3 Herbert Street — house (NIAH 50100646)",
+      "registration_number": "50100646",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4816",
+      "archive_name": "4 Herbert Street — house (NIAH 50100647)",
+      "registration_number": "50100647",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4817",
+      "archive_name": "6 Herbert Street — house (NIAH 50100649)",
+      "registration_number": "50100649",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4818",
+      "archive_name": "7 Herbert Street — house (NIAH 50100650)",
+      "registration_number": "50100650",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4819",
+      "archive_name": "8 Herbert Street — house (NIAH 50100651)",
+      "registration_number": "50100651",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4820",
+      "archive_name": "9 Herbert Street — house (NIAH 50100652)",
+      "registration_number": "50100652",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4821",
+      "archive_name": "10 Herbert Street — house (NIAH 50100653)",
+      "registration_number": "50100653",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

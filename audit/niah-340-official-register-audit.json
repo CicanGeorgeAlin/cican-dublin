@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T21:26:13.397Z",
+  "audited_at": "2026-11-28T21:45:08.050Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 5101,
-  "unique_archive_reference_count": 5101,
+  "archive_record_count": 5201,
+  "unique_archive_reference_count": 5201,
   "counts": {
-    "MATCHED": 5101
+    "MATCHED": 5201
   },
   "all_records_matched": true,
   "results": [
@@ -51018,6 +51018,1006 @@
       "archive_id": "DUB-BLD-4525",
       "archive_name": "18 Clare Street — house (NIAH 50100210)",
       "registration_number": "50100210",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4526",
+      "archive_name": "South Circular Road — outbuilding (NIAH 50080019)",
+      "registration_number": "50080019",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4527",
+      "archive_name": "Main Street — vent pipe (NIAH 11213028)",
+      "registration_number": "11213028",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4528",
+      "archive_name": "Cork Street — hospital/infirmary (NIAH 50080734)",
+      "registration_number": "50080734",
+      "status": "MATCHED",
+      "official_name": "Br� Chaoimh�n",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4529",
+      "archive_name": "15-16 Clare Street — house (NIAH 50100212)",
+      "registration_number": "50100212",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4530",
+      "archive_name": "95 Merrion Square — house (NIAH 50100213)",
+      "registration_number": "50100213",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4531",
+      "archive_name": "Kildare Street — post box (NIAH 50100223)",
+      "registration_number": "50100223",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4532",
+      "archive_name": "94 Merrion Square — house (NIAH 50100226)",
+      "registration_number": "50100226",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4533",
+      "archive_name": "93 Merrion Square — house (NIAH 50100227)",
+      "registration_number": "50100227",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4534",
+      "archive_name": "92 Merrion Square — house (NIAH 50100228)",
+      "registration_number": "50100228",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4535",
+      "archive_name": "91 Merrion Square — house (NIAH 50100229)",
+      "registration_number": "50100229",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4536",
+      "archive_name": "90 Merrion Square — house (NIAH 50100230)",
+      "registration_number": "50100230",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4537",
+      "archive_name": "89 Merrion Square — house (NIAH 50100231)",
+      "registration_number": "50100231",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4538",
+      "archive_name": "32 Saint Stephen's Green — house (NIAH 50100244)",
+      "registration_number": "50100244",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4539",
+      "archive_name": "33 Saint Stephen's Green — house (NIAH 50100245)",
+      "registration_number": "50100245",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4540",
+      "archive_name": "34 Saint Stephen's Green — house (NIAH 50100246)",
+      "registration_number": "50100246",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4541",
+      "archive_name": "6 Merrion Row — house (NIAH 50100249)",
+      "registration_number": "50100249",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4542",
+      "archive_name": "5 Merrion Row — house (NIAH 50100250)",
+      "registration_number": "50100250",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4543",
+      "archive_name": "Leinster Lane — house (NIAH 50100251)",
+      "registration_number": "50100251",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4544",
+      "archive_name": "14 Merrion Street Upper — house (NIAH 50100252)",
+      "registration_number": "50100252",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4545",
+      "archive_name": "15 Merrion Street Upper — house (NIAH 50100253)",
+      "registration_number": "50100253",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4546",
+      "archive_name": "16 Merrion Street Upper — house (NIAH 50100254)",
+      "registration_number": "50100254",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4547",
+      "archive_name": "1 Merrion Row — house (NIAH 50100255)",
+      "registration_number": "50100255",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4548",
+      "archive_name": "17 Merrion Street Upper — house (NIAH 50100256)",
+      "registration_number": "50100256",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4549",
+      "archive_name": "Saint Stephen's Green — trough (NIAH 50100258)",
+      "registration_number": "50100258",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4550",
+      "archive_name": "11 Merrion Row — house (NIAH 50100281)",
+      "registration_number": "50100281",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4551",
+      "archive_name": "16 Merrion Row — house (NIAH 50100284)",
+      "registration_number": "50100284",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4552",
+      "archive_name": "17 Merrion Row — office (NIAH 50100285)",
+      "registration_number": "50100285",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4553",
+      "archive_name": "18 Merrion Row — house (NIAH 50100286)",
+      "registration_number": "50100286",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4554",
+      "archive_name": "24 Ely Place — house (NIAH 50100287)",
+      "registration_number": "50100287",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4555",
+      "archive_name": "41 Saint Stephen's Green — house (NIAH 50100288)",
+      "registration_number": "50100288",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4556",
+      "archive_name": "42 Saint Stephen's Green — house (NIAH 50100289)",
+      "registration_number": "50100289",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4557",
+      "archive_name": "43 Saint Stephen's Green — house (NIAH 50100290)",
+      "registration_number": "50100290",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4558",
+      "archive_name": "19 Ely Place — house (NIAH 50100291)",
+      "registration_number": "50100291",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4559",
+      "archive_name": "20 Ely Place — house (NIAH 50100292)",
+      "registration_number": "50100292",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4560",
+      "archive_name": "21 Ely Place — house (NIAH 50100293)",
+      "registration_number": "50100293",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4561",
+      "archive_name": "22 Ely Place — house (NIAH 50100294)",
+      "registration_number": "50100294",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4562",
+      "archive_name": "23 Ely Place — house (NIAH 50100295)",
+      "registration_number": "50100295",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4563",
+      "archive_name": "17 Hume Street — house (NIAH 50100296)",
+      "registration_number": "50100296",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4564",
+      "archive_name": "16 Hume Street — house (NIAH 50100297)",
+      "registration_number": "50100297",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4565",
+      "archive_name": "15 Hume Street — house (NIAH 50100298)",
+      "registration_number": "50100298",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4566",
+      "archive_name": "14 Hume Street — house (NIAH 50100299)",
+      "registration_number": "50100299",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4567",
+      "archive_name": "13 Hume Street — house (NIAH 50100300)",
+      "registration_number": "50100300",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4568",
+      "archive_name": "12 Hume Street — house (NIAH 50100301)",
+      "registration_number": "50100301",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4569",
+      "archive_name": "11 Hume Street — house (NIAH 50100302)",
+      "registration_number": "50100302",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4570",
+      "archive_name": "10 Hume Street — house (NIAH 50100303)",
+      "registration_number": "50100303",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4571",
+      "archive_name": "9 Hume Street — house (NIAH 50100304)",
+      "registration_number": "50100304",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4572",
+      "archive_name": "36 Fenian Street — house (NIAH 50100306)",
+      "registration_number": "50100306",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4573",
+      "archive_name": "37 Fenian Street — house (NIAH 50100307)",
+      "registration_number": "50100307",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4574",
+      "archive_name": "38 Fenian Street — house (NIAH 50100308)",
+      "registration_number": "50100308",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0422",
+      "archive_name": "Sandwith Street Upper — bridge (NIAH 50100314)",
+      "registration_number": "50100314",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0423",
+      "archive_name": "Erne Street Upper — bridge (NIAH 50100321)",
+      "registration_number": "50100321",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4575",
+      "archive_name": "Sandwith Street Upper — garage (NIAH 50100323)",
+      "registration_number": "50100323",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0424",
+      "archive_name": "Brunswick Place — bridge (NIAH 50100327)",
+      "registration_number": "50100327",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0425",
+      "archive_name": "Macken Street — bridge (NIAH 50100329)",
+      "registration_number": "50100329",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4576",
+      "archive_name": "23-25 Fenian Street — house (NIAH 50100339)",
+      "registration_number": "50100339",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4577",
+      "archive_name": "47-48 Hogan Place — public house (NIAH 50100343)",
+      "registration_number": "50100343",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4578",
+      "archive_name": "1 Holles Street — house (NIAH 50100346)",
+      "registration_number": "50100346",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4579",
+      "archive_name": "2 Merrion Square — house (NIAH 50100349)",
+      "registration_number": "50100349",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4580",
+      "archive_name": "3 Merrion Square — house (NIAH 50100350)",
+      "registration_number": "50100350",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4581",
+      "archive_name": "4 Merrion Square — house (NIAH 50100351)",
+      "registration_number": "50100351",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4582",
+      "archive_name": "6 Merrion Square — house (NIAH 50100353)",
+      "registration_number": "50100353",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4583",
+      "archive_name": "7 Merrion Square — house (NIAH 50100354)",
+      "registration_number": "50100354",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4584",
+      "archive_name": "8 Merrion Square — house (NIAH 50100355)",
+      "registration_number": "50100355",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4585",
+      "archive_name": "9 Merrion Square — house (NIAH 50100356)",
+      "registration_number": "50100356",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4586",
+      "archive_name": "10 Merrion Square — house (NIAH 50100357)",
+      "registration_number": "50100357",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4587",
+      "archive_name": "11 Merrion Square — house (NIAH 50100358)",
+      "registration_number": "50100358",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4588",
+      "archive_name": "12 Merrion Square — house (NIAH 50100359)",
+      "registration_number": "50100359",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4589",
+      "archive_name": "13 Merrion Square — house (NIAH 50100360)",
+      "registration_number": "50100360",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4590",
+      "archive_name": "14 Merrion Square — house (NIAH 50100361)",
+      "registration_number": "50100361",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4591",
+      "archive_name": "15 Merrion Square — house (NIAH 50100362)",
+      "registration_number": "50100362",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4592",
+      "archive_name": "16 Merrion Square — house (NIAH 50100363)",
+      "registration_number": "50100363",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4593",
+      "archive_name": "17 Merrion Square — house (NIAH 50100364)",
+      "registration_number": "50100364",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4594",
+      "archive_name": "18 Merrion Square — house (NIAH 50100365)",
+      "registration_number": "50100365",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4595",
+      "archive_name": "19 Merrion Square — house (NIAH 50100366)",
+      "registration_number": "50100366",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4596",
+      "archive_name": "20 Merrion Square — house (NIAH 50100367)",
+      "registration_number": "50100367",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4597",
+      "archive_name": "21 Merrion Square — house (NIAH 50100368)",
+      "registration_number": "50100368",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4598",
+      "archive_name": "22 Merrion Square — house (NIAH 50100369)",
+      "registration_number": "50100369",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4599",
+      "archive_name": "23 Merrion Square — house (NIAH 50100370)",
+      "registration_number": "50100370",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4600",
+      "archive_name": "24 St. Joseph's Young Priests Society — house (NIAH 50100371)",
+      "registration_number": "50100371",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4601",
+      "archive_name": "25 Merrion Square — house (NIAH 50100372)",
+      "registration_number": "50100372",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4602",
+      "archive_name": "26 Merrion Square — house (NIAH 50100373)",
+      "registration_number": "50100373",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4603",
+      "archive_name": "27 Merrion Square — house (NIAH 50100374)",
+      "registration_number": "50100374",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4604",
+      "archive_name": "28 Merrion Square — house (NIAH 50100375)",
+      "registration_number": "50100375",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4605",
+      "archive_name": "29 Merrion Square — house (NIAH 50100376)",
+      "registration_number": "50100376",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4606",
+      "archive_name": "30 Merrion Square — house (NIAH 50100377)",
+      "registration_number": "50100377",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4607",
+      "archive_name": "31 Merrion Square — house (NIAH 50100378)",
+      "registration_number": "50100378",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4608",
+      "archive_name": "45-46 Hogan Place — public house (NIAH 50100380)",
+      "registration_number": "50100380",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4609",
+      "archive_name": "58 Mount Street Lower — house (NIAH 50100384)",
+      "registration_number": "50100384",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4610",
+      "archive_name": "59 Mount Street Lower — house (NIAH 50100385)",
+      "registration_number": "50100385",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4611",
+      "archive_name": "60 Mount Street Lower — house (NIAH 50100386)",
+      "registration_number": "50100386",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4612",
+      "archive_name": "61 Mount Street Lower — house (NIAH 50100387)",
+      "registration_number": "50100387",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4613",
+      "archive_name": "62 Mount Street Lower — house (NIAH 50100388)",
+      "registration_number": "50100388",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4614",
+      "archive_name": "63 Mount Street Lower — house (NIAH 50100389)",
+      "registration_number": "50100389",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4615",
+      "archive_name": "64 Mount Street Lower — house (NIAH 50100390)",
+      "registration_number": "50100390",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4616",
+      "archive_name": "Lower Grand Canal Street — hospital/infirmary (NIAH 50100395)",
+      "registration_number": "50100395",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4617",
+      "archive_name": "Merrion Square — electricity substation (NIAH 50100396)",
+      "registration_number": "50100396",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4618",
+      "archive_name": "87 Merrion Square — house (NIAH 50100401)",
+      "registration_number": "50100401",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4619",
+      "archive_name": "86 Merrion Square — house (NIAH 50100402)",
+      "registration_number": "50100402",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4620",
+      "archive_name": "85 Merrion Square — house (NIAH 50100403)",
+      "registration_number": "50100403",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4621",
+      "archive_name": "83 Merrion Square — house (NIAH 50100405)",
+      "registration_number": "50100405",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

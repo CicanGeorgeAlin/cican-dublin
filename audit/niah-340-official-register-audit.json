@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T19:26:12.966Z",
+  "audited_at": "2026-11-28T19:29:06.299Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 4401,
-  "unique_archive_reference_count": 4401,
+  "archive_record_count": 4501,
+  "unique_archive_reference_count": 4501,
   "counts": {
-    "MATCHED": 4401
+    "MATCHED": 4501
   },
   "all_records_matched": true,
   "results": [
@@ -44018,6 +44018,1006 @@
       "archive_id": "DUB-INF-0408",
       "archive_name": "Blackhorse Avenue — bridge (NIAH 50060149)",
       "registration_number": "50060149",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3854",
+      "archive_name": "Marlborough Street — college (NIAH 50010223)",
+      "registration_number": "50010223",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0409",
+      "archive_name": "GARRISTOWN — mill (wind) (NIAH 11313005)",
+      "registration_number": "11313005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3855",
+      "archive_name": "Main Street — school (NIAH 11211008)",
+      "registration_number": "11211008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3856",
+      "archive_name": "Bull Wall — building misc (NIAH 50030055)",
+      "registration_number": "50030055",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3857",
+      "archive_name": "GRALLAGH — post box (NIAH 11314009)",
+      "registration_number": "11314009",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3858",
+      "archive_name": "Main Street — hotel (NIAH 11213017)",
+      "registration_number": "11213017",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0121",
+      "archive_name": "Mount Prospect Avenue — gates/railings/walls (NIAH 50030094)",
+      "registration_number": "50030094",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3859",
+      "archive_name": "Oldtown — presbytery/parochial/curate's house (NIAH 11320013)",
+      "registration_number": "11320013",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3860",
+      "archive_name": "Saggart — house (NIAH 11213035)",
+      "registration_number": "11213035",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3861",
+      "archive_name": "Hollybrook Park — house (NIAH 50030282)",
+      "registration_number": "50030282",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3862",
+      "archive_name": "Sandy Road — house (NIAH 11324018)",
+      "registration_number": "11324018",
+      "status": "MATCHED",
+      "official_name": "Tig�n",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3863",
+      "archive_name": "GLASSAMUCKY — farm house (NIAH 11220018)",
+      "registration_number": "11220018",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3864",
+      "archive_name": "58-62 Quarry Road — cinema (NIAH 50060178)",
+      "registration_number": "50060178",
+      "status": "MATCHED",
+      "official_name": "Jack Pott�s Bingo",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0410",
+      "archive_name": "Main Street — water pump (NIAH 11329009)",
+      "registration_number": "11329009",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3865",
+      "archive_name": "PIPERSTOWN — house (NIAH 11225008)",
+      "registration_number": "11225008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3866",
+      "archive_name": "73 Cabra Road — house (NIAH 50060190)",
+      "registration_number": "50060190",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0076",
+      "archive_name": "KILLEEK — graveyard/cemetery (NIAH 11342010)",
+      "registration_number": "11342010",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3867",
+      "archive_name": "CASTLEKELLY — farm house (NIAH 11225014)",
+      "registration_number": "11225014",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3868",
+      "archive_name": "71 Cabra Road — house (NIAH 50060191)",
+      "registration_number": "50060191",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3869",
+      "archive_name": "Main Street — post box (NIAH 11344037)",
+      "registration_number": "11344037",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3870",
+      "archive_name": "69 Cabra Road — house (NIAH 50060192)",
+      "registration_number": "50060192",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3871",
+      "archive_name": "Old Street — lamp standard (NIAH 11344042)",
+      "registration_number": "11344042",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3872",
+      "archive_name": "67 Cabra Road — house (NIAH 50060193)",
+      "registration_number": "50060193",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0077",
+      "archive_name": "Kinsaley — graveyard/cemetery (NIAH 11350033)",
+      "registration_number": "11350033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3873",
+      "archive_name": "65 Cabra Road — house (NIAH 50060194)",
+      "registration_number": "50060194",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3874",
+      "archive_name": "Porterstown Road — worker's house (NIAH 11361005)",
+      "registration_number": "11361005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3875",
+      "archive_name": "63 Cabra Road — house (NIAH 50060195)",
+      "registration_number": "50060195",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3876",
+      "archive_name": "Castleknock Road — gate lodge (NIAH 11362048)",
+      "registration_number": "11362048",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3877",
+      "archive_name": "51 Cabra Road — house (NIAH 50060201)",
+      "registration_number": "50060201",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3878",
+      "archive_name": "CASTLEKNOCK (WITHOUT PHOENIX PARK) — post box (NIAH 11362053)",
+      "registration_number": "11362053",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3879",
+      "archive_name": "49 Cabra Road — house (NIAH 50060202)",
+      "registration_number": "50060202",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3880",
+      "archive_name": "Carrickbrack Road — post box (NIAH 11366011)",
+      "registration_number": "11366011",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3881",
+      "archive_name": "47 Cabra Road — house (NIAH 50060203)",
+      "registration_number": "50060203",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3882",
+      "archive_name": "45 Cabra Road — house (NIAH 50060204)",
+      "registration_number": "50060204",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3883",
+      "archive_name": "43 Cabra Road — house (NIAH 50060205)",
+      "registration_number": "50060205",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3884",
+      "archive_name": "41 Cabra Road — house (NIAH 50060206)",
+      "registration_number": "50060206",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3885",
+      "archive_name": "39 Cabra Road — house (NIAH 50060207)",
+      "registration_number": "50060207",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3886",
+      "archive_name": "37 Cabra Road — house (NIAH 50060208)",
+      "registration_number": "50060208",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3887",
+      "archive_name": "35 Cabra Road — house (NIAH 50060209)",
+      "registration_number": "50060209",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3888",
+      "archive_name": "33 Cabra Road — house (NIAH 50060210)",
+      "registration_number": "50060210",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3889",
+      "archive_name": "31 Cabra Road — house (NIAH 50060211)",
+      "registration_number": "50060211",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3890",
+      "archive_name": "29 Cabra Road — house (NIAH 50060212)",
+      "registration_number": "50060212",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3891",
+      "archive_name": "27 Cabra Road — house (NIAH 50060213)",
+      "registration_number": "50060213",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3892",
+      "archive_name": "25 Cabra Road — house (NIAH 50060214)",
+      "registration_number": "50060214",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3893",
+      "archive_name": "23 Cabra Road — house (NIAH 50060215)",
+      "registration_number": "50060215",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3894",
+      "archive_name": "21 Cabra Road — house (NIAH 50060216)",
+      "registration_number": "50060216",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3895",
+      "archive_name": "19 Cabra Road — house (NIAH 50060217)",
+      "registration_number": "50060217",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3896",
+      "archive_name": "17 Cabra Road — house (NIAH 50060218)",
+      "registration_number": "50060218",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3897",
+      "archive_name": "15 Cabra Road — house (NIAH 50060219)",
+      "registration_number": "50060219",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3898",
+      "archive_name": "11 Cabra Road — house (NIAH 50060221)",
+      "registration_number": "50060221",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3899",
+      "archive_name": "9 Cabra Road — house (NIAH 50060222)",
+      "registration_number": "50060222",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3900",
+      "archive_name": "7 Cabra Road — house (NIAH 50060223)",
+      "registration_number": "50060223",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3901",
+      "archive_name": "5 Cabra Road — house (NIAH 50060224)",
+      "registration_number": "50060224",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3902",
+      "archive_name": "1 Cabra Road — house (NIAH 50060227)",
+      "registration_number": "50060227",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3903",
+      "archive_name": "Saint Peter's Road — school (NIAH 50060228)",
+      "registration_number": "50060228",
+      "status": "MATCHED",
+      "official_name": "Saint Peter�s National Schools",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3904",
+      "archive_name": "160-161 Phibsborough Road — shop/retail outlet (NIAH 50060230)",
+      "registration_number": "50060230",
+      "status": "MATCHED",
+      "official_name": "John Doyle�s, Sir Arthur Conan Doyle�s",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3905",
+      "archive_name": "379 North Circular Road — school (NIAH 50060232)",
+      "registration_number": "50060232",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3906",
+      "archive_name": "29 Martin's Row — house (NIAH 50060234)",
+      "registration_number": "50060234",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3907",
+      "archive_name": "18 Martin's Row — house (NIAH 50060237)",
+      "registration_number": "50060237",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3908",
+      "archive_name": "Martin's Row — garda station/constabulary barracks (NIAH 50060238)",
+      "registration_number": "50060238",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3909",
+      "archive_name": "48 Cabra Road — house (NIAH 50060242)",
+      "registration_number": "50060242",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3910",
+      "archive_name": "46 Cabra Road — house (NIAH 50060243)",
+      "registration_number": "50060243",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3911",
+      "archive_name": "44 Cabra Road — house (NIAH 50060244)",
+      "registration_number": "50060244",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3912",
+      "archive_name": "40 Cabra Road — house (NIAH 50060245)",
+      "registration_number": "50060245",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3913",
+      "archive_name": "38 Cabra Road — house (NIAH 50060246)",
+      "registration_number": "50060246",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3914",
+      "archive_name": "36 Cabra Road — house (NIAH 50060247)",
+      "registration_number": "50060247",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3915",
+      "archive_name": "34 Cabra Road — house (NIAH 50060248)",
+      "registration_number": "50060248",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3916",
+      "archive_name": "32 Cabra Road — house (NIAH 50060249)",
+      "registration_number": "50060249",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3917",
+      "archive_name": "30 Cabra Road — house (NIAH 50060250)",
+      "registration_number": "50060250",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3918",
+      "archive_name": "28 Cabra Road — house (NIAH 50060251)",
+      "registration_number": "50060251",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3919",
+      "archive_name": "26 Cabra Road — house (NIAH 50060252)",
+      "registration_number": "50060252",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3920",
+      "archive_name": "24 Cabra Road — house (NIAH 50060253)",
+      "registration_number": "50060253",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0411",
+      "archive_name": "Cabra Road — bridge (NIAH 50060254)",
+      "registration_number": "50060254",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3921",
+      "archive_name": "18 Cabra Road — house (NIAH 50060255)",
+      "registration_number": "50060255",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3922",
+      "archive_name": "16 Cabra Road — house (NIAH 50060256)",
+      "registration_number": "50060256",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3923",
+      "archive_name": "14 Cabra Road — house (NIAH 50060257)",
+      "registration_number": "50060257",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3924",
+      "archive_name": "12 Cabra Road — house (NIAH 50060258)",
+      "registration_number": "50060258",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3925",
+      "archive_name": "10 Cabra Road — house (NIAH 50060259)",
+      "registration_number": "50060259",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3926",
+      "archive_name": "Cabra Road — presbytery/parochial/curate's house (NIAH 50060262)",
+      "registration_number": "50060262",
+      "status": "MATCHED",
+      "official_name": "Saint Peter�s Presbytery",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3927",
+      "archive_name": "North Circular Road — church/chapel (NIAH 50060263)",
+      "registration_number": "50060263",
+      "status": "MATCHED",
+      "official_name": "Saint Peter�s Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3928",
+      "archive_name": "182 Phibsborough Road — shop/retail outlet (NIAH 50060265)",
+      "registration_number": "50060265",
+      "status": "MATCHED",
+      "official_name": "Fad� Antiques",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3929",
+      "archive_name": "188 Phibsborough Road — house (NIAH 50060266)",
+      "registration_number": "50060266",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0078",
+      "archive_name": "North Circular Road — monument (NIAH 50060267)",
+      "registration_number": "50060267",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3930",
+      "archive_name": "5 Sarsfield Street — house (NIAH 50060269)",
+      "registration_number": "50060269",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3931",
+      "archive_name": "21 Berkeley Road — house (NIAH 50060272)",
+      "registration_number": "50060272",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3932",
+      "archive_name": "20 Berkeley Road — house (NIAH 50060273)",
+      "registration_number": "50060273",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3933",
+      "archive_name": "424 North Circular Road — house (NIAH 50060281)",
+      "registration_number": "50060281",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3934",
+      "archive_name": "426 North Circular Road — house (NIAH 50060282)",
+      "registration_number": "50060282",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3935",
+      "archive_name": "12 Synnott Place — house (NIAH 50060283)",
+      "registration_number": "50060283",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3936",
+      "archive_name": "11 Synnott Place — house (NIAH 50060284)",
+      "registration_number": "50060284",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3937",
+      "archive_name": "10 Synnott Place — house (NIAH 50060285)",
+      "registration_number": "50060285",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3938",
+      "archive_name": "9 Synnott Place — house (NIAH 50060286)",
+      "registration_number": "50060286",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3939",
+      "archive_name": "8 Synnott Place — house (NIAH 50060287)",
+      "registration_number": "50060287",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3940",
+      "archive_name": "7 Synnott Place — house (NIAH 50060288)",
+      "registration_number": "50060288",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3941",
+      "archive_name": "6 Synnott Place — house (NIAH 50060289)",
+      "registration_number": "50060289",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3942",
+      "archive_name": "5 Synnott Place — house (NIAH 50060290)",
+      "registration_number": "50060290",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3943",
+      "archive_name": "4 Synnott Place — house (NIAH 50060291)",
+      "registration_number": "50060291",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3944",
+      "archive_name": "3 Synnott Place — house (NIAH 50060292)",
+      "registration_number": "50060292",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3945",
+      "archive_name": "34 Main Street — house (NIAH 50060308)",
+      "registration_number": "50060308",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3946",
+      "archive_name": "27 Main Street — house (NIAH 50060315)",
+      "registration_number": "50060315",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

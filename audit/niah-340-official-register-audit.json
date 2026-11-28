@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T19:05:44.701Z",
+  "audited_at": "2026-11-28T19:10:17.601Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 4001,
-  "unique_archive_reference_count": 4001,
+  "archive_record_count": 4101,
+  "unique_archive_reference_count": 4101,
   "counts": {
-    "MATCHED": 4001
+    "MATCHED": 4101
   },
   "all_records_matched": true,
   "results": [
@@ -40018,6 +40018,1006 @@
       "archive_id": "DUB-BLD-3504",
       "archive_name": "24 Mountjoy Square East — house (NIAH 50011046)",
       "registration_number": "50011046",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3505",
+      "archive_name": "23 Mountjoy Square East — house (NIAH 50011047)",
+      "registration_number": "50011047",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3506",
+      "archive_name": "22 Mountjoy Square East — house (NIAH 50011048)",
+      "registration_number": "50011048",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3507",
+      "archive_name": "21 Mountjoy Square East — house (NIAH 50011049)",
+      "registration_number": "50011049",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3508",
+      "archive_name": "20 Mountjoy Square East — house (NIAH 50011050)",
+      "registration_number": "50011050",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3509",
+      "archive_name": "19 Mountjoy Square East — house (NIAH 50011051)",
+      "registration_number": "50011051",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3510",
+      "archive_name": "34 Fitzgibbon Street — house (NIAH 50011052)",
+      "registration_number": "50011052",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3511",
+      "archive_name": "510 North Circular Road — house (NIAH 50011053)",
+      "registration_number": "50011053",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3512",
+      "archive_name": "508 North Circular Road — house (NIAH 50011054)",
+      "registration_number": "50011054",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3513",
+      "archive_name": "506 North Circular Road — house (NIAH 50011055)",
+      "registration_number": "50011055",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3514",
+      "archive_name": "504 North Circular Road — house (NIAH 50011056)",
+      "registration_number": "50011056",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3515",
+      "archive_name": "500 North Circular Road — house (NIAH 50011058)",
+      "registration_number": "50011058",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3516",
+      "archive_name": "498 North Circular Road — house (NIAH 50011059)",
+      "registration_number": "50011059",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3517",
+      "archive_name": "496 North Circular Road — house (NIAH 50011060)",
+      "registration_number": "50011060",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3518",
+      "archive_name": "494 North Circular Road — house (NIAH 50011061)",
+      "registration_number": "50011061",
+      "status": "MATCHED",
+      "official_name": "An Ch�ad Ch�im",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3519",
+      "archive_name": "25-26 Portland Street North — building misc (NIAH 50011063)",
+      "registration_number": "50011063",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3520",
+      "archive_name": "539 North Circular Road — house (NIAH 50011064)",
+      "registration_number": "50011064",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3521",
+      "archive_name": "541 North Circular Road — house (NIAH 50011065)",
+      "registration_number": "50011065",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3522",
+      "archive_name": "557 North Circular Road — house (NIAH 50011066)",
+      "registration_number": "50011066",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3523",
+      "archive_name": "559 North Circular Road — house (NIAH 50011067)",
+      "registration_number": "50011067",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3524",
+      "archive_name": "561 North Circular Road — house (NIAH 50011068)",
+      "registration_number": "50011068",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3525",
+      "archive_name": "565 North Circular Road — house (NIAH 50011070)",
+      "registration_number": "50011070",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3526",
+      "archive_name": "567 North Circular Road — house (NIAH 50011071)",
+      "registration_number": "50011071",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3527",
+      "archive_name": "569 North Circular Road — house (NIAH 50011072)",
+      "registration_number": "50011072",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3528",
+      "archive_name": "573 North Circular Road — house (NIAH 50011074)",
+      "registration_number": "50011074",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3529",
+      "archive_name": "603 North Circular Road — house (NIAH 50011081)",
+      "registration_number": "50011081",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3530",
+      "archive_name": "605 North Circular Road — house (NIAH 50011082)",
+      "registration_number": "50011082",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3531",
+      "archive_name": "607 North Circular Road — house (NIAH 50011083)",
+      "registration_number": "50011083",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3532",
+      "archive_name": "609 North Circular Road — house (NIAH 50011084)",
+      "registration_number": "50011084",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3533",
+      "archive_name": "611 North Circular Road — house (NIAH 50011085)",
+      "registration_number": "50011085",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3534",
+      "archive_name": "615 North Circular Road — house (NIAH 50011087)",
+      "registration_number": "50011087",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3535",
+      "archive_name": "617 North Circular Road — house (NIAH 50011088)",
+      "registration_number": "50011088",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3536",
+      "archive_name": "621 North Circular Road — house (NIAH 50011090)",
+      "registration_number": "50011090",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3537",
+      "archive_name": "623 North Circular Road — house (NIAH 50011091)",
+      "registration_number": "50011091",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3538",
+      "archive_name": "625 North Circular Road — house (NIAH 50011092)",
+      "registration_number": "50011092",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3539",
+      "archive_name": "20 Charles Street Great — house (NIAH 50011094)",
+      "registration_number": "50011094",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3540",
+      "archive_name": "21 Charles Street Great — house (NIAH 50011095)",
+      "registration_number": "50011095",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3541",
+      "archive_name": "22 Charles Street Great — house (NIAH 50011096)",
+      "registration_number": "50011096",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3542",
+      "archive_name": "23 Charles Street Great — house (NIAH 50011097)",
+      "registration_number": "50011097",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3543",
+      "archive_name": "24 Charles Street Great — house (NIAH 50011098)",
+      "registration_number": "50011098",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3544",
+      "archive_name": "25 Charles Street Great — house (NIAH 50011099)",
+      "registration_number": "50011099",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3545",
+      "archive_name": "26 Charles Street Great — house (NIAH 50011100)",
+      "registration_number": "50011100",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3546",
+      "archive_name": "27 Charles Street Great — house (NIAH 50011101)",
+      "registration_number": "50011101",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3547",
+      "archive_name": "28 Charles Street Great — house (NIAH 50011102)",
+      "registration_number": "50011102",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3548",
+      "archive_name": "29 Charles Street Great — house (NIAH 50011103)",
+      "registration_number": "50011103",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3549",
+      "archive_name": "30 Charles Street Great — house (NIAH 50011104)",
+      "registration_number": "50011104",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3550",
+      "archive_name": "31 Charles Street Great — house (NIAH 50011105)",
+      "registration_number": "50011105",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3551",
+      "archive_name": "32 Charles Street Great — house (NIAH 50011106)",
+      "registration_number": "50011106",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3552",
+      "archive_name": "33 Charles Street Great — house (NIAH 50011107)",
+      "registration_number": "50011107",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3553",
+      "archive_name": "560 North Circular Road — house (NIAH 50011108)",
+      "registration_number": "50011108",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3554",
+      "archive_name": "562 North Circular Road — house (NIAH 50011109)",
+      "registration_number": "50011109",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3555",
+      "archive_name": "564 North Circular Road — house (NIAH 50011110)",
+      "registration_number": "50011110",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3556",
+      "archive_name": "566 North Circular Road — house (NIAH 50011111)",
+      "registration_number": "50011111",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3557",
+      "archive_name": "568 North Circular Road — house (NIAH 50011112)",
+      "registration_number": "50011112",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3558",
+      "archive_name": "570 North Circular Road — house (NIAH 50011113)",
+      "registration_number": "50011113",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3559",
+      "archive_name": "572 North Circular Road — house (NIAH 50011114)",
+      "registration_number": "50011114",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3560",
+      "archive_name": "574 North Circular Road — house (NIAH 50011115)",
+      "registration_number": "50011115",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3561",
+      "archive_name": "576 North Circular Road — house (NIAH 50011116)",
+      "registration_number": "50011116",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3562",
+      "archive_name": "578 North Circular Road — house (NIAH 50011117)",
+      "registration_number": "50011117",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3563",
+      "archive_name": "19 Summer Street North — house (NIAH 50011118)",
+      "registration_number": "50011118",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3564",
+      "archive_name": "41 Summerhill Parade — house (NIAH 50011119)",
+      "registration_number": "50011119",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3565",
+      "archive_name": "40 Summerhill Parade — house (NIAH 50011120)",
+      "registration_number": "50011120",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3566",
+      "archive_name": "39 Summerhill Parade — house (NIAH 50011121)",
+      "registration_number": "50011121",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3567",
+      "archive_name": "38 Summerhill Parade — house (NIAH 50011122)",
+      "registration_number": "50011122",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3568",
+      "archive_name": "37 Summerhill Parade — house (NIAH 50011123)",
+      "registration_number": "50011123",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3569",
+      "archive_name": "36 Summerhill Parade — house (NIAH 50011124)",
+      "registration_number": "50011124",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3570",
+      "archive_name": "35 Summerhill Parade — house (NIAH 50011125)",
+      "registration_number": "50011125",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3571",
+      "archive_name": "34 Summerhill Parade — house (NIAH 50011126)",
+      "registration_number": "50011126",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3572",
+      "archive_name": "33 Summerhill Parade — house (NIAH 50011127)",
+      "registration_number": "50011127",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3573",
+      "archive_name": "32 Summerhill Parade — house (NIAH 50011128)",
+      "registration_number": "50011128",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3574",
+      "archive_name": "31 Summerhill Parade — house (NIAH 50011129)",
+      "registration_number": "50011129",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3575",
+      "archive_name": "30 Summerhill Parade — house (NIAH 50011130)",
+      "registration_number": "50011130",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3576",
+      "archive_name": "29 Summerhill Parade — house (NIAH 50011131)",
+      "registration_number": "50011131",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3577",
+      "archive_name": "28 Summerhill Parade — house (NIAH 50011132)",
+      "registration_number": "50011132",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3578",
+      "archive_name": "27 Summerhill Parade — house (NIAH 50011133)",
+      "registration_number": "50011133",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3579",
+      "archive_name": "26 Summerhill Parade — house (NIAH 50011134)",
+      "registration_number": "50011134",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3580",
+      "archive_name": "Portland Row — convent/nunnery (NIAH 50011137)",
+      "registration_number": "50011137",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3581",
+      "archive_name": "67 Summerhill — house (NIAH 50011139)",
+      "registration_number": "50011139",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3582",
+      "archive_name": "8 Buckingham Street Upper — house (NIAH 50011142)",
+      "registration_number": "50011142",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3583",
+      "archive_name": "9 Buckingham Street Upper — house (NIAH 50011143)",
+      "registration_number": "50011143",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3584",
+      "archive_name": "39 Mountjoy Square South — house (NIAH 50011145)",
+      "registration_number": "50011145",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3585",
+      "archive_name": "14 Buckingham Street Lower — house (NIAH 50011153)",
+      "registration_number": "50011153",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3586",
+      "archive_name": "13 Buckingham Street Lower — house (NIAH 50011154)",
+      "registration_number": "50011154",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3587",
+      "archive_name": "8 Buckingham Street Lower — house (NIAH 50011156)",
+      "registration_number": "50011156",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3588",
+      "archive_name": "7 Buckingham Street Lower — house (NIAH 50011157)",
+      "registration_number": "50011157",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3589",
+      "archive_name": "6 Buckingham Street Lower — house (NIAH 50011158)",
+      "registration_number": "50011158",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3590",
+      "archive_name": "5 Buckingham Street Lower — house (NIAH 50011159)",
+      "registration_number": "50011159",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3591",
+      "archive_name": "4 Buckingham Street Lower — house (NIAH 50011160)",
+      "registration_number": "50011160",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3592",
+      "archive_name": "1 Buckingham Street Lower — house (NIAH 50011163)",
+      "registration_number": "50011163",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3593",
+      "archive_name": "Alexandra Road — electricity substation (NIAH 50011171)",
+      "registration_number": "50011171",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3594",
+      "archive_name": "58 Mary Street — house (NIAH 50011180)",
+      "registration_number": "50011180",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3595",
+      "archive_name": "Castleforbes Road — electricity substation (NIAH 50011185)",
+      "registration_number": "50011185",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3596",
+      "archive_name": "27 Sherrard Street Upper — house (NIAH 50011192)",
+      "registration_number": "50011192",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3597",
+      "archive_name": "28 Sherrard Street Upper — house (NIAH 50011193)",
+      "registration_number": "50011193",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3598",
+      "archive_name": "105-6 Marlborough Street — house (NIAH 50011197)",
+      "registration_number": "50011197",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3599",
+      "archive_name": "111 Abbey Street Middle — print works (NIAH 50011199)",
+      "registration_number": "50011199",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3600",
+      "archive_name": "15 Buckingham Street Lower — house (NIAH 50011201)",
+      "registration_number": "50011201",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3601",
+      "archive_name": "16 Buckingham Street Lower — house (NIAH 50011202)",
+      "registration_number": "50011202",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3602",
+      "archive_name": "17 Buckingham Street Lower — house (NIAH 50011203)",
+      "registration_number": "50011203",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3603",
+      "archive_name": "35 Henry Street — shop/retail outlet (NIAH 50011204)",
+      "registration_number": "50011204",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3604",
+      "archive_name": "34 Henry Street — shop/retail outlet (NIAH 50011205)",
+      "registration_number": "50011205",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

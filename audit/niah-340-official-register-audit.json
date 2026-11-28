@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T19:02:00.709Z",
+  "audited_at": "2026-11-28T19:05:44.701Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 3901,
-  "unique_archive_reference_count": 3901,
+  "archive_record_count": 4001,
+  "unique_archive_reference_count": 4001,
   "counts": {
-    "MATCHED": 3901
+    "MATCHED": 4001
   },
   "all_records_matched": true,
   "results": [
@@ -39018,6 +39018,1006 @@
       "archive_id": "DUB-BLD-3404",
       "archive_name": "2 Frederick Street North — house (NIAH 50010909)",
       "registration_number": "50010909",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3405",
+      "archive_name": "19 Parnell Square North — house (NIAH 50010912)",
+      "registration_number": "50010912",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3406",
+      "archive_name": "21 Parnell Square North — house (NIAH 50010914)",
+      "registration_number": "50010914",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3407",
+      "archive_name": "23 Parnell Square North — house (NIAH 50010916)",
+      "registration_number": "50010916",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3408",
+      "archive_name": "24 Parnell Square North — house (NIAH 50010917)",
+      "registration_number": "50010917",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3409",
+      "archive_name": "25 Parnell Square North — house (NIAH 50010918)",
+      "registration_number": "50010918",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3410",
+      "archive_name": "26 Parnell Square North — house (NIAH 50010919)",
+      "registration_number": "50010919",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3411",
+      "archive_name": "27 Parnell Square North — house (NIAH 50010920)",
+      "registration_number": "50010920",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3412",
+      "archive_name": "28 Parnell Square North — house (NIAH 50010921)",
+      "registration_number": "50010921",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3413",
+      "archive_name": "1 Gardiner Row — house (NIAH 50010922)",
+      "registration_number": "50010922",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3414",
+      "archive_name": "1A Gardiner Row — house (NIAH 50010923)",
+      "registration_number": "50010923",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3415",
+      "archive_name": "2 Gardiner Row — house (NIAH 50010924)",
+      "registration_number": "50010924",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3416",
+      "archive_name": "3 Gardiner Row — house (NIAH 50010925)",
+      "registration_number": "50010925",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3417",
+      "archive_name": "5 Gardiner Row — house (NIAH 50010926)",
+      "registration_number": "50010926",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3418",
+      "archive_name": "6 Gardiner Row — house (NIAH 50010927)",
+      "registration_number": "50010927",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3419",
+      "archive_name": "7 Gardiner Row — house (NIAH 50010928)",
+      "registration_number": "50010928",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3420",
+      "archive_name": "1 Denmark Street Great — house (NIAH 50010929)",
+      "registration_number": "50010929",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3421",
+      "archive_name": "3 Denmark Street Great — house (NIAH 50010930)",
+      "registration_number": "50010930",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3422",
+      "archive_name": "4 Gardiner Row — house (NIAH 50010931)",
+      "registration_number": "50010931",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3423",
+      "archive_name": "2 Denmark Street Great — house (NIAH 50010933)",
+      "registration_number": "50010933",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3424",
+      "archive_name": "35 Gardiner Place — house (NIAH 50010934)",
+      "registration_number": "50010934",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3425",
+      "archive_name": "34 Gardiner Place — house (NIAH 50010935)",
+      "registration_number": "50010935",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3426",
+      "archive_name": "33 Gardiner Place — house (NIAH 50010936)",
+      "registration_number": "50010936",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3427",
+      "archive_name": "31 Gardiner Place — house (NIAH 50010938)",
+      "registration_number": "50010938",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3428",
+      "archive_name": "30 Gardiner Place — house (NIAH 50010939)",
+      "registration_number": "50010939",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3429",
+      "archive_name": "29 Gardiner Place — house (NIAH 50010940)",
+      "registration_number": "50010940",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3430",
+      "archive_name": "28 Gardiner Place — house (NIAH 50010941)",
+      "registration_number": "50010941",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3431",
+      "archive_name": "27 Gardiner Place — house (NIAH 50010942)",
+      "registration_number": "50010942",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3432",
+      "archive_name": "25 Gardiner Place — house (NIAH 50010944)",
+      "registration_number": "50010944",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3433",
+      "archive_name": "24 Gardiner Place — house (NIAH 50010945)",
+      "registration_number": "50010945",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3434",
+      "archive_name": "23 Gardiner Place — house (NIAH 50010946)",
+      "registration_number": "50010946",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3435",
+      "archive_name": "22 Gardiner Place — house (NIAH 50010947)",
+      "registration_number": "50010947",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3436",
+      "archive_name": "67 Mountjoy Square West — house (NIAH 50010948)",
+      "registration_number": "50010948",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3437",
+      "archive_name": "66 Mountjoy Square West — house (NIAH 50010949)",
+      "registration_number": "50010949",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3438",
+      "archive_name": "62 Mountjoy Square West — house (NIAH 50010951)",
+      "registration_number": "50010951",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3439",
+      "archive_name": "60 Mountjoy Square West — house (NIAH 50010952)",
+      "registration_number": "50010952",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3440",
+      "archive_name": "54 Mountjoy Square West — house (NIAH 50010955)",
+      "registration_number": "50010955",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3441",
+      "archive_name": "14 Denmark Street Great — shop/retail outlet (NIAH 50010959)",
+      "registration_number": "50010959",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3442",
+      "archive_name": "15 Denmark Street Great — shop/retail outlet (NIAH 50010960)",
+      "registration_number": "50010960",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3443",
+      "archive_name": "16 Denmark Street Great — shop/retail outlet (NIAH 50010961)",
+      "registration_number": "50010961",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3444",
+      "archive_name": "20 Denmark Street Great — house (NIAH 50010962)",
+      "registration_number": "50010962",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3445",
+      "archive_name": "51 North Great George's Street — house (NIAH 50010964)",
+      "registration_number": "50010964",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3446",
+      "archive_name": "50 North Great George's Street — house (NIAH 50010965)",
+      "registration_number": "50010965",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3447",
+      "archive_name": "49 North Great George's Street — house (NIAH 50010966)",
+      "registration_number": "50010966",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3448",
+      "archive_name": "48 North Great George's Street — house (NIAH 50010967)",
+      "registration_number": "50010967",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3449",
+      "archive_name": "47 North Great George's Street — house (NIAH 50010968)",
+      "registration_number": "50010968",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3450",
+      "archive_name": "46 North Great George's Street — house (NIAH 50010969)",
+      "registration_number": "50010969",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3451",
+      "archive_name": "40 Dorset Street Upper — house (NIAH 50010970)",
+      "registration_number": "50010970",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3452",
+      "archive_name": "44 North Great George's Street — school (NIAH 50010971)",
+      "registration_number": "50010971",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3453",
+      "archive_name": "43 North Great George's Street — house (NIAH 50010972)",
+      "registration_number": "50010972",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3454",
+      "archive_name": "42 North Great George's Street — house (NIAH 50010973)",
+      "registration_number": "50010973",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3455",
+      "archive_name": "41 North Great George's Street — house (NIAH 50010974)",
+      "registration_number": "50010974",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3456",
+      "archive_name": "40 North Great George's Street — house (NIAH 50010975)",
+      "registration_number": "50010975",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3457",
+      "archive_name": "39 North Great George's Street — house (NIAH 50010976)",
+      "registration_number": "50010976",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3458",
+      "archive_name": "36 North Great George's Street — house (NIAH 50010979)",
+      "registration_number": "50010979",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3459",
+      "archive_name": "145 Parnell Street — house (NIAH 50010982)",
+      "registration_number": "50010982",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3460",
+      "archive_name": "146 Parnell Street — house (NIAH 50010983)",
+      "registration_number": "50010983",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3461",
+      "archive_name": "98 Parnell Street — house (NIAH 50010986)",
+      "registration_number": "50010986",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3462",
+      "archive_name": "97 Parnell Street — house (NIAH 50010987)",
+      "registration_number": "50010987",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3463",
+      "archive_name": "18 North Great George's Street — house (NIAH 50010991)",
+      "registration_number": "50010991",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3464",
+      "archive_name": "17 North Great George's Street — house (NIAH 50010992)",
+      "registration_number": "50010992",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3465",
+      "archive_name": "16 North Great George's Street — house (NIAH 50010993)",
+      "registration_number": "50010993",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3466",
+      "archive_name": "14 North Great George's Street — house (NIAH 50010995)",
+      "registration_number": "50010995",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3467",
+      "archive_name": "13 North Great George's Street — house (NIAH 50010996)",
+      "registration_number": "50010996",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3468",
+      "archive_name": "12 North Great George's Street — house (NIAH 50010997)",
+      "registration_number": "50010997",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3469",
+      "archive_name": "11 North Great George's Street — house (NIAH 50010998)",
+      "registration_number": "50010998",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3470",
+      "archive_name": "10 North Great George's Street — house (NIAH 50010999)",
+      "registration_number": "50010999",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3471",
+      "archive_name": "8 North Great George's Street — house (NIAH 50011001)",
+      "registration_number": "50011001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3472",
+      "archive_name": "7 North Great George's Street — house (NIAH 50011002)",
+      "registration_number": "50011002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3473",
+      "archive_name": "6 North Great George's Street — house (NIAH 50011003)",
+      "registration_number": "50011003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3474",
+      "archive_name": "5 North Great George's Street — house (NIAH 50011004)",
+      "registration_number": "50011004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3475",
+      "archive_name": "4 North Great George's Street — house (NIAH 50011005)",
+      "registration_number": "50011005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3476",
+      "archive_name": "3 North Great George's Street — house (NIAH 50011006)",
+      "registration_number": "50011006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3477",
+      "archive_name": "2 North Great George's Street — house (NIAH 50011007)",
+      "registration_number": "50011007",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3478",
+      "archive_name": "1 North Great George's Street — house (NIAH 50011008)",
+      "registration_number": "50011008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3479",
+      "archive_name": "12 Parnell Square East — house (NIAH 50011010)",
+      "registration_number": "50011010",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3480",
+      "archive_name": "10 Parnell Square East — house (NIAH 50011012)",
+      "registration_number": "50011012",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3481",
+      "archive_name": "9 Parnell Square East — house (NIAH 50011013)",
+      "registration_number": "50011013",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3482",
+      "archive_name": "8 Parnell Square East — house (NIAH 50011014)",
+      "registration_number": "50011014",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3483",
+      "archive_name": "6 Parnell Square East — house (NIAH 50011016)",
+      "registration_number": "50011016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3484",
+      "archive_name": "4 Parnell Square East — house (NIAH 50011018)",
+      "registration_number": "50011018",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3485",
+      "archive_name": "15 Earl Street North — shop/retail outlet (NIAH 50011019)",
+      "registration_number": "50011019",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3486",
+      "archive_name": "9 Cavendish Row — house (NIAH 50011021)",
+      "registration_number": "50011021",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3487",
+      "archive_name": "6 Cavendish Row — house (NIAH 50011022)",
+      "registration_number": "50011022",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3488",
+      "archive_name": "5 Cavendish Row — house (NIAH 50011023)",
+      "registration_number": "50011023",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3489",
+      "archive_name": "4 Cavendish Row — house (NIAH 50011024)",
+      "registration_number": "50011024",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3490",
+      "archive_name": "3 Cavendish Row — house (NIAH 50011025)",
+      "registration_number": "50011025",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3491",
+      "archive_name": "01-Feb Cavendish Row — bank/financial institution (NIAH 50011026)",
+      "registration_number": "50011026",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3492",
+      "archive_name": "28 Abbey Street Lower — house (NIAH 50011027)",
+      "registration_number": "50011027",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3493",
+      "archive_name": "158 Parnell Street — house (NIAH 50011029)",
+      "registration_number": "50011029",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3494",
+      "archive_name": "157 Parnell Street — house (NIAH 50011030)",
+      "registration_number": "50011030",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3495",
+      "archive_name": "20 Killarney Street — house (NIAH 50011033)",
+      "registration_number": "50011033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3496",
+      "archive_name": "19 Killarney Street — house (NIAH 50011034)",
+      "registration_number": "50011034",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3497",
+      "archive_name": "46 Mountjoy Square South — house (NIAH 50011035)",
+      "registration_number": "50011035",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3498",
+      "archive_name": "47 Mountjoy Square South — house (NIAH 50011036)",
+      "registration_number": "50011036",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3499",
+      "archive_name": "58 Charles Street Great — house (NIAH 50011037)",
+      "registration_number": "50011037",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3500",
+      "archive_name": "31 Mountjoy Square East — house (NIAH 50011039)",
+      "registration_number": "50011039",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3501",
+      "archive_name": "30 Mountjoy Square East — house (NIAH 50011040)",
+      "registration_number": "50011040",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3502",
+      "archive_name": "29 Mountjoy Square East — house (NIAH 50011041)",
+      "registration_number": "50011041",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3503",
+      "archive_name": "25 Mountjoy Square East — house (NIAH 50011045)",
+      "registration_number": "50011045",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3504",
+      "archive_name": "24 Mountjoy Square East — house (NIAH 50011046)",
+      "registration_number": "50011046",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

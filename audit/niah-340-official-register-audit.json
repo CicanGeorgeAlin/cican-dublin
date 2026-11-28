@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T19:22:29.284Z",
+  "audited_at": "2026-11-28T19:26:12.966Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 4301,
-  "unique_archive_reference_count": 4301,
+  "archive_record_count": 4401,
+  "unique_archive_reference_count": 4401,
   "counts": {
-    "MATCHED": 4301
+    "MATCHED": 4401
   },
   "all_records_matched": true,
   "results": [
@@ -43018,6 +43018,1006 @@
       "archive_id": "DUB-BLD-3776",
       "archive_name": "Sybil Hill Road — post box (NIAH 50030087)",
       "registration_number": "50030087",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3777",
+      "archive_name": "Marlborough Street — house (NIAH 50010221)",
+      "registration_number": "50010221",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3778",
+      "archive_name": "Railway Street — factory (NIAH 11305004)",
+      "registration_number": "11305004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0392",
+      "archive_name": "Tower Road — water pump (NIAH 11209043)",
+      "registration_number": "11209043",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3779",
+      "archive_name": "Trinity College — hall of residence (NIAH 50020392)",
+      "registration_number": "50020392",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0393",
+      "archive_name": "Skerries — bridge (NIAH 11311037)",
+      "registration_number": "11311037",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3780",
+      "archive_name": "Convent Road — house (NIAH 11209045)",
+      "registration_number": "11209045",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3781",
+      "archive_name": "Bull Wall — building misc (NIAH 50030053)",
+      "registration_number": "50030053",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0394",
+      "archive_name": "GARRISTOWN — water pump (NIAH 11313004)",
+      "registration_number": "11313004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3782",
+      "archive_name": "Corkagh Demesne — stables (NIAH 11209087)",
+      "registration_number": "11209087",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3783",
+      "archive_name": "411-412 Clontarf Road — house (NIAH 50030089)",
+      "registration_number": "50030089",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0070",
+      "archive_name": "GRALLAGH — graveyard/cemetery (NIAH 11314007)",
+      "registration_number": "11314007",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3784",
+      "archive_name": "Main Street — post box (NIAH 11209095)",
+      "registration_number": "11209095",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3785",
+      "archive_name": "Clontarf Road — post box (NIAH 50030090)",
+      "registration_number": "50030090",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0395",
+      "archive_name": "Oldtown — water pump (NIAH 11320010)",
+      "registration_number": "11320010",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0071",
+      "archive_name": "Main Street — graveyard/cemetery (NIAH 11211005)",
+      "registration_number": "11211005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3786",
+      "archive_name": "Mount Prospect Avenue — gate lodge (NIAH 50030093)",
+      "registration_number": "50030093",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3787",
+      "archive_name": "Post Office Road — store/warehouse (NIAH 11323008)",
+      "registration_number": "11323008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3788",
+      "archive_name": "ATHGOE — outbuilding (NIAH 11212019)",
+      "registration_number": "11212019",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3789",
+      "archive_name": "Clontarf Road — post box (NIAH 50030109)",
+      "registration_number": "50030109",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3790",
+      "archive_name": "CORDUFF (HACKETT) — house (NIAH 11323025)",
+      "registration_number": "11323025",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3791",
+      "archive_name": "BANSHEE — house (NIAH 11212028)",
+      "registration_number": "11212028",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3792",
+      "archive_name": "219 Clontarf Road — house (NIAH 50030117)",
+      "registration_number": "50030117",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3793",
+      "archive_name": "Sandy Road — house (NIAH 11324017)",
+      "registration_number": "11324017",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3794",
+      "archive_name": "Newcastle — house (NIAH 11213001)",
+      "registration_number": "11213001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3795",
+      "archive_name": "01-Apr Fortview Avenue — house (NIAH 50030118)",
+      "registration_number": "50030118",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0396",
+      "archive_name": "Main Street — water pump (NIAH 11329008)",
+      "registration_number": "11329008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3796",
+      "archive_name": "Main Street — post box (NIAH 11213014)",
+      "registration_number": "11213014",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3797",
+      "archive_name": "217-218 Clontarf Road — house (NIAH 50030119)",
+      "registration_number": "50030119",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0397",
+      "archive_name": "The Square — water pump (NIAH 11336001)",
+      "registration_number": "11336001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0072",
+      "archive_name": "Saggart — graveyard/cemetery (NIAH 11213034)",
+      "registration_number": "11213034",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3798",
+      "archive_name": "203 Clontarf Road — house (NIAH 50030125)",
+      "registration_number": "50030125",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3799",
+      "archive_name": "KILLEEK — farm house (NIAH 11342006)",
+      "registration_number": "11342006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3800",
+      "archive_name": "Templeogue Road — unknown (NIAH 11216047)",
+      "registration_number": "11216047",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3801",
+      "archive_name": "202 Clontarf Road — house (NIAH 50030126)",
+      "registration_number": "50030126",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3802",
+      "archive_name": "BRAZIL — post box (NIAH 11342009)",
+      "registration_number": "11342009",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3803",
+      "archive_name": "MOUNTPELIER — farmyard complex (NIAH 11220009)",
+      "registration_number": "11220009",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3804",
+      "archive_name": "201 Clontarf Road — house (NIAH 50030127)",
+      "registration_number": "50030127",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3805",
+      "archive_name": "Church Road — school (NIAH 11343012)",
+      "registration_number": "11343012",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3806",
+      "archive_name": "PIPERSTOWN — farm house (NIAH 11220013)",
+      "registration_number": "11220013",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3807",
+      "archive_name": "178 Clontarf Road — house (NIAH 50030133)",
+      "registration_number": "50030133",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3808",
+      "archive_name": "Old Street — cobbles/flags/paving/kerbing (NIAH 11344013)",
+      "registration_number": "11344013",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3809",
+      "archive_name": "GLASSAMUCKY — farmyard complex (NIAH 11220016)",
+      "registration_number": "11220016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3810",
+      "archive_name": "15 Vernon Avenue — house (NIAH 50030138)",
+      "registration_number": "50030138",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3811",
+      "archive_name": "Main Street — post box (NIAH 11344036)",
+      "registration_number": "11344036",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3812",
+      "archive_name": "CUNARD — house (NIAH 11225004)",
+      "registration_number": "11225004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3813",
+      "archive_name": "5 Castle Avenue — house (NIAH 50030152)",
+      "registration_number": "50030152",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3814",
+      "archive_name": "Dublin Road — milestone/milepost (NIAH 11344038)",
+      "registration_number": "11344038",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3815",
+      "archive_name": "GLASSAVULLAUN — house (NIAH 11225007)",
+      "registration_number": "11225007",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3816",
+      "archive_name": "37-38 Castle Avenue — house (NIAH 50030156)",
+      "registration_number": "50030156",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3817",
+      "archive_name": "3 Church Road — house (NIAH 11344047)",
+      "registration_number": "11344047",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0398",
+      "archive_name": "CASTLEKELLY — bridge (NIAH 11225013)",
+      "registration_number": "11225013",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3818",
+      "archive_name": "20-23 Walpole Terrace — house (NIAH 50030159)",
+      "registration_number": "50030159",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3819",
+      "archive_name": "Kinsaley — post box (NIAH 11350005)",
+      "registration_number": "11350005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3820",
+      "archive_name": "29 Victoria Road — house (NIAH 50030169)",
+      "registration_number": "50030169",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3821",
+      "archive_name": "Balgriffin — post box (NIAH 11350026)",
+      "registration_number": "11350026",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3822",
+      "archive_name": "91-92 Clontarf Road — house (NIAH 50030181)",
+      "registration_number": "50030181",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3823",
+      "archive_name": "Saint Doolagh's — milestone/milepost (NIAH 11350029)",
+      "registration_number": "11350029",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3824",
+      "archive_name": "73-76 Saint Lawrence Road — house (NIAH 50030217)",
+      "registration_number": "50030217",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3825",
+      "archive_name": "PORTMARNOCK — forge/smithy (NIAH 11350032)",
+      "registration_number": "11350032",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0399",
+      "archive_name": "94 Howth Road — railway station (NIAH 50030277)",
+      "registration_number": "50030277",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0073",
+      "archive_name": "Strand Road — graveyard/cemetery (NIAH 11351005)",
+      "registration_number": "11351005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3826",
+      "archive_name": "Hollybrook Park — house (NIAH 50030280)",
+      "registration_number": "50030280",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3827",
+      "archive_name": "Station Road — post box (NIAH 11358016)",
+      "registration_number": "11358016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0400",
+      "archive_name": "Howth Road — bridge (NIAH 50030281)",
+      "registration_number": "50030281",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0074",
+      "archive_name": "Carrickbrack Road — graveyard/cemetery (NIAH 11358033)",
+      "registration_number": "11358033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3828",
+      "archive_name": "Howth Road — post box (NIAH 50030287)",
+      "registration_number": "50030287",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3829",
+      "archive_name": "Strand Road — post box (NIAH 11358048)",
+      "registration_number": "11358048",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3830",
+      "archive_name": "Castle Avenue — post box (NIAH 50030331)",
+      "registration_number": "50030331",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0401",
+      "archive_name": "Howth Road — viaduct (NIAH 11359002)",
+      "registration_number": "11359002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3831",
+      "archive_name": "Clontarf Road — post box (NIAH 50030338)",
+      "registration_number": "50030338",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3832",
+      "archive_name": "West Pier — magazine (NIAH 11359044)",
+      "registration_number": "11359044",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3833",
+      "archive_name": "Howth Road — post box (NIAH 50030343)",
+      "registration_number": "50030343",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3834",
+      "archive_name": "Leixlip — gate lodge (NIAH 11360005)",
+      "registration_number": "11360005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3835",
+      "archive_name": "Bull Island — coastguard station (NIAH 50030344)",
+      "registration_number": "50030344",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0402",
+      "archive_name": "Porterstown Road — water pump (NIAH 11361002)",
+      "registration_number": "11361002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3836",
+      "archive_name": "179 Clontarf Road — house (NIAH 50030348)",
+      "registration_number": "50030348",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3837",
+      "archive_name": "Lower Road — post box (NIAH 11361024)",
+      "registration_number": "11361024",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3838",
+      "archive_name": "180 Clontarf Road — house (NIAH 50030349)",
+      "registration_number": "50030349",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0403",
+      "archive_name": "CASTLEKNOCK (WITHOUT PHOENIX PARK) — foot bridge (NIAH 11362030)",
+      "registration_number": "11362030",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3839",
+      "archive_name": "181 Clontarf Road — house (NIAH 50030350)",
+      "registration_number": "50030350",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0404",
+      "archive_name": "Lower Road — water pump (NIAH 11362038)",
+      "registration_number": "11362038",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3840",
+      "archive_name": "182 Clontarf Road — house (NIAH 50030351)",
+      "registration_number": "50030351",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3841",
+      "archive_name": "Castleknock Road — house (NIAH 11362047)",
+      "registration_number": "11362047",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3842",
+      "archive_name": "7 Castle Avenue — house (NIAH 50030353)",
+      "registration_number": "50030353",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0405",
+      "archive_name": "College Road — water pump (NIAH 11362051)",
+      "registration_number": "11362051",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3843",
+      "archive_name": "19 Castle Avenue — house (NIAH 50030354)",
+      "registration_number": "50030354",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3844",
+      "archive_name": "Carpenterstown Road — post box (NIAH 11362055)",
+      "registration_number": "11362055",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3845",
+      "archive_name": "87 Clontarf Road — house (NIAH 50030355)",
+      "registration_number": "50030355",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3846",
+      "archive_name": "Thormanby Road — post box (NIAH 11367005)",
+      "registration_number": "11367005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3847",
+      "archive_name": "88 Clontarf Road — house (NIAH 50030356)",
+      "registration_number": "50030356",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3848",
+      "archive_name": "90 Clontarf Road — house (NIAH 50030358)",
+      "registration_number": "50030358",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3849",
+      "archive_name": "The Hollow — bandstand (NIAH 50060074)",
+      "registration_number": "50060074",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0075",
+      "archive_name": "Peoples' Garden — monument (NIAH 50060076)",
+      "registration_number": "50060076",
+      "status": "MATCHED",
+      "official_name": "Se�n Heuston Monument",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3850",
+      "archive_name": "41 Charleville Road — house (NIAH 50060118)",
+      "registration_number": "50060118",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3851",
+      "archive_name": "2 Synnott Place — house (NIAH 50060119)",
+      "registration_number": "50060119",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3852",
+      "archive_name": "1 Synnott Place — house (NIAH 50060120)",
+      "registration_number": "50060120",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0406",
+      "archive_name": "Moyle Road — bridge (NIAH 50060127)",
+      "registration_number": "50060127",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3853",
+      "archive_name": "Glenbeigh Road — post box (NIAH 50060147)",
+      "registration_number": "50060147",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0407",
+      "archive_name": "Old Cabra Road — bridge (NIAH 50060148)",
+      "registration_number": "50060148",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0408",
+      "archive_name": "Blackhorse Avenue — bridge (NIAH 50060149)",
+      "registration_number": "50060149",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

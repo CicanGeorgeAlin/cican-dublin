@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T19:16:27.429Z",
+  "audited_at": "2026-11-28T19:22:29.284Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 4201,
-  "unique_archive_reference_count": 4201,
+  "archive_record_count": 4301,
+  "unique_archive_reference_count": 4301,
   "counts": {
-    "MATCHED": 4201
+    "MATCHED": 4301
   },
   "all_records_matched": true,
   "results": [
@@ -42018,6 +42018,1006 @@
       "archive_id": "DUB-BLD-3702",
       "archive_name": "Kilbarrack Road — post box (NIAH 50030001)",
       "registration_number": "50030001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3703",
+      "archive_name": "George's Dock — lock (NIAH 50010130)",
+      "registration_number": "50010130",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3704",
+      "archive_name": "Balscaddan — house (NIAH 11304009)",
+      "registration_number": "11304009",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3705",
+      "archive_name": "Tower Road — house (NIAH 11209033)",
+      "registration_number": "11209033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3706",
+      "archive_name": "Marlborough Street — gate lodge (NIAH 50010220)",
+      "registration_number": "50010220",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3707",
+      "archive_name": "Railway Street — factory (NIAH 11305003)",
+      "registration_number": "11305003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3708",
+      "archive_name": "Main Street — house (NIAH 11209039)",
+      "registration_number": "11209039",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3709",
+      "archive_name": "Wolfe Tone Street — shop/retail outlet (NIAH 50010451)",
+      "registration_number": "50010451",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3710",
+      "archive_name": "Bath Road — chimney (NIAH 11305008)",
+      "registration_number": "11305008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3711",
+      "archive_name": "Convent Road — gate lodge (NIAH 11209041)",
+      "registration_number": "11209041",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3712",
+      "archive_name": "Cavendish Row — fountain (NIAH 50011032)",
+      "registration_number": "50011032",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0376",
+      "archive_name": "Balbriggan — viaduct (NIAH 11305021)",
+      "registration_number": "11305021",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3713",
+      "archive_name": "Naas Road — stables (NIAH 11209082)",
+      "registration_number": "11209082",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3714",
+      "archive_name": "Henrietta Place — store/warehouse (NIAH 50011172)",
+      "registration_number": "50011172",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3715",
+      "archive_name": "Dublin Street — factory (NIAH 11305037)",
+      "registration_number": "11305037",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3716",
+      "archive_name": "Corkagh Demesne — worker's house (NIAH 11209086)",
+      "registration_number": "11209086",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3717",
+      "archive_name": "College Green — plaque (NIAH 50020196)",
+      "registration_number": "50020196",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3718",
+      "archive_name": "Balrothery — castle/fortified house (NIAH 11309003)",
+      "registration_number": "11309003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0117",
+      "archive_name": "Cookstown Road — demesne walls/gates/railings (NIAH 11210005)",
+      "registration_number": "11210005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3719",
+      "archive_name": "City Quay — quay/wharf (NIAH 50020258)",
+      "registration_number": "50020258",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0064",
+      "archive_name": "GRANGE (BA. E BY.) HOLMPATRICK ED — graveyard/cemetery (NIAH 11310003)",
+      "registration_number": "11310003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3720",
+      "archive_name": "Main Street — vent pipe (NIAH 11211001)",
+      "registration_number": "11211001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3721",
+      "archive_name": "Trinity College — hall of residence (NIAH 50020391)",
+      "registration_number": "50020391",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0377",
+      "archive_name": "Skerries — harbour/dock/port (NIAH 11311001)",
+      "registration_number": "11311001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0378",
+      "archive_name": "Newcastle — water pump (NIAH 11212001)",
+      "registration_number": "11212001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0379",
+      "archive_name": "Westland Row — bridge (NIAH 50020427)",
+      "registration_number": "50020427",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3722",
+      "archive_name": "Church Street — cobbles/flags/paving/kerbing (NIAH 11311022)",
+      "registration_number": "11311022",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3723",
+      "archive_name": "Newcastle — house (NIAH 11212005)",
+      "registration_number": "11212005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0118",
+      "archive_name": "Trinity College — gates/railings/walls (NIAH 50020522)",
+      "registration_number": "50020522",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3724",
+      "archive_name": "GARRISTOWN — farm house (NIAH 11313003)",
+      "registration_number": "11313003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3725",
+      "archive_name": "ATHGOE — house (NIAH 11212018)",
+      "registration_number": "11212018",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3726",
+      "archive_name": "Belmont Park — post box (NIAH 50030005)",
+      "registration_number": "50030005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3727",
+      "archive_name": "Baldwinstown — post box (NIAH 11314003)",
+      "registration_number": "11314003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3728",
+      "archive_name": "BANSHEE — house (NIAH 11212027)",
+      "registration_number": "11212027",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3729",
+      "archive_name": "557 Howth Road — house (NIAH 50030008)",
+      "registration_number": "50030008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3730",
+      "archive_name": "GRALLAGH — farm house (NIAH 11314006)",
+      "registration_number": "11314006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3731",
+      "archive_name": "CROCKSHANE — farm house (NIAH 11213008)",
+      "registration_number": "11213008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3732",
+      "archive_name": "646-680 Howth Road — house (NIAH 50030010)",
+      "registration_number": "50030010",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3733",
+      "archive_name": "COURTLOUGH — post box (NIAH 11317002)",
+      "registration_number": "11317002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3734",
+      "archive_name": "Main Street — house (NIAH 11213011)",
+      "registration_number": "11213011",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3735",
+      "archive_name": "Howth Road — house (NIAH 50030011)",
+      "registration_number": "50030011",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0380",
+      "archive_name": "Loughshinny — harbour/dock/port (NIAH 11318007)",
+      "registration_number": "11318007",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3736",
+      "archive_name": "Saggart — house (NIAH 11213033)",
+      "registration_number": "11213033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3737",
+      "archive_name": "Watermill Road — post box (NIAH 50030015)",
+      "registration_number": "50030015",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3738",
+      "archive_name": "Ballymadun — house (NIAH 11319005)",
+      "registration_number": "11319005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3739",
+      "archive_name": "BROWNSBARN — milestone/milepost (NIAH 11214005)",
+      "registration_number": "11214005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3740",
+      "archive_name": "Howth Road — post box (NIAH 50030018)",
+      "registration_number": "50030018",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0381",
+      "archive_name": "Oldtown — bridge (NIAH 11320007)",
+      "registration_number": "11320007",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3741",
+      "archive_name": "CORBALLY — house (NIAH 11214012)",
+      "registration_number": "11214012",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0119",
+      "archive_name": "St Anne's Park — walled garden (NIAH 50030038)",
+      "registration_number": "50030038",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3742",
+      "archive_name": "Ballyboghil — outbuilding (NIAH 11321004)",
+      "registration_number": "11321004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3743",
+      "archive_name": "Main Street — presbytery/parochial/curate's house (NIAH 11215005)",
+      "registration_number": "11215005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0120",
+      "archive_name": "Clontarf Road — demesne walls/gates/railings (NIAH 50030042)",
+      "registration_number": "50030042",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3744",
+      "archive_name": "GRANGE (BA. W BY.) — farm house (NIAH 11321008)",
+      "registration_number": "11321008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3745",
+      "archive_name": "Ballyboden Road — milestone/milepost (NIAH 11216002)",
+      "registration_number": "11216002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3746",
+      "archive_name": "Greendale Road — post box (NIAH 50030048)",
+      "registration_number": "50030048",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0382",
+      "archive_name": "CLONSWORDS — water pump (NIAH 11321012)",
+      "registration_number": "11321012",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3747",
+      "archive_name": "Willbrook Road — school (NIAH 11216003)",
+      "registration_number": "11216003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3748",
+      "archive_name": "Rathvale Drive — post box (NIAH 50030049)",
+      "registration_number": "50030049",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0383",
+      "archive_name": "Chapel Green — water pump (NIAH 11323004)",
+      "registration_number": "11323004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0065",
+      "archive_name": "Whitechurch Road — graveyard/cemetery (NIAH 11216027)",
+      "registration_number": "11216027",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3749",
+      "archive_name": "Bull Wall — building misc (NIAH 50030052)",
+      "registration_number": "50030052",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0384",
+      "archive_name": "Post Office Road — water pump (NIAH 11323006)",
+      "registration_number": "11323006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3750",
+      "archive_name": "Taylor's Lane — house (NIAH 11216028)",
+      "registration_number": "11216028",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3751",
+      "archive_name": "Edenmore Road — post box (NIAH 50030061)",
+      "registration_number": "50030061",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0385",
+      "archive_name": "CORDUFF (HACKETT) — water pump (NIAH 11323023)",
+      "registration_number": "11323023",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0066",
+      "archive_name": "Templeogue Road — graveyard/cemetery (NIAH 11216041)",
+      "registration_number": "11216041",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3752",
+      "archive_name": "Tonlegee Road — post box (NIAH 50030062)",
+      "registration_number": "50030062",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3753",
+      "archive_name": "EFFELSTOWN — farmyard complex (NIAH 11323026)",
+      "registration_number": "11323026",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3754",
+      "archive_name": "Grange Road — vent pipe (NIAH 11216063)",
+      "registration_number": "11216063",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3755",
+      "archive_name": "Greencastle Parade — post box (NIAH 50030063)",
+      "registration_number": "50030063",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3756",
+      "archive_name": "Sandy Road — house (NIAH 11324005)",
+      "registration_number": "11324005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3757",
+      "archive_name": "CALLIAGHSTOWN LOWER — forge/smithy (NIAH 11217005)",
+      "registration_number": "11217005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3758",
+      "archive_name": "Springdale Road — post box (NIAH 50030064)",
+      "registration_number": "50030064",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0386",
+      "archive_name": "Harbour Road — harbour/dock/port (NIAH 11324013)",
+      "registration_number": "11324013",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3759",
+      "archive_name": "BOHERBOY — farmyard complex (NIAH 11219001)",
+      "registration_number": "11219001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3760",
+      "archive_name": "42A Station Road — school (NIAH 50030067)",
+      "registration_number": "50030067",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0067",
+      "archive_name": "WHITESTOWN (BA. E BY.) LUSK ED — graveyard/cemetery (NIAH 11324015)",
+      "registration_number": "11324015",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3761",
+      "archive_name": "MOUNTPELIER — farm house (NIAH 11220006)",
+      "registration_number": "11220006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0387",
+      "archive_name": "Station Road — railway station (NIAH 50030068)",
+      "registration_number": "50030068",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0388",
+      "archive_name": "Chapel Green — mill (wind) (NIAH 11324016)",
+      "registration_number": "11324016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0068",
+      "archive_name": "Ballycullen Road — monument (NIAH 11220007)",
+      "registration_number": "11220007",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3762",
+      "archive_name": "Howth Road — church/chapel (NIAH 50030071)",
+      "registration_number": "50030071",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0389",
+      "archive_name": "Lower Main Street — water pump (NIAH 11324020)",
+      "registration_number": "11324020",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3763",
+      "archive_name": "PIPERSTOWN — farm house (NIAH 11220012)",
+      "registration_number": "11220012",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3764",
+      "archive_name": "2 Watermill Road — worker's house (NIAH 50030074)",
+      "registration_number": "50030074",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0069",
+      "archive_name": "RUSH DEMESNE — graveyard/cemetery (NIAH 11324029)",
+      "registration_number": "11324029",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3765",
+      "archive_name": "GLASSAMUCKY — farmyard complex (NIAH 11220015)",
+      "registration_number": "11220015",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3766",
+      "archive_name": "04-Jun Watermill Road — worker's house (NIAH 50030075)",
+      "registration_number": "50030075",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3767",
+      "archive_name": "ROWLESTOWN WEST — farm house (NIAH 11327006)",
+      "registration_number": "11327006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0390",
+      "archive_name": "Edmondstown Road — mill (water) (NIAH 11221006)",
+      "registration_number": "11221006",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3768",
+      "archive_name": "33-43 Watermill Road — worker's house (NIAH 50030076)",
+      "registration_number": "50030076",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3769",
+      "archive_name": "CORDUFFHAL — house (NIAH 11328001)",
+      "registration_number": "11328001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3770",
+      "archive_name": "RAHEEN (NE. BY.) — farmyard complex (NIAH 11224002)",
+      "registration_number": "11224002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3771",
+      "archive_name": "403 Howth Road — gate lodge (NIAH 50030077)",
+      "registration_number": "50030077",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3772",
+      "archive_name": "Main Street — house (NIAH 11329007)",
+      "registration_number": "11329007",
+      "status": "MATCHED",
+      "official_name": "An D�n",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0391",
+      "archive_name": "CASTLEKELLY — bridge (NIAH 11225001)",
+      "registration_number": "11225001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3773",
+      "archive_name": "Harmonstown Road — post box (NIAH 50030083)",
+      "registration_number": "50030083",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3774",
+      "archive_name": "Seatown Road — school master's house (NIAH 11335004)",
+      "registration_number": "11335004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3775",
+      "archive_name": "CUNARD — house (NIAH 11225002)",
+      "registration_number": "11225002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-3776",
+      "archive_name": "Sybil Hill Road — post box (NIAH 50030087)",
+      "registration_number": "50030087",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

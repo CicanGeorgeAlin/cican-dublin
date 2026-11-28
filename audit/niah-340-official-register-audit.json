@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T21:01:19.274Z",
+  "audited_at": "2026-11-28T21:06:00.309Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 4801,
-  "unique_archive_reference_count": 4801,
+  "archive_record_count": 4901,
+  "unique_archive_reference_count": 4901,
   "counts": {
-    "MATCHED": 4801
+    "MATCHED": 4901
   },
   "all_records_matched": true,
   "results": [
@@ -48018,6 +48018,1006 @@
       "archive_id": "DUB-BLD-4235",
       "archive_name": "65 Blessington Street — house (NIAH 50070442)",
       "registration_number": "50070442",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4236",
+      "archive_name": "Morningstar Avenue — workhouse administration block (NIAH 50070340)",
+      "registration_number": "50070340",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4237",
+      "archive_name": "Main Street — house (NIAH 11213021)",
+      "registration_number": "11213021",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4238",
+      "archive_name": "Phibsborough Road — school (NIAH 50070377)",
+      "registration_number": "50070377",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4239",
+      "archive_name": "63-64 Blessington Street — house (NIAH 50070443)",
+      "registration_number": "50070443",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4240",
+      "archive_name": "60-62 Blessington Street — house (NIAH 50070444)",
+      "registration_number": "50070444",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4241",
+      "archive_name": "60-61 Mountjoy Street — school (NIAH 50070448)",
+      "registration_number": "50070448",
+      "status": "MATCHED",
+      "official_name": "An �ige Dublin International Hostel",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4242",
+      "archive_name": "58 Mountjoy Street — house (NIAH 50070450)",
+      "registration_number": "50070450",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4243",
+      "archive_name": "56-57 Mountjoy Street — house (NIAH 50070451)",
+      "registration_number": "50070451",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4244",
+      "archive_name": "52A Western Way — gate lodge (NIAH 50070454)",
+      "registration_number": "50070454",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4245",
+      "archive_name": "50-52 Mountjoy Street — house (NIAH 50070455)",
+      "registration_number": "50070455",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4246",
+      "archive_name": "48-49 Mountjoy Street — house (NIAH 50070456)",
+      "registration_number": "50070456",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4247",
+      "archive_name": "58 Eccles Street — house (NIAH 50070467)",
+      "registration_number": "50070467",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4248",
+      "archive_name": "59 Eccles Street — house (NIAH 50070468)",
+      "registration_number": "50070468",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4249",
+      "archive_name": "64 Eccles Street — house (NIAH 50070473)",
+      "registration_number": "50070473",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4250",
+      "archive_name": "66 Eccles Street — house (NIAH 50070475)",
+      "registration_number": "50070475",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4251",
+      "archive_name": "67 Eccles Street — house (NIAH 50070476)",
+      "registration_number": "50070476",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4252",
+      "archive_name": "70 Eccles Street — house (NIAH 50070477)",
+      "registration_number": "50070477",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4253",
+      "archive_name": "71 Eccles Street — house (NIAH 50070478)",
+      "registration_number": "50070478",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4254",
+      "archive_name": "72 Eccles Street — house (NIAH 50070479)",
+      "registration_number": "50070479",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4255",
+      "archive_name": "73 Eccles Street — house (NIAH 50070480)",
+      "registration_number": "50070480",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4256",
+      "archive_name": "75 Eccles Street — house (NIAH 50070482)",
+      "registration_number": "50070482",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4257",
+      "archive_name": "76 Eccles Street — house (NIAH 50070483)",
+      "registration_number": "50070483",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4258",
+      "archive_name": "80 Eccles Street — house (NIAH 50070487)",
+      "registration_number": "50070487",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4259",
+      "archive_name": "04-Jun Prussia Street — house (NIAH 50070494)",
+      "registration_number": "50070494",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4260",
+      "archive_name": "84-87 Aughrim Street — house (NIAH 50070497)",
+      "registration_number": "50070497",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4261",
+      "archive_name": "28-41 Kirwan Street — house (NIAH 50070500)",
+      "registration_number": "50070500",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0418",
+      "archive_name": "Grangegorman Upper — weighbridge/weighhouse (NIAH 50070506)",
+      "registration_number": "50070506",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4262",
+      "archive_name": "13-17 Manor Street — house (NIAH 50070512)",
+      "registration_number": "50070512",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4263",
+      "archive_name": "58-59 Prussia Street — house (NIAH 50070514)",
+      "registration_number": "50070514",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4264",
+      "archive_name": "119 North Circular Road — house (NIAH 50070521)",
+      "registration_number": "50070521",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4265",
+      "archive_name": "Infirmary Road — post box (NIAH 50070523)",
+      "registration_number": "50070523",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4266",
+      "archive_name": "1-10, 14-27 Palmerston Place — house (NIAH 50070526)",
+      "registration_number": "50070526",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4267",
+      "archive_name": "11-Dec Palmerston Place — house (NIAH 50070527)",
+      "registration_number": "50070527",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4268",
+      "archive_name": "13 Palmerston Place — house (NIAH 50070528)",
+      "registration_number": "50070528",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4269",
+      "archive_name": "10 Mountjoy Street Middle — house (NIAH 50070529)",
+      "registration_number": "50070529",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4270",
+      "archive_name": "02-Sep Mountjoy Street Middle — house (NIAH 50070530)",
+      "registration_number": "50070530",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4271",
+      "archive_name": "14-16 Mountjoy Street Middle — house (NIAH 50070531)",
+      "registration_number": "50070531",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4272",
+      "archive_name": "13 Mountjoy Street Middle — house (NIAH 50070532)",
+      "registration_number": "50070532",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4273",
+      "archive_name": "11-Dec Mountjoy Street Middle — house (NIAH 50070533)",
+      "registration_number": "50070533",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0126",
+      "archive_name": "Islandbridge — folly, gates/railings/walls (NIAH 50080003)",
+      "registration_number": "50080003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4274",
+      "archive_name": "763 South Circular Road — house (NIAH 50080010)",
+      "registration_number": "50080010",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4275",
+      "archive_name": "South Circular Road — workshop (NIAH 50080016)",
+      "registration_number": "50080016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4276",
+      "archive_name": "Saint Johns Road West — quay/wharf (NIAH 50080032)",
+      "registration_number": "50080032",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0419",
+      "archive_name": "59A Inchicore Road — miller's house (NIAH 50080041)",
+      "registration_number": "50080041",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0420",
+      "archive_name": "59 Inchicore Road — miller's house (NIAH 50080042)",
+      "registration_number": "50080042",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4277",
+      "archive_name": "Inchicore Road — church/chapel (NIAH 50080043)",
+      "registration_number": "50080043",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4278",
+      "archive_name": "Dublin 8 — house (NIAH 50080062)",
+      "registration_number": "50080062",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4279",
+      "archive_name": "Military Road — gate lodge (NIAH 50080075)",
+      "registration_number": "50080075",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0127",
+      "archive_name": "Military Road — gates/railings/walls (NIAH 50080079)",
+      "registration_number": "50080079",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4280",
+      "archive_name": "Military Road — officer's house (NIAH 50080081)",
+      "registration_number": "50080081",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4281",
+      "archive_name": "Military Road — hospital/infirmary (NIAH 50080082)",
+      "registration_number": "50080082",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4282",
+      "archive_name": "Emmet Road — church/chapel (NIAH 50080092)",
+      "registration_number": "50080092",
+      "status": "MATCHED",
+      "official_name": "Saint Michael�s Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4283",
+      "archive_name": "Saint Vincent Street West — gate lodge (NIAH 50080096)",
+      "registration_number": "50080096",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4284",
+      "archive_name": "85-89 Emmet Road — house (NIAH 50080162)",
+      "registration_number": "50080162",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4285",
+      "archive_name": "Mountshannon Road — lamp standard (NIAH 50080197)",
+      "registration_number": "50080197",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4286",
+      "archive_name": "South Circular Road — post box (NIAH 50080205)",
+      "registration_number": "50080205",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4287",
+      "archive_name": "516-534 South View Terrace — house (NIAH 50080207)",
+      "registration_number": "50080207",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4288",
+      "archive_name": "10 Pim Street — house (NIAH 50080229)",
+      "registration_number": "50080229",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4289",
+      "archive_name": "11 Pim Street — house (NIAH 50080230)",
+      "registration_number": "50080230",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4290",
+      "archive_name": "12 Pim Street — house (NIAH 50080231)",
+      "registration_number": "50080231",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4291",
+      "archive_name": "13 Pim Street — house (NIAH 50080232)",
+      "registration_number": "50080232",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4292",
+      "archive_name": "4 Pim Street — house (NIAH 50080234)",
+      "registration_number": "50080234",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4293",
+      "archive_name": "3 Pim Street — house (NIAH 50080235)",
+      "registration_number": "50080235",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4294",
+      "archive_name": "Grand Canal Place — granary (NIAH 50080238)",
+      "registration_number": "50080238",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4295",
+      "archive_name": "Thomas Court — apartment/flat (purpose-built) (NIAH 50080255)",
+      "registration_number": "50080255",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4296",
+      "archive_name": "Thomas Court — building misc (NIAH 50080256)",
+      "registration_number": "50080256",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4297",
+      "archive_name": "27 Thomas Street — house (NIAH 50080260)",
+      "registration_number": "50080260",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4298",
+      "archive_name": "26 Thomas Street — house (NIAH 50080261)",
+      "registration_number": "50080261",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4299",
+      "archive_name": "23 Thomas Street — house (NIAH 50080262)",
+      "registration_number": "50080262",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4300",
+      "archive_name": "19 Thomas Street — house (NIAH 50080264)",
+      "registration_number": "50080264",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4301",
+      "archive_name": "8 Thomas Street — house (NIAH 50080268)",
+      "registration_number": "50080268",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4302",
+      "archive_name": "7 Thomas Street — house (NIAH 50080269)",
+      "registration_number": "50080269",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4303",
+      "archive_name": "1 Crane Street — house (NIAH 50080270)",
+      "registration_number": "50080270",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4304",
+      "archive_name": "31 James's Street — house (NIAH 50080294)",
+      "registration_number": "50080294",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4305",
+      "archive_name": "29 James's Street — house (NIAH 50080295)",
+      "registration_number": "50080295",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4306",
+      "archive_name": "28 James's Street — house (NIAH 50080296)",
+      "registration_number": "50080296",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4307",
+      "archive_name": "26 James's Street — house (NIAH 50080298)",
+      "registration_number": "50080298",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4308",
+      "archive_name": "25 James's Street — house (NIAH 50080299)",
+      "registration_number": "50080299",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4309",
+      "archive_name": "23 James's Street — house (NIAH 50080300)",
+      "registration_number": "50080300",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4310",
+      "archive_name": "22-22A James's Street — house (NIAH 50080301)",
+      "registration_number": "50080301",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4311",
+      "archive_name": "163 James's Street — house (NIAH 50080305)",
+      "registration_number": "50080305",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4312",
+      "archive_name": "107 James's Street — house (NIAH 50080319)",
+      "registration_number": "50080319",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4313",
+      "archive_name": "89 James's Street — house (NIAH 50080325)",
+      "registration_number": "50080325",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4314",
+      "archive_name": "Bonham Street — store/warehouse (NIAH 50080335)",
+      "registration_number": "50080335",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4315",
+      "archive_name": "141 Thomas Street — house (NIAH 50080336)",
+      "registration_number": "50080336",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4316",
+      "archive_name": "135 Thomas Street — house (NIAH 50080338)",
+      "registration_number": "50080338",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4317",
+      "archive_name": "Robert Emmet Walk — handball alley (NIAH 50080340)",
+      "registration_number": "50080340",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4318",
+      "archive_name": "Thomas Street — store/warehouse (NIAH 50080341)",
+      "registration_number": "50080341",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4319",
+      "archive_name": "Island Street — store/warehouse (NIAH 50080342)",
+      "registration_number": "50080342",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4320",
+      "archive_name": "12 Usher's Island — house (NIAH 50080344)",
+      "registration_number": "50080344",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4321",
+      "archive_name": "14 Usher's Island — house (NIAH 50080345)",
+      "registration_number": "50080345",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4322",
+      "archive_name": "Saint Laurence Road — post box (NIAH 50080365)",
+      "registration_number": "50080365",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4323",
+      "archive_name": "726 South Circular Road — house (NIAH 50080480)",
+      "registration_number": "50080480",
+      "status": "MATCHED",
+      "official_name": "Saint James�s",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4324",
+      "archive_name": "Wood Quay — quay/wharf (NIAH 50080501)",
+      "registration_number": "50080501",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4325",
+      "archive_name": "Wood Quay — ward boundary marker (NIAH 50080503)",
+      "registration_number": "50080503",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4326",
+      "archive_name": "Merchants' Quay — ward boundary marker (NIAH 50080507)",
+      "registration_number": "50080507",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4327",
+      "archive_name": "9 Merchants' Quay — house (NIAH 50080510)",
+      "registration_number": "50080510",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4328",
+      "archive_name": "18-19 Merchants' Quay — house (NIAH 50080514)",
+      "registration_number": "50080514",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4329",
+      "archive_name": "Merchants' Quay — ward boundary marker (NIAH 50080516)",
+      "registration_number": "50080516",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-4330",
+      "archive_name": "Usher's Quay — ward boundary marker (NIAH 50080518)",
+      "registration_number": "50080518",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

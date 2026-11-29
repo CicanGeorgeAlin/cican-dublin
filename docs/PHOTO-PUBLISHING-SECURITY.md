@@ -12,7 +12,7 @@
 6. The browser automatically creates one compact WebP image (1,280 px maximum long edge, target 55 KB, hard publication ceiling 220 KB), then uploads that single file to the repository and appends the photo manifest.
 7. The public archive displays the uploaded photograph on the matching archive record after GitHub Pages deploys.
 
-No GPS permission, coordinates, location metadata, vault passphrase, export file or manual handoff is part of this workflow. Canvas re-encoding strips EXIF metadata. The original full-resolution file is not uploaded; only the compressed WebP derivatives are published.
+No GPS permission, coordinates, location metadata, vault passphrase, export file or manual handoff is part of this workflow. Canvas re-encoding strips EXIF metadata. The original full-resolution file is not uploaded; only the compressed WebP image is published.
 
 ## One-time GitHub App setup
 

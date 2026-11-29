@@ -174,7 +174,8 @@ if(mapFirstHome){
 }
 const archive=read("archive.html");
 for(const id of ["gallery","detail","detailBody","search","districtFilter","categoryFilter","pageSize","pagination"])assert.ok(archive.includes('id="'+id+'"'),"Archive page missing #"+id);
-assert.ok(archive.includes('Promise.all(["niah-registered-objects","sources","visual-assets","research","founder-photos"]'),"Archive must load the NIAH-only catalogue, sources, visuals, research and founder photos.");
+assert.ok(archive.includes('Promise.all(["niah-registered-objects","sources","visual-assets","research"]'),"Archive must load the canonical NIAH catalogue, sources, visuals and research without loading photo indexes globally.");
+assert.ok(archive.includes("loadFounderPhotoGallery(record)")&&archive.includes("photo-index/by-object"),"Archive must fetch a founder photo index only when its matching record is opened.");
 assert.ok(archive.includes("function renderResearch()"),"Archive must render the evidence-graded research feed.");
 assert.ok(archive.includes('id="research-feed"'),"Archive must expose the research feed.");
 assert.ok(archive.includes("visualAssets=visualData"),"Archive must assign visual inventory.");

@@ -43,7 +43,7 @@ The audit is deliberately read-only: it does not change public coordinates or ma
 |---|---|---|
 | `SOURCE_DERIVED` | Official NIAH point only | Keep provenance explicit; not exact-position verified |
 | `POINT_WITHIN_OFFICIAL_FOOTPRINT` | Existing point falls inside matched NIAH polygon | Building-level spatial corroboration; not entrance/micro-feature proof |
-| `POINT_OUTSIDE_OFFICIAL_FOOTPRINT_REVIEW_REQUIRED` | Existing point falls outside matched polygon | Investigate geometry, source point, registration match and mapping alignment; do not auto-correct |
+| `POINT_OUTSIDE_ALL_MATCHED_FOOTPRINTS_REVIEW_REQUIRED` | Existing point falls outside matched polygon | Investigate geometry, source point, registration match and mapping alignment; do not auto-correct |
 | `NO_FOOTPRINT_MATCH` | No polygon matched by registration number | Determine whether non-building asset, missing polygon or data conflict |
 | `FIELD_GPS_VERIFIED` | Founder records a field GPS fix at the actual target feature | Promote only with date, device/accuracy metadata, photographs and explicit target description |
 | `MICRO_FEATURE_POSITION_VERIFIED` | Individual detail is identified and physically positioned | Requires direct visual/field evidence; host-building point is insufficient |
@@ -66,7 +66,9 @@ Never fabricate a GPS accuracy radius. If the device does not report accuracy, s
 
 - Never overwrite an official NIAH coordinate merely because a footprint centroid looks better.
 - A point inside a polygon supports building-level alignment, not exact entrance positioning.
-- A point outside a polygon is a review flag, not proof that the NIAH coordinate is wrong; projection, footprint coverage, parcel/site layout and source vintages must be checked.
+- A point on a polygon boundary is ambiguous and requires review; do not silently classify it as inside or outside.
+- A point outside all matched polygons is a review flag, not proof that the NIAH coordinate is wrong; projection, footprint coverage, parcel/site layout and source vintages must be checked.
+- Multiple footprint polygons for one registration may be legitimate parts of a larger registered site; assess the full group before drawing conclusions.
 - For multi-building sites, distinguish the registered site from each component structure.
 - For micro-features, create or retain a separate child object with its own evidence and location rather than reusing a host building's point as if exact.
 - Keep source-derived, footprint-corroborated, imagery-estimated and founder-field-verified positions visibly distinct.

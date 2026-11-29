@@ -20,7 +20,7 @@ Prepare the existing archive to accept founder photographs without downloading t
 
 ```text
 Phone camera
-  -> browser WebP compression (1280 px max, 55 KB target, 90 KB hard limit)
+  -> browser WebP compression (1280 px max, 55 KB target, 80 KB hard limit)
   -> GitHub repository image asset
   -> per-object JSON photo index
   -> visitor opens matching archive record
@@ -50,7 +50,7 @@ V1 is sized around the current 7,535-record photographic target and one primary 
 | Hard maximum per image | 90 KB |
 | Worst-case image storage | ~678 MB |
 
-The estimates exclude the rest of the website, JSON catalogues, Git history and deployment overhead. Before bulk publication, measure the actual GitHub Pages artifact and preserve a substantial margin below the 1 GB published-site limit. Stop uploads if the measured site approaches the safety threshold. No paid upgrade or paid storage is enabled by this plan.
+The current repository tree contains approximately 184 MiB of files outside `.github` (sum of tracked file sizes; this is a planning estimate, not the measured Pages artifact). At 7,535 images, the target image budget is approximately 405 MiB, producing an estimated total near 589 MiB. At the 80 KiB hard ceiling, the image budget is approximately 589 MiB, producing an estimated total near 773 MiB. These estimates exclude deployment overhead and any future site growth. Before bulk publication, measure the actual GitHub Pages artifact and preserve a substantial margin below the 1 GB published-site limit. Stop uploads if the measured site approaches the safety threshold. No paid upgrade or paid storage is enabled by this plan.
 
 V1 allows one primary founder photo per archive record. Additional views require a separate capacity design. The architecture must not silently expand beyond the free hosting budget.
 

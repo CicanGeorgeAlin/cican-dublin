@@ -1,0 +1,40 @@
+name: Correct NIAH 50080323 Source Page Reference
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fix-niah-50080323-source-reference.mjs"
+      - ".github/workflows/fix-niah-50080323-source-reference.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  correct-source-reference:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Correct source registry reference
+        run: node scripts/fix-niah-50080323-source-reference.mjs
+      - name: Commit corrected source reference
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sources.json
+          if git diff --cached --quiet; then
+            echo "Source reference already correct."
+            exit 0
+          fi
+          git commit -m "Correct Guinness Brewery EIAR page reference"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

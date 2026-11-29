@@ -1,38 +1,38 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-const app = fs.readFileSync("field/field.js", "utf8");
-const page = fs.readFileSync("field/index.html", "utf8");
-const schema = JSON.parse(fs.readFileSync("schemas/field-observation.schema.json", "utf8"));
-const photoSchema = schema.$defs.photo;
-test("Field Recorder preserves the untouched original and creates WebP derivatives", () => {
-  assert.match(app, /bytes:await fileToArrayBuffer\(file\)/);
-  assert.match(app, /makeWebpVariant\(decoded,1440,120\*1024,0\.76\)/);
-  assert.match(app, /makeWebpVariant\(decoded,360,18\*1024,0\.62\)/);
-  assert.match(app, /blob\.type!=="image\/webp"/);
-  assert.match(app, /imageOrientation:"from-image"/);
-  assert.match(app, /variant:"original"/);
-  assert.match(app, /variantId=photo\.id\+":"\+variant/);
+const app=fs.readFileSync("field/field.js","utf8");
+const page=fs.readFileSync("field/index.html","utf8");
+const archive=fs.readFileSync("archive.html","utf8");
+const manifest=JSON.parse(fs.readFileSync("data/founder-photos.json","utf8"));
+const schema=JSON.parse(fs.readFileSync("schemas/founder-photo.schema.json","utf8"));
+test("photo-first recorder has no GPS or coordinate workflow",()=>{
+ assert.doesNotMatch(app,/navigator\.geolocation|gpsSamples|startGps|capture-gps|latitude|longitude/);
+ assert.doesNotMatch(page,/GPS|coordinates|vault passphrase/i);
 });
-test("original photographs and WebP variants are encrypted in the local vault", () => {
-  assert.match(app, /const encrypted=await encryptBytes\(photo\.bytes\)/);
-  assert.match(app, /encoded=await encryptBytes\(item\.bytes\)/);
-  assert.match(app, /async function exportBackup\(\)/);
+test("camera capture is compressed into lightweight WebP derivatives",()=>{
+ assert.match(page,/capture="environment"/);
+ assert.match(app,/makeVariant\(source,1440,120\*1024/);
+ assert.match(app,/makeVariant\(source,360,18\*1024/);
+ assert.match(app,/image\/webp/);
+ assert.match(app,/exif_removed:true/);
 });
-test("review handoff contains WebP derivatives, not full-resolution original bytes", () => {
-  assert.match(app, /CICAN_FOUNDER_FIELD_HANDOFF_V2/);
-  assert.match(app, /detail_webp/);
-  assert.match(app, /thumbnail_webp/);
-  assert.match(app, /original_preserved_in_encrypted_vault:true/);
-  assert.doesNotMatch(app, /data_base64:b64\(plain\)/);
+test("photograph uploads directly to the repository after capture",()=>{
+ assert.match(app,/login\/device\/code/);
+ assert.match(app,/repository_id:REPOSITORY_ID/);
+ assert.match(app,/assets\/founder-photos/);
+ assert.match(app,/data\/founder-photos\.json/);
+ assert.match(app,/FOUNDER_CREATED_PERMISSION_CONFIRMED/);
 });
-test("mobile recorder explains the image limits and supported formats", () => {
-  assert.match(page, /image\/jpeg,image\/png,image\/webp/);
-  assert.match(page, /target ≤120 KB/);
-  assert.match(page, /target ≤18 KB/);
-  assert.match(page, /originals remain in your encrypted backup/);
+test("public archive displays uploaded founder photos against their selected record",()=>{
+ assert.match(archive,/founder-photos/);
+ assert.match(archive,/founderRecordPhotos/);
+ assert.match(archive,/OPEN PHOTO UPLOADER/);
 });
-test("field observation schema records WebP sizes and dimensions", () => {
-  for (const key of ["webp_detail_mime_type","webp_detail_size_bytes","webp_detail_width","webp_detail_height","webp_thumbnail_mime_type","webp_thumbnail_size_bytes","webp_thumbnail_width","webp_thumbnail_height","webp_thumbnail_target_met"]) assert.ok(photoSchema.properties[key], "Missing photo metadata property: " + key);
-  assert.equal(photoSchema.additionalProperties, false);
+test("founder photo manifest starts empty and has a strict schema",()=>{
+ assert.deepEqual(manifest,{schema_version:1,photos:[]});
+ assert.equal(schema.type,"object");
+ assert.ok(schema.required.includes("object_id"));
+ assert.ok(schema.required.includes("detail_url"));
+ assert.ok(schema.required.includes("thumbnail_url"));
 });

@@ -101,7 +101,7 @@ for(const [label,url] of [["object catalogue",'const DATA_URL="../data/niah-regi
 assert.ok(serviceWorker.includes('"../data/niah-registered-objects.json"')&&serviceWorker.includes('"../data/sources.json"')&&serviceWorker.includes('"../data/visual-assets.json"'),"App service worker must cache the canonical root data files.");
 assert.ok(mapApp.includes('navigator.serviceWorker.register("../service-worker.js",{scope:"../"})'),"Map app must register the root-scoped service worker so the public homepage is controlled.");
 assert.ok(rootServiceWorker.includes('"./index.html"')&&rootServiceWorker.includes('"./data/niah-registered-objects.json"')&&rootServiceWorker.includes('"./data/sources.json"')&&rootServiceWorker.includes('"./data/visual-assets.json"'),"Root service worker must cache the public homepage and canonical archive data.");
-assert.ok(/isArchiveData=\/\\.json\$\/i/.test(rootServiceWorker),"Root service worker must correctly detect JSON archive requests.");
+assert.ok(rootServiceWorker.includes("const ARCHIVE_DATA_PATHS=new Set")&&rootServiceWorker.includes("const isArchiveData=ARCHIVE_DATA_PATHS.has(url.pathname)"),"Root service worker must correctly identify the explicit JSON archive paths.");
 assert.ok(mapApp.includes("const walk=isValidPoint(r)?")&&mapApp.includes("LOCATION NOT MAPPED"),"Unmapped records must never receive broken walking directions.");
 assert.ok(mapApp.includes('const DATA_URL="../data/niah-registered-objects.json"'),"Map must load the NIAH-only Stage 1 catalogue.");
 assert.ok(mapApp.includes("Promise.all([fetch(DATA_URL")&&mapApp.includes("fetch(SOURCES_URL")&&mapApp.includes("fetch(VISUALS_URL"),"Archive datasets must load concurrently to reduce initial wait time.");

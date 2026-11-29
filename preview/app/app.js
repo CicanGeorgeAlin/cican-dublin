@@ -192,7 +192,11 @@ async function start(){
    $("catalogue-status").textContent="MAP OFFLINE — LOADING ARCHIVE LIST";
    $("map").innerHTML='<div class="map-fallback"><b>MAP TEMPORARILY UNAVAILABLE</b><span>The archive list remains available below.</span></div>';
   }
- })();
+ })().catch(error=>{
+  console.error("Map startup failed",error);
+  $("catalogue-status").textContent="MAP OFFLINE — LOADING ARCHIVE LIST";
+  $("map").innerHTML='<div class="map-fallback"><b>MAP TEMPORARILY UNAVAILABLE</b><span>The archive list remains available below.</span></div>';
+ });
  try{
   void mapPromise;
   const [res,sourceResponse,visualResponse]=await archivePromise;

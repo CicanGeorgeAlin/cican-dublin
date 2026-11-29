@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:34:59.601Z",
+  "audited_at": "2026-11-29T00:36:06.331Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 6401,
-  "unique_archive_reference_count": 6401,
+  "archive_record_count": 6501,
+  "unique_archive_reference_count": 6501,
   "counts": {
-    "MATCHED": 6401
+    "MATCHED": 6501
   },
   "all_records_matched": true,
   "results": [
@@ -64018,6 +64018,1006 @@
       "archive_id": "DUB-BLD-5808",
       "archive_name": "37 Fitzwilliam Street Upper — house (NIAH 50930096)",
       "registration_number": "50930096",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5809",
+      "archive_name": "36 Fitzwilliam Street Upper — house (NIAH 50930097)",
+      "registration_number": "50930097",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5810",
+      "archive_name": "35 Fitzwilliam Street Upper — house (NIAH 50930098)",
+      "registration_number": "50930098",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5811",
+      "archive_name": "34 Fitzwilliam Street Upper — house (NIAH 50930099)",
+      "registration_number": "50930099",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5812",
+      "archive_name": "33 Fitzwilliam Street Upper — house (NIAH 50930100)",
+      "registration_number": "50930100",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5813",
+      "archive_name": "32 Fitzwilliam Street Upper — house (NIAH 50930101)",
+      "registration_number": "50930101",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5814",
+      "archive_name": "31 Fitzwilliam Street Upper — house (NIAH 50930102)",
+      "registration_number": "50930102",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5815",
+      "archive_name": "30 Fitzwilliam Street Upper — house (NIAH 50930103)",
+      "registration_number": "50930103",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5816",
+      "archive_name": "28 Fitzwilliam Street Upper — house (NIAH 50930105)",
+      "registration_number": "50930105",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5817",
+      "archive_name": "27 Fitzwilliam Street Upper — house (NIAH 50930106)",
+      "registration_number": "50930106",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5818",
+      "archive_name": "26 Fitzwilliam Street Upper — house (NIAH 50930107)",
+      "registration_number": "50930107",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5819",
+      "archive_name": "25 Fitzwilliam Street Upper — house (NIAH 50930108)",
+      "registration_number": "50930108",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5820",
+      "archive_name": "24 Fitzwilliam Street Upper — house (NIAH 50930109)",
+      "registration_number": "50930109",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5821",
+      "archive_name": "23 Fitzwilliam Street Upper — house (NIAH 50930110)",
+      "registration_number": "50930110",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5822",
+      "archive_name": "22 Fitzwilliam Street Upper — house (NIAH 50930111)",
+      "registration_number": "50930111",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5823",
+      "archive_name": "1 Fitzwilliam Square — house (NIAH 50930112)",
+      "registration_number": "50930112",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5824",
+      "archive_name": "2 Fitzwilliam Square — house (NIAH 50930113)",
+      "registration_number": "50930113",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5825",
+      "archive_name": "3 Fitzwilliam Square — house (NIAH 50930114)",
+      "registration_number": "50930114",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5826",
+      "archive_name": "4 Fitzwilliam Square — house (NIAH 50930115)",
+      "registration_number": "50930115",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5827",
+      "archive_name": "5 Fitzwilliam Square — house (NIAH 50930116)",
+      "registration_number": "50930116",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5828",
+      "archive_name": "6 Fitzwilliam Square — house (NIAH 50930117)",
+      "registration_number": "50930117",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5829",
+      "archive_name": "7 Fitzwilliam Square — house (NIAH 50930118)",
+      "registration_number": "50930118",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5830",
+      "archive_name": "8 Fitzwilliam Square — house (NIAH 50930119)",
+      "registration_number": "50930119",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5831",
+      "archive_name": "9 Fitzwilliam Square — house (NIAH 50930120)",
+      "registration_number": "50930120",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5832",
+      "archive_name": "10 Fitzwilliam Square — house (NIAH 50930121)",
+      "registration_number": "50930121",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5833",
+      "archive_name": "11 Fitzwilliam Square — house (NIAH 50930122)",
+      "registration_number": "50930122",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5834",
+      "archive_name": "12 Fitzwilliam Square — house (NIAH 50930123)",
+      "registration_number": "50930123",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5835",
+      "archive_name": "13 Fitzwilliam Square — house (NIAH 50930124)",
+      "registration_number": "50930124",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5836",
+      "archive_name": "14 Fitzwilliam Square — house (NIAH 50930125)",
+      "registration_number": "50930125",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5837",
+      "archive_name": "15 Fitzwilliam Square — house (NIAH 50930126)",
+      "registration_number": "50930126",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5838",
+      "archive_name": "16 Fitzwilliam Square — house (NIAH 50930127)",
+      "registration_number": "50930127",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5839",
+      "archive_name": "17 Fitzwilliam Square — house (NIAH 50930128)",
+      "registration_number": "50930128",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5840",
+      "archive_name": "1 Fitzwilliam Place — house (NIAH 50930129)",
+      "registration_number": "50930129",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5841",
+      "archive_name": "2 Fitzwilliam Place — house (NIAH 50930130)",
+      "registration_number": "50930130",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5842",
+      "archive_name": "3 Fitzwilliam Place — house (NIAH 50930131)",
+      "registration_number": "50930131",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5843",
+      "archive_name": "4 Fitzwilliam Place — house (NIAH 50930132)",
+      "registration_number": "50930132",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5844",
+      "archive_name": "5 Fitzwilliam Place — house (NIAH 50930133)",
+      "registration_number": "50930133",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5845",
+      "archive_name": "6 Fitzwilliam Place — house (NIAH 50930134)",
+      "registration_number": "50930134",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5846",
+      "archive_name": "7 Fitzwilliam Place — house (NIAH 50930135)",
+      "registration_number": "50930135",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5847",
+      "archive_name": "8 Fitzwilliam Place — house (NIAH 50930136)",
+      "registration_number": "50930136",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5848",
+      "archive_name": "9 Fitzwilliam Place — house (NIAH 50930137)",
+      "registration_number": "50930137",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5849",
+      "archive_name": "10 Fitzwilliam Place — house (NIAH 50930138)",
+      "registration_number": "50930138",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5850",
+      "archive_name": "11 Fitzwilliam Place — house (NIAH 50930139)",
+      "registration_number": "50930139",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5851",
+      "archive_name": "12 Fitzwilliam Place — house (NIAH 50930140)",
+      "registration_number": "50930140",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5852",
+      "archive_name": "13 Fitzwilliam Place — house (NIAH 50930141)",
+      "registration_number": "50930141",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5853",
+      "archive_name": "14 Fitzwilliam Place — house (NIAH 50930142)",
+      "registration_number": "50930142",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5854",
+      "archive_name": "15 Fitzwilliam Place — house (NIAH 50930143)",
+      "registration_number": "50930143",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5855",
+      "archive_name": "16 Fitzwilliam Place — house (NIAH 50930144)",
+      "registration_number": "50930144",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5856",
+      "archive_name": "17 Fitzwilliam Place — house (NIAH 50930145)",
+      "registration_number": "50930145",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5857",
+      "archive_name": "18 Fitzwilliam Place — house (NIAH 50930146)",
+      "registration_number": "50930146",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5858",
+      "archive_name": "19 Fitzwilliam Place — house (NIAH 50930147)",
+      "registration_number": "50930147",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5859",
+      "archive_name": "20 Fitzwilliam Place — house (NIAH 50930148)",
+      "registration_number": "50930148",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5860",
+      "archive_name": "21 Fitzwilliam Place — house (NIAH 50930149)",
+      "registration_number": "50930149",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5861",
+      "archive_name": "22 Fitzwilliam Place — house (NIAH 50930150)",
+      "registration_number": "50930150",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5862",
+      "archive_name": "23 Fitzwilliam Place — house (NIAH 50930151)",
+      "registration_number": "50930151",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5863",
+      "archive_name": "24 Fitzwilliam Place — house (NIAH 50930152)",
+      "registration_number": "50930152",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5864",
+      "archive_name": "39 Fitzwilliam Street Upper — house (NIAH 50930156)",
+      "registration_number": "50930156",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5865",
+      "archive_name": "40 Fitzwilliam Street Upper — house (NIAH 50930157)",
+      "registration_number": "50930157",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5866",
+      "archive_name": "41 Fitzwilliam Street Upper — house (NIAH 50930158)",
+      "registration_number": "50930158",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5867",
+      "archive_name": "112A-112B Baggot Street Lower — stables (NIAH 50930159)",
+      "registration_number": "50930159",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5868",
+      "archive_name": "110 Baggot Street Lower — house (NIAH 50930162)",
+      "registration_number": "50930162",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5869",
+      "archive_name": "108 Baggot Street Lower — house (NIAH 50930164)",
+      "registration_number": "50930164",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5870",
+      "archive_name": "107 Baggot Street Lower — house (NIAH 50930165)",
+      "registration_number": "50930165",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5871",
+      "archive_name": "106 Baggot Street Lower — house (NIAH 50930166)",
+      "registration_number": "50930166",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5872",
+      "archive_name": "105 Baggot Street Lower — house (NIAH 50930167)",
+      "registration_number": "50930167",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5873",
+      "archive_name": "95 Baggot Street Lower — house (NIAH 50930177)",
+      "registration_number": "50930177",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5874",
+      "archive_name": "91 Baggot Street Lower — house (NIAH 50930181)",
+      "registration_number": "50930181",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5875",
+      "archive_name": "90 Baggot Street Lower — house (NIAH 50930182)",
+      "registration_number": "50930182",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5876",
+      "archive_name": "89 Baggot Street Lower — house (NIAH 50930183)",
+      "registration_number": "50930183",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5877",
+      "archive_name": "88 Baggot Street Lower — house (NIAH 50930184)",
+      "registration_number": "50930184",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0131",
+      "archive_name": "Wilton Terrace — gates/railings/walls (NIAH 50930185)",
+      "registration_number": "50930185",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5878",
+      "archive_name": "2 Wilton Place — house (NIAH 50930187)",
+      "registration_number": "50930187",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5879",
+      "archive_name": "3 Wilton Place — house (NIAH 50930188)",
+      "registration_number": "50930188",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5880",
+      "archive_name": "4 Wilton Place — house (NIAH 50930189)",
+      "registration_number": "50930189",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5881",
+      "archive_name": "5 Wilton Place — house (NIAH 50930190)",
+      "registration_number": "50930190",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5882",
+      "archive_name": "6 Wilton Place — house (NIAH 50930191)",
+      "registration_number": "50930191",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5883",
+      "archive_name": "Wilton Place — fountain (NIAH 50930192)",
+      "registration_number": "50930192",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5884",
+      "archive_name": "28 Fitzwilliam Place — house (NIAH 50930193)",
+      "registration_number": "50930193",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5885",
+      "archive_name": "29 Fitzwilliam Place — house (NIAH 50930194)",
+      "registration_number": "50930194",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5886",
+      "archive_name": "30 Fitzwilliam Place — house (NIAH 50930195)",
+      "registration_number": "50930195",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5887",
+      "archive_name": "31 Fitzwilliam Place — house (NIAH 50930196)",
+      "registration_number": "50930196",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5888",
+      "archive_name": "32 Fitzwilliam Place — house (NIAH 50930197)",
+      "registration_number": "50930197",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5889",
+      "archive_name": "33 Fitzwilliam Place — house (NIAH 50930198)",
+      "registration_number": "50930198",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5890",
+      "archive_name": "34 Fitzwilliam Place — house (NIAH 50930199)",
+      "registration_number": "50930199",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5891",
+      "archive_name": "35 Fitzwilliam Place — house (NIAH 50930200)",
+      "registration_number": "50930200",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5892",
+      "archive_name": "36 Fitzwilliam Place — house (NIAH 50930201)",
+      "registration_number": "50930201",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5893",
+      "archive_name": "37 Fitzwilliam Place — house (NIAH 50930202)",
+      "registration_number": "50930202",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5894",
+      "archive_name": "38 Fitzwilliam Place — house (NIAH 50930203)",
+      "registration_number": "50930203",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5895",
+      "archive_name": "39 Fitzwilliam Place — house (NIAH 50930204)",
+      "registration_number": "50930204",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5896",
+      "archive_name": "40 Fitzwilliam Place — house (NIAH 50930205)",
+      "registration_number": "50930205",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5897",
+      "archive_name": "41 Fitzwilliam Place — house (NIAH 50930206)",
+      "registration_number": "50930206",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5898",
+      "archive_name": "42 Fitzwilliam Place — house (NIAH 50930207)",
+      "registration_number": "50930207",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5899",
+      "archive_name": "44 Fitzwilliam Place — house (NIAH 50930209)",
+      "registration_number": "50930209",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5900",
+      "archive_name": "19 Fitzwilliam Square — house (NIAH 50930212)",
+      "registration_number": "50930212",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5901",
+      "archive_name": "20 Fitzwilliam Square — house (NIAH 50930213)",
+      "registration_number": "50930213",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5902",
+      "archive_name": "21 Fitzwilliam Square — house (NIAH 50930214)",
+      "registration_number": "50930214",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5903",
+      "archive_name": "22 Fitzwilliam Square — house (NIAH 50930215)",
+      "registration_number": "50930215",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5904",
+      "archive_name": "23 Fitzwilliam Square — house (NIAH 50930216)",
+      "registration_number": "50930216",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5905",
+      "archive_name": "24 Fitzwilliam Square — house (NIAH 50930217)",
+      "registration_number": "50930217",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5906",
+      "archive_name": "25 Fitzwilliam Square — house (NIAH 50930218)",
+      "registration_number": "50930218",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5907",
+      "archive_name": "27 Fitzwilliam Square — house (NIAH 50930220)",
+      "registration_number": "50930220",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

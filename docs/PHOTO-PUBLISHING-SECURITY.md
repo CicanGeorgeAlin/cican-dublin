@@ -30,7 +30,7 @@ The archive no longer downloads a global photo manifest on startup. Opening a re
 
 ## Free-hosting budget
 
-V1 targets one primary founder photograph per archive record. The target image size is 55 KB; the hard ceiling is 80 KB. For 7,535 photographs, the target image storage is approximately 405 MiB (425 MB), and the hard-ceiling estimate is approximately 589 MiB (618 MB). The existing repository tree is approximately 184 MiB before photographs, so the conservative combined estimate is approximately 773 MiB. These are planning estimates, not the measured GitHub Pages artifact. Measure the actual published site before bulk upload and retain a safety margin below the 1 GB Pages limit.
+V1 targets one primary founder photograph per archive record. The target image size is 55 KB; the hard ceiling is 80 KB. For 7,535 photographs, the target image storage is approximately 405 MiB (425 MB), and the hard-ceiling estimate is approximately 589 MiB (618 MB). The existing repository tree is approximately 184 MiB before photographs, so the target combined estimate is approximately 677 MiB and the conservative maximum estimate is approximately 773 MiB. These are planning estimates, not the measured GitHub Pages artifact. Measure the actual published site before bulk upload and retain a safety margin below the 1 GB Pages limit.
 
 V1 intentionally does not promise unlimited additional angles per location. A multi-image gallery or external storage provider requires a separately reviewed capacity plan and explicit approval before any paid service is enabled.
 

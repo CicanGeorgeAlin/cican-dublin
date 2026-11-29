@@ -34,12 +34,28 @@ test("archive place details offer CICAN walking navigation and a coordinate-base
   assert.match(app, /google\.com\/maps\/dir\//);
   assert.match(app, /encodeURIComponent\(Number\(r\.latitude\)\+","\+Number\(r\.longitude\)\)/);
   assert.match(app, /This destination is a reference point, not a confirmed exact object position or public entrance/);
-  assert.match(app, /coordinate_status==="FIELD_VERIFIED"/);
-  assert.match(app, /coordinate_role/);
+  assert.match(app, /function coordinateNavigationTrust\(record\)/);
   assert.match(html, /id="navigation-panel"/);
   assert.match(html, /id="locate-button"/);
   assert.match(app, /new URLSearchParams\(location\.search\)\.get\("destination"\)/);
 });;;
+
+
+test("coordinate trust requires field verification plus an explicit exact-object or public-entrance role", () => {
+  const start = app.indexOf("function coordinateNavigationTrust");
+  const end = app.indexOf("\\n", start);
+  assert.ok(start >= 0 && end > start, "coordinate trust helper must be present");
+  const context = {};
+  vm.createContext(context);
+  vm.runInContext(app.slice(start, end), context);
+  const trust = record => context.coordinateNavigationTrust(record);
+  assert.equal(trust({ coordinate_status: "SOURCE_DERIVED", coordinate_role: "EXACT_OBJECT_POSITION" }).verified, false);
+  assert.equal(trust({ coordinate_status: "FIELD_VERIFIED" }).verified, false);
+  assert.equal(trust({ coordinate_status: "FIELD_VERIFIED", coordinate_role: "EXACT_OBJECT_POSITION" }).verified, true);
+  assert.equal(trust({ coordinate_status: "FIELD_VERIFIED", coordinate_role: "PUBLIC_ENTRANCE" }).verified, true);
+  assert.equal(trust({ coordinate_status: "UNKNOWN", coordinate_role: "PUBLIC_ENTRANCE" }).verified, false);
+  assert.equal(trust({}).reference, true);
+});
 
 test("walking route requests use live GPS origin and archived destination with pedestrian costing", () => {
   assert.match(app, /state\.locationLastFix/);

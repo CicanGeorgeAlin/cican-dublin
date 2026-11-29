@@ -18,7 +18,8 @@ When the founder says **Continue** in this project:
 3. Prioritise records with no usable visual reference, then improve weak coverage (context-only, low-resolution, inaccessible or poorly matched images).
 4. Research in parallel across NIAH / Buildings of Ireland, NIAH image galleries and datasets, NIAH National Thatch Census, local-authority heritage sources, Irish Architectural Archive, National Library of Ireland, Dublin City Archives, National Monuments Service records, Wikimedia Commons, Geograph and other credible institutional collections.
 5. Search using the exact NIAH registration number, CICAN archive ID, current and historic names, address, street, architect, and known alternate spellings.
-6. Continue through multiple records per batch while maintaining exact identity and rights checks. Report the batch range and exact number of records processed.
+6. **Batch target: 50–100 NIAH registration numbers per Continue command**, with a stretch target above 100 when bulk source data makes it practical. This is a target, not a reason to lower verification quality. If a source endpoint is blocked, report the actual number completed and move to other accessible sources.
+7. Continue through multiple records per batch while maintaining exact identity and rights checks. Report the batch range and exact number of records processed.
 
 ## Evidence and matching rules
 
@@ -64,7 +65,7 @@ Each candidate should record, where known:
 
 For each Continue batch:
 
-1. Search and inspect the highest practical number of records.
+1. Search and inspect 50–100 registration numbers per batch where source access permits; process more when bulk datasets allow.
 2. Deduplicate against existing visual-assets and source registries.
 3. Add fully evidenced, rights-cleared image references to the staging data only.
 4. Add link-only leads for rights-restricted or unclear candidates, without re-hosting.
@@ -92,4 +93,4 @@ For each Continue batch:
 
 ## First batch target
 
-Start with records that have no image reference and are likely to have authoritative NIAH gallery images. Prioritise NIAH image-gallery discovery by registration number, then cross-check the NIAH National Thatch Census and institutional Dublin photographic collections. Produce a machine-readable candidate manifest plus a human-readable batch report. Do not bulk-download/re-host NIAH images until reuse permission is established.
+Start with records that have no image reference and are likely to have authoritative NIAH gallery images. Prioritise bulk harvesting of NIAH image links from the official NIAH Buildings Open Data Feature Service (including IMAGE_LINK and WEBSITE_LINK), then cross-check the National Thatch Census Image_Link field and institutional Dublin photographic collections. Target 50–100 registration numbers per Continue batch, and exceed that where safely possible. Produce a machine-readable candidate manifest plus a human-readable batch report. Do not bulk-download/re-host NIAH images until reuse permission is established.

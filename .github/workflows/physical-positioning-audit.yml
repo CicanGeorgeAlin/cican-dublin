@@ -32,7 +32,8 @@ jobs:
           if (report.audit_row_count !== report.records.length) throw new Error('Audit row count mismatch.');
           if (report.records.length < catalogue.length) throw new Error('At least one catalogue record has no positioning outcome.');
           const represented = new Set(report.records.map(row => row.registration_number));
-          const missing = [...new Set(catalogue.map(row => String(row.national_inventory_reference ?? '').replace(/\\D/g, '').padStart(8, '0')).filter(Boolean))].filter(reg => !represented.has(reg));
+          const catalogueRegs = catalogue.map(row => { const digits = String(row.national_inventory_reference ?? '').replace(/\\D/g, ''); return digits ? digits.padStart(8, '0') : null; }).filter(Boolean);
+          const missing = [...new Set(catalogueRegs)].filter(reg => !represented.has(reg));
           if (missing.length) throw new Error(`Missing registration outcomes: ${missing.length}`);
           console.log(`Validated ${report.records.length} positioning rows across ${represented.size} registrations.`);
           NODE

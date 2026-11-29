@@ -1,0 +1,171 @@
+{
+  "batch_id":"PHYSICAL-POSITIONING-REVIEW-014",
+  "project":"CICAN DUBLIN",
+  "created_at":"2026-11-29",
+  "scope":"Five further near-boundary records reviewed using official NIAH records, Fingal planning/heritage sources and the completed official-footprint audit.",
+  "safety":{
+    "production_coordinates_changed":false,
+    "map_pins_changed":false,
+    "field_gps_verified_by_founder":false,
+    "coordinate_promotions":false,
+    "coordinate_method":"NIAH individual-page pairs in this batch are interpreted provisionally as Irish Grid EPSG:29902. Fingal's Broadmeadow Way table explicitly provides ITM coordinates for 11336001. The NIAH download service states that its authoritative data provides coordinates in ITM, latitude/longitude and National Grid; the official CSV/GIS export should be treated as the final CRS authority. All distances are approximate."
+  },
+  "records":[
+    {
+      "registration_number":"11201146",
+      "archive_id":"DUB-MON-0031",
+      "catalogue_title":"Lucan House",
+      "verified_niah_asset_title":"Sarsfield's Monument, Lucan House Demesne",
+      "asset_form":"Triangular-plan limestone monument, c.1790, on an elevated earthen mound with narrow steps; Greek classical decoration, carved tortoises and urn finial",
+      "current_catalogue_point_wgs84":{"latitude":53.356685,"longitude":-6.45288},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11201146",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11201146/sarsfield-monument-lucan-house-demesne-lucan-south-dublin-county",
+        "source_detail":"The record is displayed under the Lucan House location heading, but its original use and in-use category are both Monument. The description identifies Sarsfield's Monument and notes that it was formerly located to the west within the demesne before being moved to its present elevated position.",
+        "raw_coordinates":{"easting":303062,"northing":235142,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.3566818987,"longitude":-6.4528570812,"distance_to_current_catalogue_point_m":1.6}
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":56129,
+        "matched_footprint_name":"Sarsfield Monument",
+        "matched_footprint_address":"Lucan House Demesne, Lucan",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":23,
+        "centroid_distance_m_review_only":26,
+        "centroid_wgs84_review_only":{"latitude":53.3568351098,"longitude":-6.4525799155},
+        "note":"The named footprint independently identifies the monument, not the country house. The NIAH page-coordinate transformation agrees with the current archive point to about 1.6 m, even though the point is 23 m outside the footprint boundary."
+      },
+      "assessment":"POSITION_STRONGLY_CORROBORATED; CATALOGUE_TITLE_IS_WRONG_OR_AMBIGUOUS; NIAH_RECORD_IS_SARSFIELD_MONUMENT_NOT_LUCAN_HOUSE",
+      "recommended_action":"Do not move the point. Correct the catalogue title/description only after a controlled metadata review so the object is named Sarsfield's Monument. Keep it distinct from NIAH 11201148 Lucan House and other separately registered demesne features. Field-check the monument mound and current position because NIAH says it was moved historically.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11305017",
+      "archive_id":"DUB-INF-0200",
+      "catalogue_title":"Balbriggan Harbour — lighthouse",
+      "asset_form":"Lighthouse built 1761, tapered circular-plan structure with lantern, railed walkway, adjoining entrance building, steps and flanking rubble walls",
+      "current_catalogue_point_wgs84":{"latitude":53.61298,"longitude":-6.17841},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11305017",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11305017/balbriggan-harbour-balbriggan-balbriggan-dublin",
+        "source_detail":"NIAH identifies the 1761 lighthouse and describes the circular tower, lantern, railed walkway, adjoining entrance building and flanking walls. Published coordinate pair 320584,264085.",
+        "raw_coordinates":{"easting":320584,"northing":264085,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.6128966067,"longitude":-6.1787249924,"distance_to_current_catalogue_point_m":22.8}
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":59604,
+        "matched_footprint_name":"Balbriggan Lighthouse",
+        "matched_footprint_address":"Balbriggan Harbour, Balbriggan",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":19.7,
+        "centroid_distance_m_review_only":22.2,
+        "centroid_wgs84_review_only":{"latitude":53.6129203868,"longitude":-6.1787306187},
+        "note":"The current point and NIAH page-coordinate transformation are both about 22–23 m from the matched named footprint centroid. The record includes several physical components, so a point may represent the tower, entrance or lighthouse structure as a whole."
+      },
+      "assessment":"NAMED_LIGHTHOUSE_FOOTPRINT_CONFIRMS_ASSET; CURRENT_POINT_AND_PROVISIONAL_NIAH_POINT_BOTH_APPROX_22M_FROM_CENTROID; REFERENCE_POINT_POLICY_UNRESOLVED",
+      "recommended_action":"Do not snap the point to the polygon centroid. Field-check the tower base, adjoining entrance building and stair/door arrangement. Define whether the archive point represents the tower base, entrance threshold or a stable central reference for the whole lighthouse before any adjustment.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11336001",
+      "archive_id":"DUB-INF-0397",
+      "catalogue_title":"The Square — water pump (NIAH 11336001)",
+      "asset_form":"Cast-iron water pump, c.1890, on a limestone plinth",
+      "current_catalogue_point_wgs84":{"latitude":53.48522,"longitude":-6.154266},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11336001",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11336001/the-square-donabate-donabate-co-dublin",
+        "source_detail":"NIAH describes a cast-iron water pump c.1890 on a limestone plinth and publishes 322592,249921.",
+        "raw_coordinates":{"easting":322592,"northing":249921,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.4852383417,"longitude":-6.1539479268,"distance_to_current_catalogue_point_m":21.2}
+      },
+      "independent_authority_evidence":{
+        "source":"Fingal Way Constraints Study, January 2020, Table 3 NIAH structures; and Broadmeadow Way EIAR Constraints Report Appendix 1",
+        "source_urls":[
+          "https://www.fingal.ie/sites/default/files/2021-04/fcw-constraints-study.pdf",
+          "https://consult.fingal.ie/ga/system/files/materials/12446/Broadmeadow%20Way-Vol%204A-EIAR%20Constraints%20Report%20Appendix%201%20%28May%202019%29.pdf"
+        ],
+        "source_detail":"Fingal's constraints study lists NIAH 11336001 as a water pump in Donabate and describes a nineteenth-century cast-iron pump with rounded profile on a limestone plinth. The Broadmeadow Way appendix supplies ITM 722514,749946 for the NIAH registration. A separate constraints-study table gives a nearby point X 722491,Y 749943; that discrepancy between authority tables itself warrants care.",
+        "explicit_itm_coordinates":{"easting":722514,"northing":749946,"crs":"EPSG:2157"},
+        "itm_transform":{"latitude":53.4852360956,"longitude":-6.1543335718,"distance_to_current_catalogue_point_m":4.8},
+        "difference_between_niah_page_transform_and_itm_transform_m":25.6
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":59985,
+        "matched_footprint_name":"Unnamed footprint",
+        "matched_footprint_address":"Donabate",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":19.2,
+        "centroid_distance_m_review_only":26.7,
+        "centroid_wgs84_review_only":{"latitude":53.4850855622,"longitude":-6.1539318838},
+        "note":"A building footprint is not an appropriate primary test for a freestanding pump. The ITM coordinate from the Broadmeadow Way appendix is about 4.8 m from the current point, while the NIAH page pair provisionally transformed as Irish Grid is about 21.2 m away. The two source-derived candidate points differ by about 25.6 m."
+      },
+      "assessment":"MICRO_FEATURE; TWO_PUBLISHED_COORDINATE_SOURCES_DIFFER_BY_APPROX_25.6M; FINGAL_ITM_POINT_NEAR_CURRENT_POINT; NIAH_PAGE_TRANSFORM_NEAR_UNNAMED_FOOTPRINT",
+      "recommended_action":"Do not change the point or assume either coordinate is definitive. Inspect the pump and limestone plinth in The Square, Donabate; compare the exact base with both candidate coordinates and the original source CSV/GIS metadata. Capture field GPS at the pump base.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11344029",
+      "archive_id":"DUB-BLD-3029",
+      "catalogue_title":"2 Church Road — house (NIAH 11344029)",
+      "asset_form":"End-of-terrace five-bay two-storey Georgian-style house, c.1825, with central Doric portico; later rear extension",
+      "current_catalogue_point_wgs84":{"latitude":53.450168,"longitude":-6.153681},
+      "independent_authority_evidence":{
+        "source":"Fingal County Council Proposed Deletions — RPS No. 427, St Sylvester's GAA Club, Church Street / 2 Church Road, Malahide",
+        "source_urls":[
+          "https://consult.fingal.ie/ga/system/files/materials/4389/Proposed%20Deletion%20-%20Building%20or%20Structure.pdf",
+          "https://consult.fingal.ie/en/system/files/materials/4389/PROPOSED%20DELETIONS%20-%20Table_0.pdf"
+        ],
+        "source_detail":"Fingal's proposed deletion report cross-references NIAH 11344029 and describes the historic asset as an end-of-terrace symmetrical five-bay two-storey Georgian-style house, built c.1820, with Doric-style entrance columns and a full-height twentieth-century rear extension. The table gives the address as 2 Church Road, Malahide and names the protected structure St Sylvester's GAA Club."
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":60107,
+        "matched_footprint_name":"Saint Sylester's GAA Club",
+        "matched_footprint_address":"2 Church Road, Malahide",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":22.8,
+        "centroid_distance_m_review_only":26.3,
+        "centroid_wgs84_review_only":{"latitude":53.4503917013,"longitude":-6.1538093544},
+        "note":"The named footprint and Fingal RPS record refer to the same modern institutional property/address, while the NIAH registration describes the historic Georgian house. The footprint centroid may represent the modern/extended complex and cannot be assumed to be the original house frontage or portico."
+      },
+      "assessment":"REGISTRATION_IDENTITY_AND_HISTORIC_HOUSE_DESCRIPTION_CORROBORATED; MATCHED_FOOTPRINT_NAME_REFERS_TO_GAA_CLUB; EXACT_HISTORIC_FRONTAGE_REFERENCE_UNRESOLVED",
+      "recommended_action":"Do not snap the point to the modern footprint centroid. Compare historic OS mapping, the NIAH description and the surviving Church Road façade/portico. Confirm whether the archive point should represent the historic house frontage, central entrance or main building footprint; field-verify.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11362032",
+      "archive_id":"DUB-BLD-1079",
+      "catalogue_title":"Farmleigh — gate lodge",
+      "asset_form":"Detached three-bay single-storey gate lodge, c.1880, projecting gabled central bay and gabled entrance; set behind ashlar piers, railings and gates",
+      "current_catalogue_point_wgs84":{"latitude":53.363191,"longitude":-6.362975},
+      "official_niah_evidence":{
+        "source":"NIAH Dublin survey search listing, registration 11362032",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/?county=DU&date_from=&date_to=&group=&location_type=building&query=&search_page=20&town=&townland=&type=",
+        "source_detail":"The official NIAH listing identifies registration 11362032 as Farmleigh, Tower Road, Castleknock and describes a detached three-bay single-storey gate lodge c.1880 with projecting gabled central bay and gabled entrance, set behind ashlar piers with cast-iron railings and gates."
+      },
+      "independent_authority_evidence":{
+        "source":"Fingal Cultural Heritage & Climate Change Risk Assessment, July 2021, Appendix E — Heritage Risk Register",
+        "source_url":"https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail":"The risk register associates NIAH 11362032 with the label 'Farmleigh House'. This conflicts with the NIAH survey listing's specific gate-lodge description and should be treated as a cross-reference/name inconsistency, not as evidence that the registered object is the principal house."
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":60531,
+        "matched_footprint_name":"Farmleigh House",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":23.4,
+        "centroid_distance_m_review_only":31.5,
+        "centroid_wgs84_review_only":{"latitude":53.3634419417,"longitude":-6.3627545042},
+        "note":"The matched polygon is named Farmleigh House, while the NIAH record is a gate lodge. The 31.5 m centroid distance is not a valid test of gate-lodge position until the correct gate-lodge footprint is identified."
+      },
+      "assessment":"NIAH_GATE_LODGE_DESCRIPTION_CONFLICTS_WITH_FINGAL_RISK_REGISTER_LABEL_AND_MATCHED_MAIN_HOUSE_FOOTPRINT; WRONG_COMPONENT_RISK",
+      "recommended_action":"Do not use the Farmleigh House footprint centroid or change the point. Locate the gate lodge and its entrance piers/gates at the estate approach; distinguish it from the principal house and other Farmleigh structures. Field GPS the lodge frontage and entrance threshold.",
+      "field_verification_required":true
+    }
+  ],
+  "batch_conclusion":"Five records reviewed. 11201146 has a strong coordinate match but a catalogue title/identity error: the NIAH registration is Sarsfield's Monument, not Lucan House. 11305017 has a named lighthouse footprint, but the archive point/reference definition remains uncertain. 11336001 has two published coordinate sources differing by about 25.6 m; the Fingal ITM point is close to the current archive point and should be field checked. 11344029 is a historic Georgian house within a modern GAA club property, so the correct frontage/portico must be distinguished from the modern footprint. 11362032 is a gate lodge, not the principal Farmleigh House; Fingal's risk-register label and matched footprint require reconciliation. No production coordinates or map pins changed."
+}

@@ -62,7 +62,8 @@ test("legacy global manifest remains empty and the per-record schema is strict",
 });
 
 test("archive inline JavaScript parses successfully",()=>{
-  const scripts=[...archive.matchAll(/<script>([\s\S]*?)<\/script>/g)];
-  assert.ok(scripts.length>0,"Expected an inline archive script");
-  assert.doesNotThrow(()=>new vm.Script(scripts[scripts.length-1][1]));
+  const start=archive.lastIndexOf("<script>");
+  const end=archive.indexOf("</script>",start);
+  assert.ok(start>=0&&end>start,"Expected the final inline archive script");
+  assert.doesNotThrow(()=>new vm.Script(archive.slice(start+8,end)));
 });

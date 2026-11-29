@@ -1,6 +1,6 @@
 # CICAN Dublin — Photo Archive Architecture V1
 
-**Status:** Implemented on `feature/photo-archive-architecture-v1`; not yet merged into production.
+**Status:** Merged into `main` in commit `fb85f9a`; first authorised Pixel 6 upload still requires a live user-side test.
 
 ## Objective
 
@@ -66,7 +66,7 @@ V1 allows one primary founder photo per archive record. Additional views require
 
 ## Rollback
 
-All changes are isolated on `feature/photo-archive-architecture-v1`. Production `main` remains unchanged. If testing fails, discard the development branch; no production files or photographs have been changed.
+The pre-V1 production state is preserved on `baseline/pre-photo-archive-v1` (base commit `8f1afa6`). If a regression appears, revert merge commit `fb85f9a` or restore that baseline. No photographs were uploaded as part of this deployment.
 
 ## Completion gates
 

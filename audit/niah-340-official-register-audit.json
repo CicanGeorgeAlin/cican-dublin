@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:39:13.866Z",
+  "audited_at": "2026-11-29T00:45:33.988Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 6580,
-  "unique_archive_reference_count": 6580,
+  "archive_record_count": 6680,
+  "unique_archive_reference_count": 6680,
   "counts": {
-    "MATCHED": 6580
+    "MATCHED": 6680
   },
   "all_records_matched": true,
   "results": [
@@ -65811,6 +65811,1006 @@
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5987",
+      "archive_name": "Café Urbano",
+      "registration_number": "50010008",
+      "status": "MATCHED",
+      "official_name": "Caf� Urbano",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5988",
+      "archive_name": "Bath Road — lifeboat station (NIAH 11305010)",
+      "registration_number": "11305010",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0434",
+      "archive_name": "Mill Lane — goods shed (NIAH 11203009)",
+      "registration_number": "11203009",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5989",
+      "archive_name": "Marlay House",
+      "registration_number": "60220015",
+      "status": "MATCHED",
+      "official_name": "Marlay House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5990",
+      "archive_name": "Saint Laurence O'Toole's Church",
+      "registration_number": "50010017",
+      "status": "MATCHED",
+      "official_name": "Saint Laurence O'Toole's Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5991",
+      "archive_name": "Quay Street — house (NIAH 11305015)",
+      "registration_number": "11305015",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5992",
+      "archive_name": "Primrose Lane — outbuilding (NIAH 11204019)",
+      "registration_number": "11204019",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5993",
+      "archive_name": "Grange Road — post box (NIAH 60220018)",
+      "registration_number": "60220018",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5994",
+      "archive_name": "Saint Laurence O'Toole School",
+      "registration_number": "50010018",
+      "status": "MATCHED",
+      "official_name": "Saint Laurence O'Toole School",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5995",
+      "archive_name": "Balbriggan — lifeboat station (NIAH 11305020)",
+      "registration_number": "11305020",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5996",
+      "archive_name": "Newcastle — post box (NIAH 11213002)",
+      "registration_number": "11213002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5997",
+      "archive_name": "Saint Thomas",
+      "registration_number": "60220022",
+      "status": "MATCHED",
+      "official_name": "Saint Thomas",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5998",
+      "archive_name": "Seville Place — building misc (NIAH 50010032)",
+      "registration_number": "50010032",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5999",
+      "archive_name": "Maryville House",
+      "registration_number": "11305025",
+      "status": "MATCHED",
+      "official_name": "Maryville House",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6000",
+      "archive_name": "Saggart — post box (NIAH 11213031)",
+      "registration_number": "11213031",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0435",
+      "archive_name": "Kilmashogue Lane — mill (water) (NIAH 60220023)",
+      "registration_number": "60220023",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6001",
+      "archive_name": "102-106 Amiens Street — post office (NIAH 50010042)",
+      "registration_number": "50010042",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6002",
+      "archive_name": "1 Hampton Place — house (NIAH 11305030)",
+      "registration_number": "11305030",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6003",
+      "archive_name": "2 Homeville — house (NIAH 11215016)",
+      "registration_number": "11215016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6004",
+      "archive_name": "Saint Columba's College",
+      "registration_number": "60220025",
+      "status": "MATCHED",
+      "official_name": "Saint Columba's College",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6005",
+      "archive_name": "111 Seville Place — house (NIAH 50010053)",
+      "registration_number": "50010053",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6006",
+      "archive_name": "Foresters' Hall",
+      "registration_number": "11305032",
+      "status": "MATCHED",
+      "official_name": "Foresters' Hall",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6007",
+      "archive_name": "3 Homeville — house (NIAH 11215017)",
+      "registration_number": "11215017",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6008",
+      "archive_name": "Danesmoate",
+      "registration_number": "60220037",
+      "status": "MATCHED",
+      "official_name": "Danesmoate",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6009",
+      "archive_name": "112 Seville Place — house (NIAH 50010054)",
+      "registration_number": "50010054",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6010",
+      "archive_name": "40 Dublin Street — house (NIAH 11305034)",
+      "registration_number": "11305034",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0436",
+      "archive_name": "Edmondstown Road — water pump (NIAH 11221004)",
+      "registration_number": "11221004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6011",
+      "archive_name": "Sandyford Carnegie Free Library",
+      "registration_number": "60220039",
+      "status": "MATCHED",
+      "official_name": "Sandyford Carnegie Free Library",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6012",
+      "archive_name": "Saint Agatha's Church",
+      "registration_number": "50010064",
+      "status": "MATCHED",
+      "official_name": "Saint Agatha's Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6013",
+      "archive_name": "Catholic Church of Saint Peter and Saint Paul",
+      "registration_number": "11305035",
+      "status": "MATCHED",
+      "official_name": "Catholic Church of Saint Peter and Saint Paul",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0086",
+      "archive_name": "CRUAGH — graveyard/cemetery (NIAH 11221016)",
+      "registration_number": "11221016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "South Dublin County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6014",
+      "archive_name": "Main Street — house (NIAH 60220045)",
+      "registration_number": "60220045",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0437",
+      "archive_name": "Amiens Street — bridge (NIAH 50010117)",
+      "registration_number": "50010117",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6015",
+      "archive_name": "Balbriggan Carnegie Free Library",
+      "registration_number": "11305039",
+      "status": "MATCHED",
+      "official_name": "Balbriggan Carnegie Free Library",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0132",
+      "archive_name": "Glencairn",
+      "registration_number": "60230003",
+      "status": "MATCHED",
+      "official_name": "Glencairn",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6016",
+      "archive_name": "J. & M. Cleary",
+      "registration_number": "50010122",
+      "status": "MATCHED",
+      "official_name": "J. & M. Cleary",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6017",
+      "archive_name": "11 Bridge Street — house (NIAH 11305040)",
+      "registration_number": "11305040",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6018",
+      "archive_name": "Leopardstown Park",
+      "registration_number": "60230010",
+      "status": "MATCHED",
+      "official_name": "Leopardstown Park",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6019",
+      "archive_name": "Busáras/Áras Mhic Dhiarmada",
+      "registration_number": "50010126",
+      "status": "MATCHED",
+      "official_name": "Bus�ras/�ras Mhic Dhiarmada",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6020",
+      "archive_name": "Catholic Church of the Nativity of Our Lady",
+      "registration_number": "11308001",
+      "status": "MATCHED",
+      "official_name": "Catholic Church of the Nativity of Our Lady",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6021",
+      "archive_name": "Burton Hall",
+      "registration_number": "60230013",
+      "status": "MATCHED",
+      "official_name": "Burton Hall",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0438",
+      "archive_name": "The Harbourmaster",
+      "registration_number": "50010128",
+      "status": "MATCHED",
+      "official_name": "The Harbourmaster",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0439",
+      "archive_name": "Naul — water pump (NIAH 11308005)",
+      "registration_number": "11308005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6022",
+      "archive_name": "Mount Salem",
+      "registration_number": "60230014",
+      "status": "MATCHED",
+      "official_name": "Mount Salem",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6023",
+      "archive_name": "Molloy’s",
+      "registration_number": "50010141",
+      "status": "MATCHED",
+      "official_name": "Molloy�s",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6024",
+      "archive_name": "Reynoldstown House",
+      "registration_number": "11308008",
+      "status": "MATCHED",
+      "official_name": "Reynoldstown House",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6025",
+      "archive_name": "The Cedars",
+      "registration_number": "60230015",
+      "status": "MATCHED",
+      "official_name": "The Cedars",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6026",
+      "archive_name": "Clean City Laundrette",
+      "registration_number": "50010142",
+      "status": "MATCHED",
+      "official_name": "Clean City Laundrette",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6027",
+      "archive_name": "Skerries Garda Síochána Station",
+      "registration_number": "11311026",
+      "status": "MATCHED",
+      "official_name": "Skerries Garda S�och�na Station",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6028",
+      "archive_name": "Glentanar",
+      "registration_number": "60230018",
+      "status": "MATCHED",
+      "official_name": "Glentanar",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6029",
+      "archive_name": "MCC Customs Brokers",
+      "registration_number": "50010144",
+      "status": "MATCHED",
+      "official_name": "MCC Customs Brokers",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6030",
+      "archive_name": "Prospect Hill House",
+      "registration_number": "11314004",
+      "status": "MATCHED",
+      "official_name": "Prospect Hill House",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6031",
+      "archive_name": "Tallon House",
+      "registration_number": "60230029",
+      "status": "MATCHED",
+      "official_name": "Tallon House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6032",
+      "archive_name": "Áras Éanna",
+      "registration_number": "50010158",
+      "status": "MATCHED",
+      "official_name": "�ras �anna",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6033",
+      "archive_name": "GLEBE (BA. W BY.) CLONMETHAN ED — post box (NIAH 11320005)",
+      "registration_number": "11320005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6034",
+      "archive_name": "Lis-na-Carraig",
+      "registration_number": "60230031",
+      "status": "MATCHED",
+      "official_name": "Lis-na-Carraig",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6035",
+      "archive_name": "O'Shea's Hotel",
+      "registration_number": "50010168",
+      "status": "MATCHED",
+      "official_name": "O'Shea's Hotel",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6036",
+      "archive_name": "Catholic Church of the Assumption",
+      "registration_number": "11321005",
+      "status": "MATCHED",
+      "official_name": "Catholic Church of the Assumption",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6037",
+      "archive_name": "FOXROCK — telephone box (NIAH 60230032)",
+      "registration_number": "60230032",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6038",
+      "archive_name": "Maple Hotel",
+      "registration_number": "50010170",
+      "status": "MATCHED",
+      "official_name": "Maple Hotel",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6039",
+      "archive_name": "Saint Ita's Hospital",
+      "registration_number": "11329013",
+      "status": "MATCHED",
+      "official_name": "Saint Ita's Hospital",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6040",
+      "archive_name": "Leopardstown Race Course",
+      "registration_number": "60230034",
+      "status": "MATCHED",
+      "official_name": "Leopardstown Race Course",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6041",
+      "archive_name": "National Adult Literacy Agency",
+      "registration_number": "50010171",
+      "status": "MATCHED",
+      "official_name": "National Adult Literacy Agency",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6042",
+      "archive_name": "Rathbeale Hall",
+      "registration_number": "11334001",
+      "status": "MATCHED",
+      "official_name": "Rathbeale Hall",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6043",
+      "archive_name": "Mangerton",
+      "registration_number": "60230038",
+      "status": "MATCHED",
+      "official_name": "Mangerton",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6044",
+      "archive_name": "Georgian Court — house (NIAH 50010172)",
+      "registration_number": "50010172",
+      "status": "MATCHED",
+      "official_name": "Georgian Court",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6045",
+      "archive_name": "Pastorville",
+      "registration_number": "11335003",
+      "status": "MATCHED",
+      "official_name": "Pastorville",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6046",
+      "archive_name": "Hillside",
+      "registration_number": "60230045",
+      "status": "MATCHED",
+      "official_name": "Hillside",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6047",
+      "archive_name": "Georgian Court — house (NIAH 50010173)",
+      "registration_number": "50010173",
+      "status": "MATCHED",
+      "official_name": "Georgian Court",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6048",
+      "archive_name": "Saint Columcille's National School",
+      "registration_number": "11335006",
+      "status": "MATCHED",
+      "official_name": "Saint Columcille's National School",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6049",
+      "archive_name": "Currane",
+      "registration_number": "60230050",
+      "status": "MATCHED",
+      "official_name": "Currane",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6050",
+      "archive_name": "81 Gardiner Street Lower — house (NIAH 50010176)",
+      "registration_number": "50010176",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6051",
+      "archive_name": "Seafield House",
+      "registration_number": "11336024",
+      "status": "MATCHED",
+      "official_name": "Seafield House",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6052",
+      "archive_name": "Meander",
+      "registration_number": "60230053",
+      "status": "MATCHED",
+      "official_name": "Meander",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6053",
+      "archive_name": "My Place Guesthouse — house (NIAH 50010184)",
+      "registration_number": "50010184",
+      "status": "MATCHED",
+      "official_name": "My Place Guesthouse",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6054",
+      "archive_name": "Malahide Carnegie Free Library",
+      "registration_number": "11344002",
+      "status": "MATCHED",
+      "official_name": "Malahide Carnegie Free Library",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6055",
+      "archive_name": "Saint Brigid's National Schools",
+      "registration_number": "60230055",
+      "status": "MATCHED",
+      "official_name": "Saint Brigid's National Schools",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6056",
+      "archive_name": "My Place Guesthouse — house (NIAH 50010185)",
+      "registration_number": "50010185",
+      "status": "MATCHED",
+      "official_name": "My Place Guesthouse",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6057",
+      "archive_name": "Tyrrelstown House",
+      "registration_number": "11346002",
+      "status": "MATCHED",
+      "official_name": "Tyrrelstown House",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6058",
+      "archive_name": "Cornelscourt House",
+      "registration_number": "60230059",
+      "status": "MATCHED",
+      "official_name": "Cornelscourt House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6059",
+      "archive_name": "O'Carroll Construction",
+      "registration_number": "50010186",
+      "status": "MATCHED",
+      "official_name": "O'Carroll Construction",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0440",
+      "archive_name": "Dublin Airport",
+      "registration_number": "11349006",
+      "status": "MATCHED",
+      "official_name": "Dublin Airport",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6060",
+      "archive_name": "Hermiston",
+      "registration_number": "60230063",
+      "status": "MATCHED",
+      "official_name": "Hermiston",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6061",
+      "archive_name": "Gerry Keane Paints/Wallpaper — house (NIAH 50010202)",
+      "registration_number": "50010202",
+      "status": "MATCHED",
+      "official_name": "Gerry Keane Paints/Wallpaper",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6062",
+      "archive_name": "Belcamp Hall",
+      "registration_number": "11350024",
+      "status": "MATCHED",
+      "official_name": "Belcamp Hall",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6063",
+      "archive_name": "Sefton sometimes Sefton House",
+      "registration_number": "60230065",
+      "status": "MATCHED",
+      "official_name": "Sefton sometimes Sefton House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6064",
+      "archive_name": "Gerry Keane Paints/Wallpaper — house (NIAH 50010203)",
+      "registration_number": "50010203",
+      "status": "MATCHED",
+      "official_name": "Gerry Keane Paints/Wallpaper",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6065",
+      "archive_name": "11-Dec Station Road — house (NIAH 11358008)",
+      "registration_number": "11358008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6066",
+      "archive_name": "Glencroe",
+      "registration_number": "60230066",
+      "status": "MATCHED",
+      "official_name": "Glencroe",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6067",
+      "archive_name": "Aroma Foods",
+      "registration_number": "50010204",
+      "status": "MATCHED",
+      "official_name": "Aroma Foods",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6068",
+      "archive_name": "Howth Castle",
+      "registration_number": "11358060",
+      "status": "MATCHED",
+      "official_name": "Howth Castle",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6069",
+      "archive_name": "Disciples of the Divine Master Liturgical Centre",
+      "registration_number": "60230074",
+      "status": "MATCHED",
+      "official_name": "Disciples of the Divine Master Liturgical Centre",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6070",
+      "archive_name": "Bryans Master Cobbler",
+      "registration_number": "50010213",
+      "status": "MATCHED",
+      "official_name": "Bryans Master Cobbler",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6071",
+      "archive_name": "Howth Garda Síochána Station",
+      "registration_number": "11359009",
+      "status": "MATCHED",
+      "official_name": "Howth Garda S�och�na Station",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6072",
+      "archive_name": "Newtownpark Avenue — post box (NIAH 60230075)",
+      "registration_number": "60230075",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6073",
+      "archive_name": "2A Talbot Street — house (NIAH 50010215)",
+      "registration_number": "50010215",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6074",
+      "archive_name": "West Pier — boathouse (NIAH 11359037)",
+      "registration_number": "11359037",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6075",
+      "archive_name": "Newtownpark Avenue — post box (NIAH 60230084)",
+      "registration_number": "60230084",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6076",
+      "archive_name": "7 Cathedral Street — house (NIAH 50010244)",
+      "registration_number": "50010244",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6077",
+      "archive_name": "10 West Pier — house (NIAH 11359039)",
+      "registration_number": "11359039",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Fingal County Council",
       "official_county": "DUBLIN",
       "source_match_count": 1
     }

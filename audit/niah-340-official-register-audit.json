@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:31:59.539Z",
+  "audited_at": "2026-11-29T00:33:43.868Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 6201,
-  "unique_archive_reference_count": 6201,
+  "archive_record_count": 6301,
+  "unique_archive_reference_count": 6301,
   "counts": {
-    "MATCHED": 6201
+    "MATCHED": 6301
   },
   "all_records_matched": true,
   "results": [
@@ -62018,6 +62018,1006 @@
       "archive_id": "DUB-BLD-5609",
       "archive_name": "62 Grafton Street — shop/retail outlet (NIAH 50920062)",
       "registration_number": "50920062",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5610",
+      "archive_name": "St. Andrew Street — church/chapel (NIAH 50910146)",
+      "registration_number": "50910146",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5611",
+      "archive_name": "59 Grafton Street — shop/retail outlet (NIAH 50920064)",
+      "registration_number": "50920064",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5612",
+      "archive_name": "58 Grafton Street — shop/retail outlet (NIAH 50920065)",
+      "registration_number": "50920065",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5613",
+      "archive_name": "King Street South — shop/retail outlet (NIAH 50920068)",
+      "registration_number": "50920068",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5614",
+      "archive_name": "54 King Street South — shop/retail outlet (NIAH 50920070)",
+      "registration_number": "50920070",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5615",
+      "archive_name": "53 King Street South — shop/retail outlet (NIAH 50920071)",
+      "registration_number": "50920071",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5616",
+      "archive_name": "52 King Street South — shop/retail outlet (NIAH 50920072)",
+      "registration_number": "50920072",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5617",
+      "archive_name": "51 King Street South — shop/retail outlet (NIAH 50920073)",
+      "registration_number": "50920073",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5618",
+      "archive_name": "39 South William Street — house (NIAH 50920078)",
+      "registration_number": "50920078",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5619",
+      "archive_name": "40 South William Street — house (NIAH 50920079)",
+      "registration_number": "50920079",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5620",
+      "archive_name": "41 Clarendon Street — building misc (NIAH 50920082)",
+      "registration_number": "50920082",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5621",
+      "archive_name": "42 Clarendon Street — building misc (NIAH 50920083)",
+      "registration_number": "50920083",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5622",
+      "archive_name": "57 South William Street — house (NIAH 50920088)",
+      "registration_number": "50920088",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5623",
+      "archive_name": "56 South William Street — house (NIAH 50920089)",
+      "registration_number": "50920089",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5624",
+      "archive_name": "55 South William Street — house (NIAH 50920090)",
+      "registration_number": "50920090",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5625",
+      "archive_name": "54 South William Street — house (NIAH 50920091)",
+      "registration_number": "50920091",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5626",
+      "archive_name": "53 South William Street — house (NIAH 50920092)",
+      "registration_number": "50920092",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5627",
+      "archive_name": "45 South William Street — house (NIAH 50920100)",
+      "registration_number": "50920100",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5628",
+      "archive_name": "44 South William Street — house (NIAH 50920101)",
+      "registration_number": "50920101",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5629",
+      "archive_name": "43 South William Street — house (NIAH 50920102)",
+      "registration_number": "50920102",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5630",
+      "archive_name": "8 Aungier Street — house (NIAH 50920111)",
+      "registration_number": "50920111",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5631",
+      "archive_name": "9-9A Aungier Street — house (NIAH 50920112)",
+      "registration_number": "50920112",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5632",
+      "archive_name": "10-10A Aungier Street — house (NIAH 50920114)",
+      "registration_number": "50920114",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5633",
+      "archive_name": "17 Aungier Street — house (NIAH 50920119)",
+      "registration_number": "50920119",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5634",
+      "archive_name": "24 Aungier Street — house (NIAH 50920127)",
+      "registration_number": "50920127",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5635",
+      "archive_name": "25 Aungier Street — house (NIAH 50920128)",
+      "registration_number": "50920128",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5636",
+      "archive_name": "43 Aungier Street — public house (NIAH 50920131)",
+      "registration_number": "50920131",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5637",
+      "archive_name": "Digges Street Upper — apartment/flat (purpose-built) (NIAH 50920132)",
+      "registration_number": "50920132",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5638",
+      "archive_name": "119 Saint Stephen's Green — house (NIAH 50920137)",
+      "registration_number": "50920137",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5639",
+      "archive_name": "120 Saint Stephen's Green — house (NIAH 50920138)",
+      "registration_number": "50920138",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5640",
+      "archive_name": "15-15A Wexford Street — house (NIAH 50920139)",
+      "registration_number": "50920139",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5641",
+      "archive_name": "16-17 Wexford Street — house (NIAH 50920140)",
+      "registration_number": "50920140",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5642",
+      "archive_name": "18 Wexford Street — house (NIAH 50920141)",
+      "registration_number": "50920141",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5643",
+      "archive_name": "14 Harcourt Street — house (NIAH 50920145)",
+      "registration_number": "50920145",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5644",
+      "archive_name": "13 Harcourt Street — house (NIAH 50920146)",
+      "registration_number": "50920146",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5645",
+      "archive_name": "10 Harcourt Street — house (NIAH 50920149)",
+      "registration_number": "50920149",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5646",
+      "archive_name": "9 Harcourt Street — house (NIAH 50920150)",
+      "registration_number": "50920150",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5647",
+      "archive_name": "4 Harcourt Street — house (NIAH 50920152)",
+      "registration_number": "50920152",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5648",
+      "archive_name": "3 Harcourt Street — house (NIAH 50920153)",
+      "registration_number": "50920153",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5649",
+      "archive_name": "100 Saint Stephen's Green — house (NIAH 50920154)",
+      "registration_number": "50920154",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5650",
+      "archive_name": "99 Saint Stephen's Green — house (NIAH 50920155)",
+      "registration_number": "50920155",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5651",
+      "archive_name": "98 Saint Stephen's Green — house (NIAH 50920156)",
+      "registration_number": "50920156",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5652",
+      "archive_name": "97 Saint Stephen's Green — house (NIAH 50920157)",
+      "registration_number": "50920157",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5653",
+      "archive_name": "96 Saint Stephen's Green — house (NIAH 50920158)",
+      "registration_number": "50920158",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5654",
+      "archive_name": "95 Saint Stephen's Green — house (NIAH 50920159)",
+      "registration_number": "50920159",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5655",
+      "archive_name": "94 Saint Stephen's Green — house (NIAH 50920160)",
+      "registration_number": "50920160",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5656",
+      "archive_name": "93 Saint Stephen's Green — house (NIAH 50920162)",
+      "registration_number": "50920162",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5657",
+      "archive_name": "92 Saint Stephen's Green — house (NIAH 50920163)",
+      "registration_number": "50920163",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5658",
+      "archive_name": "91 Saint Stephen's Green — house (NIAH 50920164)",
+      "registration_number": "50920164",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5659",
+      "archive_name": "90 Saint Stephen's Green — house (NIAH 50920165)",
+      "registration_number": "50920165",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5660",
+      "archive_name": "89 Saint Stephen's Green — house (NIAH 50920166)",
+      "registration_number": "50920166",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5661",
+      "archive_name": "87 Saint Stephen's Green — house (NIAH 50920168)",
+      "registration_number": "50920168",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5662",
+      "archive_name": "84 Saint Stephen's Green — house (NIAH 50920172)",
+      "registration_number": "50920172",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5663",
+      "archive_name": "83 Saint Stephen's Green — house (NIAH 50920173)",
+      "registration_number": "50920173",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5664",
+      "archive_name": "82 Saint Stephen's Green — house (NIAH 50920174)",
+      "registration_number": "50920174",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5665",
+      "archive_name": "91 Harcourt Street — house (NIAH 50920175)",
+      "registration_number": "50920175",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5666",
+      "archive_name": "90 Harcourt Street — house (NIAH 50920176)",
+      "registration_number": "50920176",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5667",
+      "archive_name": "89 Harcourt Street — house (NIAH 50920177)",
+      "registration_number": "50920177",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5668",
+      "archive_name": "01-Apr Camden Street Lower — department store (NIAH 50920183)",
+      "registration_number": "50920183",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5669",
+      "archive_name": "16 Camden Street Lower — house (NIAH 50920186)",
+      "registration_number": "50920186",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5670",
+      "archive_name": "17 Camden Street Lower — house (NIAH 50920187)",
+      "registration_number": "50920187",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5671",
+      "archive_name": "18 Camden Street Lower — house (NIAH 50920188)",
+      "registration_number": "50920188",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5672",
+      "archive_name": "19 Camden Street Lower — house (NIAH 50920189)",
+      "registration_number": "50920189",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5673",
+      "archive_name": "22 Camden Street Lower — house (NIAH 50920192)",
+      "registration_number": "50920192",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5674",
+      "archive_name": "23 Camden Street Lower — house (NIAH 50920193)",
+      "registration_number": "50920193",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5675",
+      "archive_name": "27 Camden Street Lower — shop/retail outlet (NIAH 50920197)",
+      "registration_number": "50920197",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5676",
+      "archive_name": "28 Camden Street Lower — shop/retail outlet (NIAH 50920198)",
+      "registration_number": "50920198",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5677",
+      "archive_name": "29 Camden Street Lower — house (NIAH 50920199)",
+      "registration_number": "50920199",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5678",
+      "archive_name": "35 Camden Street Lower — house (NIAH 50920203)",
+      "registration_number": "50920203",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5679",
+      "archive_name": "36 Camden Street Lower — house (NIAH 50920204)",
+      "registration_number": "50920204",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5680",
+      "archive_name": "38 Camden Street Lower — shop/retail outlet (NIAH 50920205)",
+      "registration_number": "50920205",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5681",
+      "archive_name": "42 Camden Street Lower — house (NIAH 50920208)",
+      "registration_number": "50920208",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5682",
+      "archive_name": "43 Camden Street Lower — house (NIAH 50920209)",
+      "registration_number": "50920209",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5683",
+      "archive_name": "15 Harcourt Street — house (NIAH 50920212)",
+      "registration_number": "50920212",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5684",
+      "archive_name": "16 Harcourt Street — house (NIAH 50920213)",
+      "registration_number": "50920213",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5685",
+      "archive_name": "20 Harcourt Street — house (NIAH 50920217)",
+      "registration_number": "50920217",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5686",
+      "archive_name": "26 Harcourt Street — house (NIAH 50920223)",
+      "registration_number": "50920223",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5687",
+      "archive_name": "38 Harcourt Street — house (NIAH 50920232)",
+      "registration_number": "50920232",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5688",
+      "archive_name": "39 Harcourt Street — house (NIAH 50920233)",
+      "registration_number": "50920233",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5689",
+      "archive_name": "86 Harcourt Street — house (NIAH 50920235)",
+      "registration_number": "50920235",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5690",
+      "archive_name": "85 Harcourt Street — house (NIAH 50920236)",
+      "registration_number": "50920236",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5691",
+      "archive_name": "83 Harcourt Street — house (NIAH 50920238)",
+      "registration_number": "50920238",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5692",
+      "archive_name": "Clonmel Street — post box (NIAH 50920240)",
+      "registration_number": "50920240",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5693",
+      "archive_name": "68 Harcourt Street — house (NIAH 50920251)",
+      "registration_number": "50920251",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5694",
+      "archive_name": "66 Harcourt Street — house (NIAH 50920253)",
+      "registration_number": "50920253",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5695",
+      "archive_name": "58 Harcourt Street — house (NIAH 50920261)",
+      "registration_number": "50920261",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5696",
+      "archive_name": "79 Saint Stephen's Green — house (NIAH 50920266)",
+      "registration_number": "50920266",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5697",
+      "archive_name": "78 Saint Stephen's Green — house (NIAH 50920267)",
+      "registration_number": "50920267",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5698",
+      "archive_name": "77 Saint Stephen's Green — house (NIAH 50920268)",
+      "registration_number": "50920268",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0433",
+      "archive_name": "Earlsfort Terrace — sports ground (NIAH 50920269)",
+      "registration_number": "50920269",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5699",
+      "archive_name": "1 Leeson Street Lower — house (NIAH 50920272)",
+      "registration_number": "50920272",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5700",
+      "archive_name": "2 Leeson Street Lower — house (NIAH 50920273)",
+      "registration_number": "50920273",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5701",
+      "archive_name": "3 Leeson Street Lower — house (NIAH 50920274)",
+      "registration_number": "50920274",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5702",
+      "archive_name": "4 Leeson Street Lower — house (NIAH 50920275)",
+      "registration_number": "50920275",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5703",
+      "archive_name": "5 Leeson Street Lower — house (NIAH 50920276)",
+      "registration_number": "50920276",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5704",
+      "archive_name": "12 Hatch Street Lower — house (NIAH 50920280)",
+      "registration_number": "50920280",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5705",
+      "archive_name": "11 Hatch Street Lower — house (NIAH 50920281)",
+      "registration_number": "50920281",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5706",
+      "archive_name": "10 Hatch Street Lower — house (NIAH 50920282)",
+      "registration_number": "50920282",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5707",
+      "archive_name": "9 Hatch Street Lower — house (NIAH 50920283)",
+      "registration_number": "50920283",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5708",
+      "archive_name": "7 Hatch Street Lower — house (NIAH 50920285)",
+      "registration_number": "50920285",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

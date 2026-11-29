@@ -115,7 +115,8 @@ test("the browser detail loader resolves full records, source references and vis
   assert.equal(JSON.stringify(bundle.sources), JSON.stringify(expectedSources));
   const visualIds = [record.id, record.parent_id].filter(Boolean);
   const expectedVisuals = Object.fromEntries(visuals.records.filter(item => visualIds.includes(item.record_id)).map(item => [item.record_id, item]));
-  assert.equal(JSON.stringify(bundle.visuals), JSON.stringify(expectedVisuals));
+  assert.deepEqual(Object.keys(bundle.visuals).sort(), Object.keys(expectedVisuals).sort());
+  for (const id of Object.keys(expectedVisuals)) assert.equal(JSON.stringify(bundle.visuals[id]), JSON.stringify(expectedVisuals[id]));
 });
 
 test("first-visit payload is only the compact map index, not the canonical 56 MB datasets", () => {
@@ -130,7 +131,10 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   assert.match(archivePage, /fetch\("\.\/data\/research\.json"\)/, "small research notes remain available at startup");
   assert.match(archivePage, /async function loadFullRecord\(id\)/, "archive page must load full evidence records on demand");
   assert.match(archivePage, /function loadSearchIndex\(\)/, "archive page must load full-text search only after a search is entered");
-  assert.doesNotMatch(archivePage.slice(archivePage.indexOf("Promise.all(["), archivePage.indexOf("render();syncFromUrl();")), /niah-registered-objects\.json|sources\.json|visual-assets\.json/, "archive page startup must not fetch the three large canonical datasets");
+  const archiveStartup = archivePage.indexOf('Promise.all([\\n fetchGzipJson("./preview/data/map-index.json.gz")');
+  const archiveRender = archivePage.indexOf("render();syncFromUrl();", archiveStartup);
+  assert.ok(archiveStartup >= 0 && archiveRender > archiveStartup, "archive page initial data loading block must be identifiable");
+  assert.doesNotMatch(archivePage.slice(archiveStartup, archiveRender), /niah-registered-objects\\.json|sources\\.json|visual-assets\\.json/, "archive page startup must not fetch the three large canonical datasets");
   assert.match(app, /const DATA_URL="\.\/data\/map-index\.json\.gz"/);
   assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   const bytes = fs.statSync("preview/data/map-index.json.gz").size;

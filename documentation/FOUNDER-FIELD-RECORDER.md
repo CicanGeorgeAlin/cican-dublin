@@ -32,7 +32,7 @@ Do not store the only copy of field evidence in browser storage. Export encrypte
 3. Search the complete master catalogue (all physical-object records, including NIAH and non-NIAH objects) by object name, NIAH registration number, address or CICAN object ID.
 4. Select the exact catalogue object before capturing anything.
 5. Choose what the point represents: physical object, entrance, façade, structure centre, site access, or photographer position.
-6. Request five fresh high-accuracy browser geolocation fixes. Fixes with invalid coordinates, missing accuracy or reported horizontal accuracy worse than 100 m are not accepted. The displayed coordinate is the median of accepted latitude and longitude readings; the median reported accuracy is retained separately.
+6. Request five fresh high-accuracy browser geolocation fixes. Saving is disabled until all five have been accepted. Fixes with invalid coordinates, missing accuracy or reported horizontal accuracy worse than 100 m are not accepted. The displayed coordinate is the median of accepted latitude and longitude readings; the median reported accuracy is retained separately.
 7. Add original photographs, present-day condition, access observations, a provisional local-authority field clue and notes.
 8. Save. The visit is encrypted locally and does not modify the source catalogue.
 9. Export an encrypted vault backup. When ready for archive integration, export the specific visit as a decrypted handoff JSON and keep it private.

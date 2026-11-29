@@ -36,9 +36,14 @@ Static review of the production MapLibre application, GPS tracking, pedestrian r
 - Added a warning that source-derived, parent-building and NIAH-site coordinates are not confirmed exact object positions or public entrances.
 - Added responsive styling for the additional destination action and warning.
 
+## Coordinate trust gate update
+
+The detail view now treats every destination as a reference point unless the record explicitly carries both `coordinate_status: FIELD_VERIFIED` and `coordinate_role: EXACT_OBJECT_POSITION` or `PUBLIC_ENTRANCE`. Missing, unfamiliar, source-derived, parent-building and NIAH-site classifications therefore cannot be presented as confirmed exact positions. Walking navigation remains available to support field discovery, but its label and caution make the uncertainty explicit. This conservative presentation rule does not certify any existing record as field-verified.
+
 ## Validation status
 
 - Static source review: completed.
+- Coordinate trust-gate regression assertions: added; CI pending.
 - Change inspection: completed.
 - Production deployment: not performed; `main` remains untouched.
 - Browser interaction test: not performed in this environment.

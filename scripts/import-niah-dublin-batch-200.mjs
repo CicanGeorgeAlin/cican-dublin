@@ -302,7 +302,6 @@ for (const row of rows) {
       specific_reference: typeOverride.specific_reference,
       notes: typeOverride.note + " This source supports only the derived archive classification. The raw national CSV ORIGINAL_TYPE value remains blank.",
       licence: "Source terms apply; cited for factual classification provenance only.",
-      licenceUrl: null
     });
   }
 

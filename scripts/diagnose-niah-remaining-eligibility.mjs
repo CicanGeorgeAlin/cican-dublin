@@ -10,7 +10,9 @@ const authorities = [
   "South Dublin County Council",
   "Dún Laoghaire-Rathdown County Council"
 ];
-const authorityField = Object.keys(queue[0] || {}).find(k => k.toLowerCase().replace(/[^a-z0-9]/g,"") === "localauthority") || "LOCAL_AUTHORITY";\nconst authorityKey = value => clean(value).normalize("NFKD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");\nconst authorityNameForRow = row => authorities.find(a => authorityKey(a) === authorityKey(row[authorityField])) || "";
+const authorityField = Object.keys(queue[0] || {}).find(k => k.toLowerCase().replace(/[^a-z0-9]/g,"") === "localauthority") || "LOCAL_AUTHORITY";
+const authorityKey = value => clean(value).normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+const authorityNameForRow = row => authorities.find(a => authorityKey(a) === authorityKey(row[authorityField])) || "";
 const required = ["REG_NO","ORIGINAL_TYPE","DESCRIPTION","DATEFROM","DATETO","RATING","ITM_E","ITM_N","LATITUDE","LONGITUDE","WEBSITE_LINK","COUNTY",authorityField];
 const clean = value => String(value ?? "").trim();
 const normalizeAddress = value => clean(value).normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("en-IE").replace(/[^a-z0-9]+/g," ").trim();

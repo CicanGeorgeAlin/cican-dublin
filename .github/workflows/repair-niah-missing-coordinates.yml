@@ -1,0 +1,40 @@
+name: Reconcile Legacy NIAH Coordinates from Official CSV
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/repair-niah-missing-coordinates-from-official-csv.mjs"
+      - ".github/workflows/repair-niah-missing-coordinates.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  reconcile-coordinates:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Restore legacy NIAH coordinates from the official source
+        run: node scripts/repair-niah-missing-coordinates-from-official-csv.mjs
+      - name: Commit coordinate reconciliation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/objects.json data/niah-registered-objects.json data/coverage-audit.json audit/niah-coordinate-reconciliation.json
+          if git diff --cached --quiet; then
+            echo "No coordinate reconciliation changes were needed."
+            exit 0
+          fi
+          git commit -m "Restore missing NIAH map coordinates from official CSV"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

@@ -46,7 +46,7 @@ test("IndexedDB open reports blocked tabs and has a finite timeout", () => {
 test("field recorder loads the compact full-archive index rather than the 36 MB master catalogue", () => {
   assert.ok(js.includes('const CATALOGUE_URL = "../data/field-search-index.json";'));
   assert.ok(!js.includes('../data/objects.json'));
-  assert.ok(html.includes('field.js?v=20261129-1215'));
+  assert.match(html, /field\\.js\\?v=\\d{8}-\\d{4}/);
 });
 
 test("field visit cannot be saved before five accepted GPS fixes", () => {

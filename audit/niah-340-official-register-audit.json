@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:03:24.008Z",
+  "audited_at": "2026-11-29T00:05:35.519Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 5701,
-  "unique_archive_reference_count": 5701,
+  "archive_record_count": 5801,
+  "unique_archive_reference_count": 5801,
   "counts": {
-    "MATCHED": 5701
+    "MATCHED": 5801
   },
   "all_records_matched": true,
   "results": [
@@ -57018,6 +57018,1006 @@
       "archive_id": "DUB-BLD-5121",
       "archive_name": "5 Charlemont Street — house (NIAH 50110430)",
       "registration_number": "50110430",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5122",
+      "archive_name": "South Circular Road — officer's house (NIAH 50080025)",
+      "registration_number": "50080025",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5123",
+      "archive_name": "6 Charlemont Street — house (NIAH 50110431)",
+      "registration_number": "50110431",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5124",
+      "archive_name": "7 Charlemont Street — house (NIAH 50110432)",
+      "registration_number": "50110432",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5125",
+      "archive_name": "8 Charlemont Street — house (NIAH 50110433)",
+      "registration_number": "50110433",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5126",
+      "archive_name": "72 Charlemont Street — house (NIAH 50110437)",
+      "registration_number": "50110437",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5127",
+      "archive_name": "66 Adelaide Road — house (NIAH 50110438)",
+      "registration_number": "50110438",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5128",
+      "archive_name": "67 Adelaide Road — house (NIAH 50110439)",
+      "registration_number": "50110439",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5129",
+      "archive_name": "68 Adelaide Road — house (NIAH 50110440)",
+      "registration_number": "50110440",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5130",
+      "archive_name": "69 Adelaide Road — house (NIAH 50110441)",
+      "registration_number": "50110441",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5131",
+      "archive_name": "22 Earlsfort Terrace — house (NIAH 50110443)",
+      "registration_number": "50110443",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5132",
+      "archive_name": "23 Earlsfort Terrace — house (NIAH 50110444)",
+      "registration_number": "50110444",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5133",
+      "archive_name": "24 Earlsfort Terrace — house (NIAH 50110445)",
+      "registration_number": "50110445",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5134",
+      "archive_name": "15 Earlsfort Terrace — house (NIAH 50110446)",
+      "registration_number": "50110446",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5135",
+      "archive_name": "16 Earlsfort Terrace — house (NIAH 50110447)",
+      "registration_number": "50110447",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5136",
+      "archive_name": "7 Adelaide Road — house (NIAH 50110450)",
+      "registration_number": "50110450",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5137",
+      "archive_name": "8 Adelaide Road — house (NIAH 50110451)",
+      "registration_number": "50110451",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5138",
+      "archive_name": "9 Adelaide Road — house (NIAH 50110452)",
+      "registration_number": "50110452",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5139",
+      "archive_name": "10 Adelaide Road — house (NIAH 50110453)",
+      "registration_number": "50110453",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5140",
+      "archive_name": "11 Adelaide Road — house (NIAH 50110454)",
+      "registration_number": "50110454",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5141",
+      "archive_name": "12 Adelaide Road — house (NIAH 50110455)",
+      "registration_number": "50110455",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5142",
+      "archive_name": "13 Adelaide Road — house (NIAH 50110456)",
+      "registration_number": "50110456",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5143",
+      "archive_name": "15 Adelaide Road — house (NIAH 50110458)",
+      "registration_number": "50110458",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5144",
+      "archive_name": "16 Adelaide Road — house (NIAH 50110459)",
+      "registration_number": "50110459",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5145",
+      "archive_name": "17 Adelaide Road — house (NIAH 50110460)",
+      "registration_number": "50110460",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5146",
+      "archive_name": "18 Adelaide Road — house (NIAH 50110461)",
+      "registration_number": "50110461",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5147",
+      "archive_name": "2 Harcourt Terrace — house (NIAH 50110464)",
+      "registration_number": "50110464",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5148",
+      "archive_name": "3 Harcourt Terrace — house (NIAH 50110465)",
+      "registration_number": "50110465",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5149",
+      "archive_name": "4 Harcourt Terrace — house (NIAH 50110466)",
+      "registration_number": "50110466",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5150",
+      "archive_name": "5 Harcourt Terrace — house (NIAH 50110467)",
+      "registration_number": "50110467",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5151",
+      "archive_name": "06-Jul Harcourt Terrace — house (NIAH 50110468)",
+      "registration_number": "50110468",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5152",
+      "archive_name": "8 Harcourt Terrace — house (NIAH 50110469)",
+      "registration_number": "50110469",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5153",
+      "archive_name": "9 Harcourt Terrace — house (NIAH 50110470)",
+      "registration_number": "50110470",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5154",
+      "archive_name": "10, 11 Harcourt Terrace — house (NIAH 50110471)",
+      "registration_number": "50110471",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5155",
+      "archive_name": "Harcourt Terrace — garda station/constabulary barracks (NIAH 50110473)",
+      "registration_number": "50110473",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5156",
+      "archive_name": "24 Adelaide Road — house (NIAH 50110478)",
+      "registration_number": "50110478",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5157",
+      "archive_name": "Adelaide Road — waterworks (NIAH 50110481)",
+      "registration_number": "50110481",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5158",
+      "archive_name": "01-Jun Leeson Place — stables, outbuilding (NIAH 50110482)",
+      "registration_number": "50110482",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5159",
+      "archive_name": "51 Leeson Street Lower — house (NIAH 50110484)",
+      "registration_number": "50110484",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5160",
+      "archive_name": "50 Leeson Street Lower — house (NIAH 50110485)",
+      "registration_number": "50110485",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5161",
+      "archive_name": "49 Leeson Street Lower — house (NIAH 50110486)",
+      "registration_number": "50110486",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5162",
+      "archive_name": "48 Leeson Street Lower — house (NIAH 50110487)",
+      "registration_number": "50110487",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5163",
+      "archive_name": "45 Leeson Street Lower — house (NIAH 50110490)",
+      "registration_number": "50110490",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5164",
+      "archive_name": "44 Leeson Street Lower — house (NIAH 50110491)",
+      "registration_number": "50110491",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5165",
+      "archive_name": "41 Leeson Street Lower — house (NIAH 50110494)",
+      "registration_number": "50110494",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5166",
+      "archive_name": "40 Leeson Street Lower — house (NIAH 50110495)",
+      "registration_number": "50110495",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5167",
+      "archive_name": "39 Leeson Street Lower — house (NIAH 50110496)",
+      "registration_number": "50110496",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5168",
+      "archive_name": "38 Leeson Street Lower — house (NIAH 50110497)",
+      "registration_number": "50110497",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5169",
+      "archive_name": "37 Leeson Street Lower — house (NIAH 50110498)",
+      "registration_number": "50110498",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5170",
+      "archive_name": "34 Leeson Street Lower — house (NIAH 50110501)",
+      "registration_number": "50110501",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5171",
+      "archive_name": "33 Leeson Street Lower — house (NIAH 50110502)",
+      "registration_number": "50110502",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5172",
+      "archive_name": "32 Leeson Street Lower — house (NIAH 50110503)",
+      "registration_number": "50110503",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5173",
+      "archive_name": "31 Leeson Street Lower — house (NIAH 50110504)",
+      "registration_number": "50110504",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5174",
+      "archive_name": "30 Leeson Street Lower — house (NIAH 50110505)",
+      "registration_number": "50110505",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5175",
+      "archive_name": "29 Leeson Street Lower — house (NIAH 50110506)",
+      "registration_number": "50110506",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5176",
+      "archive_name": "28 Leeson Street Lower — house (NIAH 50110507)",
+      "registration_number": "50110507",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5177",
+      "archive_name": "27 Leeson Street Lower — house (NIAH 50110508)",
+      "registration_number": "50110508",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5178",
+      "archive_name": "26 Leeson Street Lower — house (NIAH 50110509)",
+      "registration_number": "50110509",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5179",
+      "archive_name": "25 Leeson Street Lower — house (NIAH 50110510)",
+      "registration_number": "50110510",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5180",
+      "archive_name": "24 Leeson Street Lower — house (NIAH 50110511)",
+      "registration_number": "50110511",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5181",
+      "archive_name": "31 Hatch Street Lower — house (NIAH 50110512)",
+      "registration_number": "50110512",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5182",
+      "archive_name": "30 Hatch Street Lower — house (NIAH 50110513)",
+      "registration_number": "50110513",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5183",
+      "archive_name": "29 Hatch Street Lower — house (NIAH 50110514)",
+      "registration_number": "50110514",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5184",
+      "archive_name": "28 Hatch Street Lower — house (NIAH 50110516)",
+      "registration_number": "50110516",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5185",
+      "archive_name": "27 Hatch Street Lower — house (NIAH 50110517)",
+      "registration_number": "50110517",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5186",
+      "archive_name": "26 Hatch Street Lower — house (NIAH 50110518)",
+      "registration_number": "50110518",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5187",
+      "archive_name": "24 Hatch Street Lower — house (NIAH 50110520)",
+      "registration_number": "50110520",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5188",
+      "archive_name": "61 Adelaide Road — house (NIAH 50110522)",
+      "registration_number": "50110522",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5189",
+      "archive_name": "62 Adelaide Road — house (NIAH 50110523)",
+      "registration_number": "50110523",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5190",
+      "archive_name": "37 Heytesbury Street — house (NIAH 50110526)",
+      "registration_number": "50110526",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5191",
+      "archive_name": "34 Synge Street — house (NIAH 50110529)",
+      "registration_number": "50110529",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5192",
+      "archive_name": "33 Bloomfield Avenue — house (NIAH 50110532)",
+      "registration_number": "50110532",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5193",
+      "archive_name": "Grace Park Road — church/chapel (NIAH 50120015)",
+      "registration_number": "50120015",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5194",
+      "archive_name": "1 Grace Park Gardens — house (NIAH 50120022)",
+      "registration_number": "50120022",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5195",
+      "archive_name": "2 Grace Park Gardens — house (NIAH 50120023)",
+      "registration_number": "50120023",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5196",
+      "archive_name": "3 Grace Park Gardens — house (NIAH 50120024)",
+      "registration_number": "50120024",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5197",
+      "archive_name": "4 Grace Park Gardens — house (NIAH 50120025)",
+      "registration_number": "50120025",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5198",
+      "archive_name": "5 Grace Park Gardens — house (NIAH 50120026)",
+      "registration_number": "50120026",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5199",
+      "archive_name": "6 Grace Park Gardens — house (NIAH 50120027)",
+      "registration_number": "50120027",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5200",
+      "archive_name": "7 Grace Park Gardens — house (NIAH 50120028)",
+      "registration_number": "50120028",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5201",
+      "archive_name": "8 Grace Park Gardens — house (NIAH 50120029)",
+      "registration_number": "50120029",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5202",
+      "archive_name": "10 Grace Park Gardens — house (NIAH 50120030)",
+      "registration_number": "50120030",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5203",
+      "archive_name": "11 Grace Park Gardens — house (NIAH 50120032)",
+      "registration_number": "50120032",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5204",
+      "archive_name": "12 Grace Park Gardens — house (NIAH 50120033)",
+      "registration_number": "50120033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5205",
+      "archive_name": "13 Grace Park Gardens — house (NIAH 50120034)",
+      "registration_number": "50120034",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5206",
+      "archive_name": "Richmond Road — post box (NIAH 50120037)",
+      "registration_number": "50120037",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5207",
+      "archive_name": "130 Richmond Road — house (NIAH 50120042)",
+      "registration_number": "50120042",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5208",
+      "archive_name": "Richmond Road — building misc (NIAH 50120053)",
+      "registration_number": "50120053",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5209",
+      "archive_name": "Inverness Road — post box (NIAH 50120055)",
+      "registration_number": "50120055",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5210",
+      "archive_name": "31 Richmond Avenue — house (NIAH 50120057)",
+      "registration_number": "50120057",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0082",
+      "archive_name": "Fairview Strand — graveyard/cemetery (NIAH 50120059)",
+      "registration_number": "50120059",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5211",
+      "archive_name": "67 Fairview Strand — building misc (NIAH 50120060)",
+      "registration_number": "50120060",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5212",
+      "archive_name": "Marino Park — post box (NIAH 50120065)",
+      "registration_number": "50120065",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5213",
+      "archive_name": "11 Fairview — shop/retail outlet (NIAH 50120083)",
+      "registration_number": "50120083",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5214",
+      "archive_name": "Malahide Road — post box (NIAH 50120091)",
+      "registration_number": "50120091",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5215",
+      "archive_name": "62 Malahide Road — house (NIAH 50120094)",
+      "registration_number": "50120094",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5216",
+      "archive_name": "1 Marino Crescent — house (NIAH 50120097)",
+      "registration_number": "50120097",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5217",
+      "archive_name": "2 Marino Crescent — house (NIAH 50120098)",
+      "registration_number": "50120098",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5218",
+      "archive_name": "3 Marino Crescent — house (NIAH 50120099)",
+      "registration_number": "50120099",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5219",
+      "archive_name": "4 Marino Crescent — house (NIAH 50120100)",
+      "registration_number": "50120100",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5220",
+      "archive_name": "5 Marino Crescent — house (NIAH 50120101)",
+      "registration_number": "50120101",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

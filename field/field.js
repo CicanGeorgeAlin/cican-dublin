@@ -5,7 +5,7 @@ const OWNER="CicanGeorgeAlin",REPO="cican-dublin",REPOSITORY_ID="1432305209",BRA
 const SITE="https://cicangeorgealin.github.io/cican-dublin/";
 const CATALOGUE_URL="../data/niah-registered-objects.json";
 const MANIFEST_PATH="data/founder-photos.json";
-const MAX_SOURCE_BYTES=15*1024*1024;
+const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=220*1024;
 const state={records:[],selected:null,token:null,photos:[],deviceCode:null,pollTimer:null};
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cleanId=value=>String(value||"").replace(/[^A-Za-z0-9_-]/g,"-").slice(0,100);
@@ -84,9 +84,9 @@ async function optimise(file){
  if(file.size>MAX_SOURCE_BYTES)throw Error("The original photo is over 15 MB. Reduce it on the phone and try again.");
  const source=await decode(file);
  try{
-  const detail=await makeVariant(source,1440,120*1024,.74);
-  const thumbnail=await makeVariant(source,360,18*1024,.60);
-  return{detail,thumbnail};
+  const image=await makeVariant(source,1280,55*1024,.70);
+  if(image.blob.size>MAX_PUBLIC_BYTES)throw Error("This photograph could not be reduced below 220 KB. Please retake it with less digital zoom.");
+  return{image};
  }finally{if(typeof source.close==="function")source.close();}
 }
 async function getManifest(){
@@ -112,10 +112,9 @@ async function uploadPhoto(file){
   const id=new Date().toISOString().replace(/[-:.TZ]/g,"").slice(0,14)+"-"+crypto.randomUUID().slice(0,8);
   const objectPath=cleanId(state.selected.id);
   const base="assets/founder-photos/"+objectPath+"/"+id;
-  status("Uploading compressed photograph ("+Math.round(variants.detail.blob.size/1024)+" KB detail; "+Math.round(variants.thumbnail.blob.size/1024)+" KB thumbnail)…");
-  await putFile(base+"-detail.webp",await variants.detail.blob.arrayBuffer(),false,"Add founder photo detail for "+state.selected.id);
-  await putFile(base+"-thumb.webp",await variants.thumbnail.blob.arrayBuffer(),false,"Add founder photo thumbnail for "+state.selected.id);
-  const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",detail_url:SITE+base+"-detail.webp",thumbnail_url:SITE+base+"-thumb.webp",detail_size_bytes:variants.detail.blob.size,thumbnail_size_bytes:variants.thumbnail.blob.size,detail_width:variants.detail.width,detail_height:variants.detail.height,thumbnail_width:variants.thumbnail.width,thumbnail_height:variants.thumbnail.height,detail_target_met:variants.detail.target_met,thumbnail_target_met:variants.thumbnail.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
+  status("Uploading one compressed WebP photograph ("+Math.round(variants.image.blob.size/1024)+" KB)…");
+  await putFile(base+".webp",await variants.image.blob.arrayBuffer(),false,"Add founder photo for "+state.selected.id);
+  const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",image_url:SITE+base+".webp",size_bytes:variants.image.blob.size,width:variants.image.width,height:variants.image.height,target_met:variants.image.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
   let saved=false,lastError;
   for(let attempt=0;attempt<3&&!saved;attempt++){
    const current=await getManifest();current.manifest.photos.unshift(photo);
@@ -124,7 +123,7 @@ async function uploadPhoto(file){
   }
   if(!saved)throw lastError||Error("Photo files uploaded, but the public photo index could not be updated. Retry the upload index step.");
   state.photos.unshift(photo);renderUploads();
-  $("photo-preview").hidden=false;$("photo-preview").innerHTML='<img src="'+esc(photo.detail_url)+'" alt="Published photograph"><p>Published · '+Math.round(photo.detail_size_bytes/1024)+' KB detail · '+Math.round(photo.thumbnail_size_bytes/1024)+' KB thumbnail</p>';
+  $("photo-preview").hidden=false;$("photo-preview").innerHTML='<img src="'+esc(photo.image_url)+'" alt="Published photograph"><p>Published · '+Math.round(photo.size_bytes/1024)+' KB WebP</p>';
   $("caption").value="";$("photo-input").value="";
   status("Photograph published successfully. It will appear on the archive entry after GitHub Pages deploys.","success");
  }finally{updateTakeButton();}

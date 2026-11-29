@@ -17,7 +17,12 @@
     "size_bytes",
     "width",
     "height",
-    "target_met"
+    "target_met",
+    "thumbnail_url",
+    "full_size_bytes",
+    "thumbnail_size_bytes",
+    "thumbnail_width",
+    "thumbnail_height"
   ],
   "properties": {
     "id": {
@@ -63,7 +68,8 @@
     "size_bytes": {
       "type": "integer",
       "minimum": 1,
-      "maximum": 81920
+      "maximum": 81920,
+      "description": "Combined byte size of full image and thumbnail."
     },
     "width": {
       "type": "integer",
@@ -75,6 +81,31 @@
     },
     "target_met": {
       "type": "boolean"
+    },
+    "thumbnail_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://cicangeorgealin\\\\.github\\\\.io/cican-dublin/assets/founder-photos/"
+    },
+    "full_size_bytes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 65536
+    },
+    "thumbnail_size_bytes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384
+    },
+    "thumbnail_width": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 360
+    },
+    "thumbnail_height": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 360
     }
   }
 }

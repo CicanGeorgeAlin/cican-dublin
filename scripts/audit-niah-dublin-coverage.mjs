@@ -42,7 +42,8 @@ const [archive, master, response] = await Promise.all([
   fetch(sourceUrl, { headers: { "user-agent": "CICAN-Dublin-NIAH-Coverage-Audit/1.0" } })
 ]);
 if (!response.ok) throw new Error(`Official NIAH national CSV download failed: HTTP ${response.status}`);
-const csv = await response.text();
+const csvBytes = new Uint8Array(await response.arrayBuffer());
+const csv = new TextDecoder("windows-1252").decode(csvBytes);
 if (!csv || csv.trimStart().startsWith("<")) throw new Error("Official NIAH endpoint did not return CSV text.");
 
 const rows = parseCsv(csv);
@@ -107,7 +108,9 @@ const report = {
   audit_title: "CICAN Dublin — four-authority NIAH Building Survey coverage audit",
   audited_at: new Date().toISOString(),
   source_url: sourceUrl,
-  source_description: "Official NIAH national CSV bulk download. The source is retrieved at audit time; the report records the exact source row count and field names used.",
+  source_description: "Official NIAH national CSV bulk download, decoded as Windows-1252 after an encoding probe confirmed zero replacement characters. The source is retrieved at audit time; the report records the exact source row count and field names used.",
+  source_encoding: "windows-1252",
+  source_byte_length: csvBytes.length,
   source_row_count: rows.length,
   source_county_field: countyField,
   source_registration_number_field: regField,

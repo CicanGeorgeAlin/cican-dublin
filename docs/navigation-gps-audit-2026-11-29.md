@@ -15,7 +15,8 @@ Static review of the production MapLibre application, GPS tracking, pedestrian r
 - A live GPS readout displays raw latitude/longitude and the browser-reported horizontal accuracy. A session CSV export includes raw and display coordinates, accuracy, speed/heading, route offset and route progress.
 - Walking route origins now require a fresh GPS fix (15 seconds or newer) with reported horizontal accuracy of 35 m or better; weaker fixes remain visible but cannot start or reroute a pedestrian route.
 - Walking routes are requested from the public Valhalla endpoint `https://valhalla1.openstreetmap.de/route`.
-- The map draws the route, displays manoeuvre instructions, tracks route progress and attempts off-route recalculation.
+- The map draws the route, displays manoeuvre instructions, tracks route progress and attempts off-route recalculation. Route progress pauses on fixes worse than ±35 m so weak readings cannot advance turn instructions or route progress.
+- If the MapLibre style fails before the map loads, the app now displays an explicit map-unavailable message while preserving access to the archive list; a successful map load removes that fallback.
 - Heading-up mode uses device orientation where available.
 - The root service worker caches the application shell and archive JSON. It does not cache a complete basemap or provide an offline routing graph.
 
@@ -46,6 +47,8 @@ The detail view now treats every destination as a reference point unless the rec
 - Static source review: completed.
 - Coordinate trust-gate regression assertions: added; CI passed.
 - Fresh GPS route-origin gate: added; requires a valid coordinate, a fix no older than 15 seconds, and reported accuracy no worse than ±35 m. Low-quality fixes keep the requested route pending until a better fix arrives; regression tests added.
+- Route-progress accuracy gate: added; GPS fixes worse than ±35 m cannot advance route progress or manoeuvre prompts.
+- Map style startup fallback: added and covered by regression tests; archive list remains accessible if the map style fails to load.
 - Change inspection: completed.
 - Production deployment: not performed; `main` remains untouched.
 - Browser interaction test: not performed in this environment.

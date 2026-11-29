@@ -27,15 +27,15 @@ node scripts/audit-niah-footprints.mjs
 
 The script:
 
-- Queries the official footprint layer for Dublin-county features.
+- Queries the official footprint layer in registration-number batches derived from the archive catalogue. It does not rely on a potentially inconsistent county text filter.
 - Retrieves polygon features in safe object-ID batches.
 - Matches polygon `REG_NO` values to the canonical public catalogue.
 - Tests whether the current catalogue point falls inside the corresponding footprint.
 - Calculates a polygon centroid and the distance from the current point to that centroid as a review aid.
-- Lists registrations with no footprint match and duplicate footprint references.
+- Writes an explicit positioning outcome row for every catalogue record, including records with no footprint match; also lists duplicate footprint references.
 - Writes `audit/niah-footprint-positioning-audit.json`.
 
-The audit is deliberately read-only: it does not change public coordinates or map pins.
+The audit is deliberately read-only: it does not change public coordinates or map pins. Its centroid distances are approximate review aids only, never automatic replacement coordinates.
 
 ## Positioning classes
 

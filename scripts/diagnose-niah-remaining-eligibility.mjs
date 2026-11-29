@@ -27,6 +27,7 @@ const report = {
   queue_rows: queue.length,
   summary: {},
   by_authority: {},
+  unrecognized_authorities: {},
   examples: {}
 };
 const reasons = ["missing_required","replacement_character","invalid_registration_format","county_not_dublin","authority_not_recognized","invalid_link","invalid_coordinates","already_published","source_id_exists","no_address","address_collision_existing","valid_before_address_checks"];
@@ -48,9 +49,14 @@ const sample = (authority,reason,row) => {
 };
 const totalReasons = Object.fromEntries(reasons.map(r=>[r,0]));
 for (const row of queue) {
-  const authority = clean(row[authorityField]);
-  if (!report.by_authority[authority]) continue;
-  const d = report.by_authority[authority];
+  const authority = clean(row[authorityField]) || "(blank)";
+  let d = report.by_authority[authority];
+  if (!d) {
+    report.unrecognized_authorities[authority] ||= { queue_rows: 0, replacement_character: 0, invalid_registration_format: 0, sample: [] };
+    report.unrecognized_authorities[authority].queue_rows++;
+    if (report.unrecognized_authorities[authority].sample.length < 5) report.unrecognized_authorities[authority].sample.push({ registration: clean(row.REG_NO), county: clean(row.COUNTY), local_authority: authority, name: clean(row.NAME) });
+    d = { queue_rows: 0, ...Object.fromEntries(reasons.map(r=>[r,0])) };
+  }
   d.queue_rows++;
   const reg = clean(row.REG_NO);
   const missing = required.filter(field=>!clean(row[field]));
@@ -59,7 +65,7 @@ for (const row of queue) {
   if (replacements.length) { d.replacement_character++; totalReasons.replacement_character++; sample(authority,"replacement_character",row); }
   if (!/^\d{8}$/.test(reg)) { d.invalid_registration_format++; totalReasons.invalid_registration_format++; sample(authority,"invalid_registration_format",row); }
   if (clean(row.COUNTY).toUpperCase()!=="DUBLIN") { d.county_not_dublin++; totalReasons.county_not_dublin++; sample(authority,"county_not_dublin",row); }
-  if (!authorities.includes(authority)) { d.authority_not_recognized++; totalReasons.authority_not_recognized++; sample(authority,"authority_not_recognized",row); }
+  if (!authorities.includes(authority)) { d.authority_not_recognized++; totalReasons.authority_not_recognized++; if (report.examples[authority]) sample(authority,"authority_not_recognized",row); }
   let linkValid=false;
   try { const u=new URL(clean(row.WEBSITE_LINK)); linkValid=u.protocol==="https:"&&u.hostname==="www.buildingsofireland.ie"&&u.searchParams.get("regno")===reg; } catch {}
   if (!linkValid) { d.invalid_link++; totalReasons.invalid_link++; sample(authority,"invalid_link",row); }
@@ -71,7 +77,7 @@ for (const row of queue) {
   const addressKey=normalizeAddress([addressFor(row),districtFor(row),authority].join(" | "));
   if (addressKey&&addressKeys.has(addressKey)) { d.address_collision_existing++; totalReasons.address_collision_existing++; sample(authority,"address_collision_existing",row); }
   const valid = !missing.length&&!replacements.length&&/^\d{8}$/.test(reg)&&clean(row.COUNTY).toUpperCase()==="DUBLIN"&&authorities.includes(authority)&&linkValid&&[lat,lon,e,n].every(Number.isFinite)&&lat>=51&&lat<=56&&lon>= -11&&lon<= -5&&e>0&&e<=900000&&n>0&&n<=900000;
-  if (valid&&!published.has(reg)) { d.valid_before_address_checks++; totalReasons.valid_before_address_checks++; sample(authority,"valid_before_address_checks",row); }
+  if (valid&&!published.has(reg)) { d.valid_before_address_checks++; totalReasons.valid_before_address_checks++; if (report.examples[authority]) sample(authority,"valid_before_address_checks",row); }
 }
 report.summary=totalReasons;
 report.total_eligible_before_address_checks=totalReasons.valid_before_address_checks;

@@ -1,0 +1,465 @@
+{
+  "generated_at": "2026-11-29T00:40:47.288Z",
+  "queue_rows": 955,
+  "summary": {
+    "missing_required": 5,
+    "replacement_character": 597,
+    "invalid_registration_format": 0,
+    "county_not_dublin": 0,
+    "authority_not_recognized": 360,
+    "invalid_link": 0,
+    "invalid_coordinates": 0,
+    "already_published": 0,
+    "source_id_exists": 0,
+    "no_address": 0,
+    "address_collision_existing": 0,
+    "valid_before_address_checks": 0
+  },
+  "by_authority": {
+    "Dublin City Council": {
+      "queue_rows": 543,
+      "missing_required": 5,
+      "replacement_character": 539,
+      "invalid_registration_format": 0,
+      "county_not_dublin": 0,
+      "authority_not_recognized": 0,
+      "invalid_link": 0,
+      "invalid_coordinates": 0,
+      "already_published": 0,
+      "source_id_exists": 0,
+      "no_address": 0,
+      "address_collision_existing": 0,
+      "valid_before_address_checks": 0
+    },
+    "Fingal County Council": {
+      "queue_rows": 43,
+      "missing_required": 0,
+      "replacement_character": 43,
+      "invalid_registration_format": 0,
+      "county_not_dublin": 0,
+      "authority_not_recognized": 0,
+      "invalid_link": 0,
+      "invalid_coordinates": 0,
+      "already_published": 0,
+      "source_id_exists": 0,
+      "no_address": 0,
+      "address_collision_existing": 0,
+      "valid_before_address_checks": 0
+    },
+    "South Dublin County Council": {
+      "queue_rows": 9,
+      "missing_required": 0,
+      "replacement_character": 9,
+      "invalid_registration_format": 0,
+      "county_not_dublin": 0,
+      "authority_not_recognized": 0,
+      "invalid_link": 0,
+      "invalid_coordinates": 0,
+      "already_published": 0,
+      "source_id_exists": 0,
+      "no_address": 0,
+      "address_collision_existing": 0,
+      "valid_before_address_checks": 0
+    },
+    "Dún Laoghaire-Rathdown County Council": {
+      "queue_rows": 0,
+      "missing_required": 0,
+      "replacement_character": 0,
+      "invalid_registration_format": 0,
+      "county_not_dublin": 0,
+      "authority_not_recognized": 0,
+      "invalid_link": 0,
+      "invalid_coordinates": 0,
+      "already_published": 0,
+      "source_id_exists": 0,
+      "no_address": 0,
+      "address_collision_existing": 0,
+      "valid_before_address_checks": 0
+    }
+  },
+  "unrecognized_authorities": {
+    "Dun Laoghaire-Rathdown County Council": {
+      "queue_rows": 720,
+      "missing_required": 0,
+      "replacement_character": 6,
+      "invalid_registration_format": 0,
+      "county_not_dublin": 0,
+      "authority_not_recognized": 360,
+      "invalid_link": 0,
+      "invalid_coordinates": 0,
+      "already_published": 0,
+      "source_id_exists": 0,
+      "no_address": 0,
+      "address_collision_existing": 0,
+      "valid_before_address_checks": 0,
+      "sample": [
+        {
+          "registration": "60220015",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Marlay House"
+        },
+        {
+          "registration": "60220018",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": ""
+        },
+        {
+          "registration": "60220022",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Saint Thomas"
+        },
+        {
+          "registration": "60220023",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": ""
+        },
+        {
+          "registration": "60220025",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Saint Columba's College"
+        }
+      ]
+    }
+  },
+  "examples": {
+    "Dublin City Council": {
+      "replacement_character": [
+        {
+          "registration": "50010008",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "Caf� Urbano",
+          "original_type": "store/warehouse",
+          "address": "Mayor Street Lower, Dublin 1",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "50010017",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "Saint Laurence O'Toole's Church",
+          "original_type": "church/chapel",
+          "address": "Seville Place, Sherriff Street Lower, Dublin 1",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "50010018",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "Saint Laurence O'Toole School",
+          "original_type": "school",
+          "address": "Saint Laurence Place East, Sheriff Street Lower, Dublin 1",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "50010032",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "",
+          "original_type": "building misc",
+          "address": "Seville Place, Dublin 1",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "50010042",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "",
+          "original_type": "post office",
+          "address": "102-106, Amiens Street, Preston Street, Dublin 1",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        }
+      ],
+      "missing_required": [
+        {
+          "registration": "50020128",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "Dame Cafe / The Company Shop",
+          "original_type": "",
+          "address": "57, Dame Street, Dublin 2",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "50020175",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "Crown Alley Cocktail Club",
+          "original_type": "",
+          "address": "15-16, Crown Alley, Dublin 2",
+          "replacement_fields": []
+        },
+        {
+          "registration": "50020238",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "The Wax Museum",
+          "original_type": "",
+          "address": "Foster Place, Dublin 2",
+          "replacement_fields": []
+        },
+        {
+          "registration": "50060306",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "Drummond House",
+          "original_type": "",
+          "address": "54-54A, Martin's Row, Chapelizod, Dublin 20, CHAPELIZOD",
+          "replacement_fields": []
+        },
+        {
+          "registration": "50080323",
+          "county": "DUBLIN",
+          "local_authority": "Dublin City Council",
+          "name": "Guinness Brewery",
+          "original_type": "",
+          "address": "98, James's Street, Dublin 8",
+          "replacement_fields": []
+        }
+      ]
+    },
+    "Fingal County Council": {
+      "replacement_character": [
+        {
+          "registration": "11305010",
+          "county": "DUBLIN",
+          "local_authority": "Fingal County Council",
+          "name": "",
+          "original_type": "lifeboat station",
+          "address": "Bath Road, Balbriggan, TANKARDSTOWN",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11305015",
+          "county": "DUBLIN",
+          "local_authority": "Fingal County Council",
+          "name": "",
+          "original_type": "house",
+          "address": "Quay Street, Bridge Street, Balbriggan, BALBRIGGAN",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11305020",
+          "county": "DUBLIN",
+          "local_authority": "Fingal County Council",
+          "name": "",
+          "original_type": "lifeboat station",
+          "address": "Balbriggan, BALBRIGGAN",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11305025",
+          "county": "DUBLIN",
+          "local_authority": "Fingal County Council",
+          "name": "Maryville House",
+          "original_type": "house",
+          "address": "Seapoint Lane, Balbriggan, BALBRIGGAN",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11305030",
+          "county": "DUBLIN",
+          "local_authority": "Fingal County Council",
+          "name": "",
+          "original_type": "house",
+          "address": "1, Hampton Place, Hampton Street, Balbriggan, BALBRIGGAN",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        }
+      ]
+    },
+    "South Dublin County Council": {
+      "replacement_character": [
+        {
+          "registration": "11203009",
+          "county": "DUBLIN",
+          "local_authority": "South Dublin County Council",
+          "name": "",
+          "original_type": "goods shed",
+          "address": "Mill Lane, Palmerstown, PALMERSTOWN LOWER",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11204019",
+          "county": "DUBLIN",
+          "local_authority": "South Dublin County Council",
+          "name": "",
+          "original_type": "outbuilding",
+          "address": "Primrose Lane, Lucan, LUCAN AND PETTYCANON",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11213002",
+          "county": "DUBLIN",
+          "local_authority": "South Dublin County Council",
+          "name": "",
+          "original_type": "post box",
+          "address": "Newcastle, BALLYNAKELLY",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11213003",
+          "county": "DUBLIN",
+          "local_authority": "South Dublin County Council",
+          "name": "",
+          "original_type": "water pump",
+          "address": "Newcastle, BALLYNAKELLY",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "11213031",
+          "county": "DUBLIN",
+          "local_authority": "South Dublin County Council",
+          "name": "",
+          "original_type": "post box",
+          "address": "Saggart, RATHCOOLE",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        }
+      ]
+    },
+    "Dún Laoghaire-Rathdown County Council": {},
+    "Dun Laoghaire-Rathdown County Council": {
+      "authority_not_recognized": [
+        {
+          "registration": "60220015",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Marlay House",
+          "original_type": "cottage ornee",
+          "address": "Grange Road, CLARKSTOWN",
+          "replacement_fields": []
+        },
+        {
+          "registration": "60220018",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "",
+          "original_type": "post box",
+          "address": "Grange Road, HAROLDSGRANGE",
+          "replacement_fields": []
+        },
+        {
+          "registration": "60220022",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Saint Thomas",
+          "original_type": "country house",
+          "address": "Tibradden Road, KILMASHOGUE",
+          "replacement_fields": []
+        },
+        {
+          "registration": "60220023",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "",
+          "original_type": "mill (water)",
+          "address": "Kilmashogue Lane, KILMASHOGUE",
+          "replacement_fields": []
+        },
+        {
+          "registration": "60220025",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Saint Columba's College",
+          "original_type": "country house",
+          "address": "Kilmashogue Lane, TAYLORSGRANGE",
+          "replacement_fields": []
+        }
+      ],
+      "replacement_character": [
+        {
+          "registration": "60220039",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Sandyford Carnegie Free Library",
+          "original_type": "library/archive",
+          "address": "Enniskerry Road, Sandyford, BALALLY",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "60230133",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "",
+          "original_type": "post box",
+          "address": "Rochestown Avenue, WOODPARK (RA. BY.)",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "60250010",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "",
+          "original_type": "mausoleum",
+          "address": "Kilgobbin Lane, KILGOBBIN",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "60260045",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Ballycorus Lead Works",
+          "original_type": "building misc",
+          "address": "Mine Hill Lane, BALLYCORUS",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        },
+        {
+          "registration": "60260114",
+          "county": "DUBLIN",
+          "local_authority": "Dun Laoghaire-Rathdown County Council",
+          "name": "Saint Anne's Catholic Church",
+          "original_type": "church/chapel",
+          "address": "Dublin Road, Shanganagh Road, Shankill, SHANGANAGH",
+          "replacement_fields": [
+            "DESCRIPTION"
+          ]
+        }
+      ]
+    }
+  },
+  "total_eligible_before_address_checks": 0
+}

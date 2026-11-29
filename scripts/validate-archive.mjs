@@ -11,7 +11,9 @@ assert.ok(Array.isArray(objects)&&objects.length>0,"Object catalogue must be a n
 assert.ok(Array.isArray(sources)&&sources.length>0,"Source catalogue must be a non-empty array.");
 assert.ok(Array.isArray(visual.records),"Visual inventory must contain a records array.");
 assert.ok(Array.isArray(founderPhotos.photos),"Founder photo manifest must contain a photos array.");
-assert.equal(founderPhotos.schema_version,1,"Legacy founder photo manifest schema version must remain 1.");\nassert.equal(founderPhotos.photos.length,0,"Legacy global founder photo manifest must remain empty; use per-location indexes.");\nassert.equal(founderPhotoIndexSchema.properties.photos.maxItems,1,"V1 permits one primary founder photo per archive object.");
+assert.equal(founderPhotos.schema_version,1,"Legacy founder photo manifest schema version must remain 1.");
+assert.equal(founderPhotos.photos.length,0,"Legacy global founder photo manifest must remain empty; use per-location indexes.");
+assert.equal(founderPhotoIndexSchema.properties.photos.maxItems,1,"V1 permits one primary founder photo per archive object.");
 function unique(values,label){const seen=new Set();for(const value of values){assert.ok(value,label+" contains an empty identifier.");assert.ok(!seen.has(value),label+" contains duplicate: "+value);seen.add(value);}return seen;}
 const objectIds=unique(objects.map(x=>x.id),"Object IDs"),sourceIds=unique(sources.map(x=>x.id),"Source IDs"),visualIds=unique(visual.records.map(x=>x.record_id),"Visual record IDs"),researchIds=unique(research.map(x=>x.id),"Research IDs");
 assert.ok(Array.isArray(taxonomy.category_codes)&&taxonomy.category_codes.length>0,"Taxonomy must define category codes.");

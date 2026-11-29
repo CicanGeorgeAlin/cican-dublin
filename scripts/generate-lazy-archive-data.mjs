@@ -8,7 +8,8 @@ const SHARD_COUNT = 64;
 const niah = JSON.parse(fs.readFileSync(path.join(ROOT, "data/niah-registered-objects.json"), "utf8"));
 const sources = JSON.parse(fs.readFileSync(path.join(ROOT, "data/sources.json"), "utf8"));
 const visualData = JSON.parse(fs.readFileSync(path.join(ROOT, "data/visual-assets.json"), "utf8"));
-if (!Array.isArray(niah) || !Array.isArray(sources) || !Array.isArray(visualData.records)) {
+const researchData = JSON.parse(fs.readFileSync(path.join(ROOT, "data/research.json"), "utf8"));
+if (!Array.isArray(niah) || !Array.isArray(sources) || !Array.isArray(visualData.records) || !Array.isArray(researchData)) {
   throw new Error("Canonical archive inputs have an unexpected structure.");
 }
 const sourceById = new Map(sources.map(source => [source.id, source]));
@@ -127,6 +128,9 @@ const indexStats = writeGzip(path.join(OUTPUT, "map-index.json.gz"), {
 const searchStats = writeGzip(path.join(OUTPUT, "search-index.json.gz"), {
   schema_version: 1, records: searchEntries
 });
+const researchSourceIds = [...new Set(researchData.flatMap(item => item.source_ids || []))];
+const researchSources = researchSourceIds.map(id => sourceById.get(id)).filter(Boolean);
+const researchSourceStats = writeGzip(path.join(OUTPUT, "research-sources.json.gz"), researchSources);
 let recordRaw = 0, recordGzip = 0, sourceRaw = 0, sourceGzip = 0, visualRaw = 0, visualGzip = 0;
 for (let i = 0; i < SHARD_COUNT; i++) {
   const name = String(i).padStart(2, "0") + ".json.gz";
@@ -143,6 +147,7 @@ console.log(JSON.stringify({
   shardCount: SHARD_COUNT,
   mapIndex: { raw: mb(indexStats.raw), gzip: mb(indexStats.gzip) },
   lazySearchIndex: { raw: mb(searchStats.raw), gzip: mb(searchStats.gzip) },
+  researchSources: { count: researchSources.length, raw: mb(researchSourceStats.raw), gzip: mb(researchSourceStats.gzip) },
   recordShards: { raw: mb(recordRaw), gzip: mb(recordGzip) },
   sourceShards: { raw: mb(sourceRaw), gzip: mb(sourceGzip) },
   visualShards: { raw: mb(visualRaw), gzip: mb(visualGzip) },

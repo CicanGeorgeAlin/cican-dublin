@@ -25,6 +25,17 @@ function encodePolyline6(points) {
   return output;
 }
 
+test("GPS controls bind before asynchronous MapLibre fallback and map fallback cannot stall archive startup",()=>{
+  const start=app.indexOf("async function start()");
+  const end=app.indexOf("\nif(\"serviceWorker\" in navigator",start);
+  assert.ok(start>=0&&end>start,"application startup must be present");
+  const startup=app.slice(start,end);
+  assert.ok(startup.indexOf("bind();")<startup.indexOf("await loadMapLibraryFallback()"),"all map controls, including precise location, must be bound before awaiting the external map library");
+  assert.match(app,/function loadMapLibraryFallback\(\).*setTimeout\(\(\)=>finish\(false\),8000\)/);
+  assert.match(app,/const \$=id=>document\.getElementById\(id\)/);
+  assert.match(app,/\$\("locate-button"\)\.addEventListener\("click",\(\)=>\{toggleLiveLocationTracking\(\);\}\)/);
+});
+
 test("archive place details offer CICAN walking navigation and a coordinate-based Google Maps fallback", () => {
   assert.match(app, /WALK THERE WITH CICAN/);
   assert.match(app, /WALK TO REFERENCE POINT/);

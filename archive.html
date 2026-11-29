@@ -507,6 +507,16 @@ let objects=[],sources=[],visualAssets={records:[]},researchItems=[];
 let selectedPhotoUrl=null;
 let currentPage=1;
 const defaultPageSize=18;
+const SHARD_COUNT=64;
+const archiveState={shards:new Map(),details:new Map(),search:new Map(),searchPromise:null,detailRequest:0};
+const shardFor=value=>{let hash=2166136261;for(const char of String(value))hash=Math.imul(hash^char.charCodeAt(0),16777619);return(hash>>>0)%SHARD_COUNT;};
+async function fetchGzipJson(url){const response=await fetch(url,{cache:"no-cache"});if(!response.ok)throw Error("Archive data returned "+response.status+" for "+url);if(!window.DecompressionStream||!response.body)throw Error("This browser cannot open compressed archive records.");return await new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).json();}
+function loadShardNumber(kind,shard){const key=kind+":"+shard;if(archiveState.shards.has(key)){const cached=archiveState.shards.get(key);archiveState.shards.delete(key);archiveState.shards.set(key,cached);return cached;}const pending=fetchGzipJson("./preview/data/"+kind+"-shards/"+shard+".json.gz").catch(error=>{archiveState.shards.delete(key);throw error;});archiveState.shards.set(key,pending);if(archiveState.shards.size>24)archiveState.shards.delete(archiveState.shards.keys().next().value);return pending;}
+function loadShard(kind,id){return loadShardNumber(kind,String(shardFor(id)).padStart(2,"0"));}
+async function loadSourceRecords(ids){const unique=[...new Set((ids||[]).map(id=>String(shardFor(id)).padStart(2,"0")))];const shards=await Promise.all(unique.map(shard=>loadShardNumber("source",shard)));const result=[];for(const id of ids||[]){const shard=shards[unique.indexOf(String(shardFor(id)).padStart(2,"0"))];if(shard&&shard[id])result.push(shard[id]);}return result;}
+async function loadFullRecord(id){if(archiveState.details.has(id))return archiveState.details.get(id);const recordShard=await loadShard("record",id),record=recordShard[id];if(!record)throw Error("Full archive record not found: "+id);const sourceIds=[...new Set((record.sources||[]).map(sourceId=>String(shardFor(sourceId)).padStart(2,"0")))],visualIds=[id,record.parent_id].filter(Boolean),visualShardIds=[...new Set(visualIds.map(visualId=>String(shardFor(visualId)).padStart(2,"0")))];const [sourceShards,visualShards]=await Promise.all([Promise.all(sourceIds.map(shard=>loadShardNumber("source",shard))),Promise.all(visualShardIds.map(shard=>loadShardNumber("visual",shard)))]);const linked=[];for(const sourceId of record.sources||[]){const shard=sourceShards[sourceIds.indexOf(String(shardFor(sourceId)).padStart(2,"0"))];if(shard&&shard[sourceId])linked.push(shard[sourceId]);}const visuals={};for(const shard of visualShards)for(const visualId of visualIds)if(shard[visualId])visuals[visualId]=shard[visualId];const bundle={record,sources:linked,visuals};archiveState.details.set(id,bundle);if(archiveState.details.size>20)archiveState.details.delete(archiveState.details.keys().next().value);return bundle;}
+function loadSearchIndex(){if(archiveState.searchPromise)return archiveState.searchPromise;archiveState.searchPromise=fetchGzipJson("./preview/data/search-index.json.gz").then(data=>{if(!data||!Array.isArray(data.records))throw Error("Search index format is invalid");archiveState.search=new Map(data.records);return true;}).catch(error=>{archiveState.searchPromise=null;throw error;});return archiveState.searchPromise;}
+
 
 function renderResearch(){
  const host=$("#research-feed");
@@ -521,16 +531,7 @@ function renderResearch(){
  }).join("");
 }
 
-function recordText(record){
- const sourceRows=(record.sources||[]).map(id=>sources.find(source=>source.id===id)).filter(Boolean);
- return [
-  record.id,record.name,record.address,record.district,record.category,record.historical_period,
-  record.historical_description,record.historical_significance,record.national_inventory_reference,
-  record.national_grid_reference,record.research_notes,record.access_status,
-  ...(record.photography_brief||[]),
-  ...sourceRows.flatMap(source=>[source.id,source.name,source.publisher,source.specific_reference,source.notes])
- ].join(" ");
-}
+function recordText(record){return[record.id,record.name,record.address,record.district,record.category,record.historical_period,record.national_inventory_reference,record.national_grid_reference,archiveState.search.get(record.id)||""].join(" ");}
 function hasGps(record){
  return Number.isFinite(record.latitude)&&Number.isFinite(record.longitude)&&Math.abs(record.latitude)<=90&&Math.abs(record.longitude)<=180;
 }
@@ -552,15 +553,13 @@ function render(){
  $("#count").textContent=rows.length+" PLACES · PAGE "+currentPage+" OF "+totalPages;
  $("#gallery").innerHTML=visibleRows.length?visibleRows.map(record=>{
   const walk=walkingUrl(record);
-  const visualRecord=(visualAssets.records||[]).find(item=>item.record_id===record.id)||{};
-  const referenceImages=Array.isArray(visualRecord.reference_images)?visualRecord.reference_images:[];
-  const image=referenceImages.find(item=>item.image_url&&safeUrl(item.image_url)!=="#")||null;
+  const image=record.map_photo||null;
   const imageLabel=image?(image.image_role==="STREET_CONTEXT"?"STREET CONTEXT":"REFERENCE PHOTOGRAPH"):"PHOTOGRAPH PENDING";
   const photo=image
    ?'<div class="archive-photo"><img src="'+esc(safeUrl(image.image_url))+'" alt="'+esc(image.title||record.name)+'" loading="lazy" onerror="this.remove()"><span class="photo-type">'+esc(imageLabel)+'</span></div><div class="photo-credit"><span>'+esc(image.attribution||image.photographer||"Attribution pending")+' · '+esc(image.licence||"Licence details pending")+'</span><small>'+esc(image.location_note||"Reference photograph; object match not yet confirmed.")+'</small><a href="'+esc(safeUrl(image.source_url))+'" target="_blank" rel="noopener noreferrer">SOURCE RECORD &amp; LICENCE ↗</a></div>'
    :'<div class="archive-photo photo-pending" aria-label="Photograph pending for '+esc(record.name)+'"><div class="pending-mark" aria-hidden="true">C</div><span class="pending-title">PHOTOGRAPH PENDING</span><span class="pending-subtitle">Original field photograph to be added</span></div>';
   const walkAction=walk?'<a class="card-action walk-action" href="'+esc(walk)+'">WALK THERE WITH CICAN <span aria-hidden="true">↗</span></a>':'<span class="card-action disabled-action" aria-disabled="true">GPS PENDING</span>';
-  const description=record.historical_description||"Historical research is in progress.";
+  const description=record.summary||"Historical research is in progress.";
   const summary=description.length>230?description.slice(0,227).replace(/\s+\S*$/,"")+"…":description;
   return '<article class="place-card">'+photo+
    '<div class="card-content"><div class="card-eyebrow"><span>'+esc(record.district)+'</span><span>'+esc(record.category.replaceAll("_"," "))+'</span></div>'+
@@ -601,8 +600,32 @@ function nearbyMarkup(record){
  if(!related.length)return '<p class="muted-copy">No other catalogue records are currently grouped in this district.</p>';
  return '<div class="nearby-list">'+related.map(item=>'<button class="nearby-item" type="button" data-related="'+esc(item.id)+'"><span>'+esc(item.name)+'</span><small>'+esc(item.category.replaceAll("_"," "))+'</small></button>').join("")+'</div><p class="muted-copy">Grouped by district, not by measured walking distance. Open WALK THERE for directions to each place.</p>';
 }
-function openRecord(id,updateUrl=true){
- const record=objects.find(item=>item.id===id);if(!record)return;
+async function openRecord(id,updateUrl=true){
+ const summary=objects.find(item=>item.id===id);if(!summary)return;
+ const request=++archiveState.detailRequest;
+ $("#detailId").textContent=summary.id;
+ $("#detailName").textContent=summary.name;
+ $("#detailStatus").textContent="LOADING COMPLETE EVIDENCE RECORD";
+ $("#detailBody").innerHTML='<div class="empty">Loading the complete historical record, sources and photographs…</div>';
+ if(!$("#detail").open)$("#detail").showModal();
+ try{
+  const bundle=await loadFullRecord(id);
+  if(request!==archiveState.detailRequest)return;
+  const sourceMap=new Map(sources.map(source=>[source.id,source]));
+  for(const source of bundle.sources)sourceMap.set(source.id,source);
+  sources=[...sourceMap.values()];
+  visualAssets={records:Object.values(bundle.visuals)};
+  renderRecord(bundle.record,updateUrl);
+ }catch(error){
+  if(request!==archiveState.detailRequest)return;
+  console.error("Archive detail failed to load",error);
+  $("#detailStatus").textContent="FULL RECORD UNAVAILABLE";
+  $("#detailBody").innerHTML='<div class="empty"><strong>The full evidence record could not be loaded.</strong><br>Check your connection and try again.<br><button type="button" id="retryRecord">RETRY RECORD</button></div>';
+  $("#retryRecord").addEventListener("click",()=>{archiveState.details.delete(id);openRecord(id,updateUrl);});
+ }
+}
+function renderRecord(record,updateUrl=true){
+ const id=record.id;
  const linkedSources=(record.sources||[]).map(id=>sources.find(source=>source.id===id)).filter(Boolean);
  $("#detailId").textContent=record.id;
  $("#detailName").textContent=record.name;
@@ -639,6 +662,7 @@ function openRecord(id,updateUrl=true){
  if(updateUrl)history.pushState({recordId:id},"","#object="+encodeURIComponent(id));
 }
 function closeRecord(updateUrl=true){
+ archiveState.detailRequest++;
  if($("#detail").open)$("#detail").close();
  if(updateUrl&&location.hash.startsWith("#object="))history.replaceState(null,"",location.pathname+location.search);
 }
@@ -658,20 +682,25 @@ $("#close").addEventListener("click",()=>closeRecord());
 $("#detail").addEventListener("click",event=>{if(event.target===$("#detail"))closeRecord()});
 $("#detail").addEventListener("cancel",event=>{event.preventDefault();closeRecord()});
 window.addEventListener("popstate",syncFromUrl);
-$("#search").addEventListener("input",()=>{currentPage=1;render()});
+$("#search").addEventListener("input",()=>{currentPage=1;render();if($("#search").value.trim())loadSearchIndex().then(render).catch(error=>console.warn("Full-text search index unavailable",error));});
 $("#districtFilter").addEventListener("change",()=>{currentPage=1;render()});
 $("#categoryFilter").addEventListener("change",()=>{currentPage=1;render()});
 $("#pageSize").addEventListener("change",()=>{currentPage=1;render()});
 $("#pagination").addEventListener("click",event=>{const button=event.target.closest("[data-page]");if(!button||button.disabled)return;const value=button.dataset.page;const pages=Number($("#count").textContent.match(/OF (\d+)/)?.[1]||1);currentPage=value==="prev"?Math.max(1,currentPage-1):value==="next"?Math.min(pages,currentPage+1):Number(value);render();$("#archive").scrollIntoView({behavior:"smooth",block:"start"})});
 
-Promise.all(["niah-registered-objects","sources","visual-assets","research"].map(name=>fetch("./data/"+name+".json").then(response=>{if(!response.ok)throw Error("Could not load "+name+" catalogue (HTTP "+response.status+")");return response.json()}))).then(([objectData,sourceData,visualData,researchData])=>{
- if(!Array.isArray(objectData)||!Array.isArray(sourceData)||!visualData||!Array.isArray(visualData.records)||!Array.isArray(researchData))throw Error("The archive data format is invalid.");
- objects=objectData;sources=sourceData;visualAssets=visualData;researchItems=researchData;renderResearch();
+Promise.all([
+ fetchGzipJson("./preview/data/map-index.json.gz"),
+ fetch("./data/research.json").then(response=>{if(!response.ok)throw Error("Could not load research notes (HTTP "+response.status+")");return response.json();}).catch(error=>{console.warn("Research feed unavailable",error);return [];}),
+ fetchGzipJson("./preview/data/research-sources.json.gz").catch(error=>{console.warn("Research source links unavailable",error);return [];})
+]).then(([mapIndex,researchData,researchSources])=>{
+ if(!mapIndex||!Array.isArray(mapIndex.records)||!Array.isArray(researchData))throw Error("The compact archive data format is invalid.");
+ objects=mapIndex.records;researchItems=researchData;sources=Array.isArray(researchSources)?researchSources:[];
+ renderResearch();
  const districts=[...new Set(objects.map(r=>r.district).filter(Boolean))].sort();
  const categories=[...new Set(objects.map(r=>r.category).filter(Boolean))].sort();
  $("#districtFilter").innerHTML='<option value="">All districts</option>'+districts.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");
  $("#categoryFilter").innerHTML='<option value="">All types</option>'+categories.map(v=>'<option value="'+esc(v)+'">'+esc(v.replaceAll("_"," "))+"</option>").join("");
  render();syncFromUrl();
-}).catch(error=>{$("#gallery").innerHTML='<div class="empty"><strong>The catalogue could not be loaded.</strong><br>'+esc(error.message)+'<br>Please refresh in a moment.</div>';$("#count").textContent="LOAD ERROR"});
+}).catch(error=>{$("#gallery").innerHTML='<div class="empty"><strong>The catalogue could not be loaded.</strong><br>'+esc(error.message)+'<br>Please refresh in a moment.</div>';$("#count").textContent="LOAD ERROR";});
 </script>
 </body></html>

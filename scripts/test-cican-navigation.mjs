@@ -25,13 +25,47 @@ function encodePolyline6(points) {
   return output;
 }
 
-test("archive place details use CICAN walking navigation, not Google Maps handoff", () => {
+test("GPS controls bind before asynchronous MapLibre fallback and map fallback cannot stall archive startup",()=>{
+  const start=app.indexOf("async function start()");
+  const end=app.indexOf("\nif(\"serviceWorker\" in navigator",start);
+  assert.ok(start>=0&&end>start,"application startup must be present");
+  const startup=app.slice(start,end);
+  assert.ok(startup.indexOf("bind();")<startup.indexOf("await loadMapLibraryFallback()"),"all map controls, including precise location, must be bound before awaiting the external map library");
+  assert.match(app,/function loadMapLibraryFallback\(\).*setTimeout\(\(\)=>finish\(false\),8000\)/);
+  assert.match(app,/const \$=id=>document\.getElementById\(id\)/);
+  assert.match(app,/\$\("locate-button"\)\.addEventListener\("click",\(\)=>\{toggleLiveLocationTracking\(\);\}\)/);
+});
+
+test("archive place details offer CICAN walking navigation and a coordinate-based Google Maps fallback", () => {
   assert.match(app, /WALK THERE WITH CICAN/);
+  assert.match(app, /WALK TO REFERENCE POINT/);
   assert.match(app, /requestWalkingNavigation\(id\)/);
-  assert.doesNotMatch(app, /google\.com\/maps\/dir\//);
+  assert.match(app, /OPEN ARCHIVE COORDINATE IN GOOGLE MAPS/);
+  assert.match(app, /OPEN REFERENCE POINT IN GOOGLE MAPS/);
+  assert.match(app, /google\.com\/maps\/dir\//);
+  assert.match(app, /encodeURIComponent\(Number\(r\.latitude\)\+","\+Number\(r\.longitude\)\)/);
+  assert.match(app, /This destination is a reference point, not a confirmed exact object position or public entrance/);
+  assert.match(app, /function coordinateNavigationTrust\(record\)/);
   assert.match(html, /id="navigation-panel"/);
   assert.match(html, /id="locate-button"/);
   assert.match(app, /new URLSearchParams\(location\.search\)\.get\("destination"\)/);
+});;;
+
+
+test("coordinate trust requires field verification plus an explicit exact-object or public-entrance role", () => {
+  const start = app.indexOf("function coordinateNavigationTrust");
+  const end = app.indexOf("\n", start);
+  assert.ok(start >= 0 && end > start, "coordinate trust helper must be present");
+  const context = {};
+  vm.createContext(context);
+  vm.runInContext(app.slice(start, end), context);
+  const trust = record => context.coordinateNavigationTrust(record);
+  assert.equal(trust({ coordinate_status: "SOURCE_DERIVED", coordinate_role: "EXACT_OBJECT_POSITION" }).verified, false);
+  assert.equal(trust({ coordinate_status: "FIELD_VERIFIED" }).verified, false);
+  assert.equal(trust({ coordinate_status: "FIELD_VERIFIED", coordinate_role: "EXACT_OBJECT_POSITION" }).verified, true);
+  assert.equal(trust({ coordinate_status: "FIELD_VERIFIED", coordinate_role: "PUBLIC_ENTRANCE" }).verified, true);
+  assert.equal(trust({ coordinate_status: "UNKNOWN", coordinate_role: "PUBLIC_ENTRANCE" }).verified, false);
+  assert.equal(trust({}).reference, true);
 });
 
 test("walking route requests use live GPS origin and archived destination with pedestrian costing", () => {
@@ -69,8 +103,10 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 });
 
 test("app cache is refreshed for the navigation release", () => {
-  assert.match(sw, /cican-dublin-app-v72/);
-  assert.match(rootSw, /cican-dublin-root-v31/);
+  assert.match(sw, /cican-dublin-app-v78/);
+  assert.match(rootSw, /cican-dublin-root-v37/);
+  assert.ok(html.includes("app/app.css?v=lazy-archive-index-20261129"));
+  assert.ok(html.includes("app/app.js?v=lazy-archive-index-20261129"));
 });
 
 
@@ -262,3 +298,41 @@ test("live GPS marker no longer extrapolates noisy fixes ahead of the measured p
   assert.match(app,/gpsShouldHoldPosition\(/);
   assert.match(app,/state\.userMarker\.setLngLat\(point\)/);
 });
+
+test("walking route origin requires a fresh GPS fix with reported accuracy of 35 metres or better", () => {
+  const start = app.indexOf("function gpsRouteOriginStatus");
+  const end = app.indexOf("\nasync function requestWalkingNavigation", start);
+  assert.ok(start >= 0 && end > start, "GPS route-origin quality gate must be present");
+  const context = {};
+  vm.createContext(context);
+  vm.runInContext(app.slice(start, end), context);
+  const check = (fix, now = 100000) => context.gpsRouteOriginStatus(fix, now);
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 8, timestamp: 99000 }), null);
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 35, timestamp: 99000 }), null);
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 36, timestamp: 99000 }), "GPS_ACCURACY_TOO_LOW");
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 8, timestamp: 80000 }), "GPS_FIX_STALE");
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 8, timestamp: 106000 }), "GPS_FIX_STALE");
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 0, timestamp: 99000 }), "GPS_ACCURACY_TOO_LOW");
+  assert.equal(check({ latitude: 93, longitude: -6.26, accuracy: 8, timestamp: 99000 }), "NO_VALID_GPS_FIX");
+  assert.match(app, /gpsRouteOriginStatus\(origin\)/);
+  assert.match(app, /state\.navigationPendingId&&gpsRouteOriginStatus\(state\.locationLastFix\)===null/);
+});
+
+test("live route progress pauses rather than advancing on GPS fixes worse than 35 metres", () => {
+  const start = app.indexOf("function updateNavigationProgress");
+  const end = app.indexOf("\nfunction normalizeCompassHeading", start);
+  assert.ok(start >= 0 && end > start, "route progress handler must be present");
+  const handler = app.slice(start, end);
+  assert.ok(handler.indexOf("if(accuracy>35)") >= 0, "poor GPS accuracy must be gated");
+  assert.ok(handler.indexOf("if(accuracy>35)") < handler.indexOf("nearestRouteProgress("), "accuracy gate must run before route matching");
+  assert.match(handler, /WAITING FOR A MORE ACCURATE FIX/);
+});
+
+test("MapLibre startup errors show a graceful map fallback and a successful load removes it", () => {
+  assert.match(app, /state\.map\.on\("error",event=>\{if\(state\.mapReady\)return;/);
+  assert.match(app, /MAP TEMPORARILY UNAVAILABLE/);
+  assert.match(app, /ARCHIVE LIST REMAINS AVAILABLE/);
+  assert.match(app, /const fallback=\$\("map"\)\?\.querySelector\("\.map-fallback"\);if\(fallback\)fallback\.remove\(\)/);
+});
+
+// GPS route-origin and map-startup regression checks are part of the navigation release gate.

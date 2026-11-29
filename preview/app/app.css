@@ -630,3 +630,8 @@ body.photo-viewer-open{overflow:hidden}
 
 /* Phone-compass heading-up control */
 .navigation-follow-toggle input{accent-color:#75baff}.navigation-follow-toggle:has(#navigation-heading-toggle){color:#d5e8f7}.navigation-follow-toggle:has(#navigation-heading-toggle) input{accent-color:#75baff}
+
+/* CICAN navigation fallback and reference-coordinate warning. */
+.editorial-actions{flex-wrap:wrap}
+.editorial-actions .story-walk{flex:1 1 220px;min-width:0}
+.story-coordinate-caution{flex:1 0 100%;margin:2px 0 0;padding:11px 13px;border-left:2px solid #c6a96a;background:#c6a96a12;color:#d9d2c2;font:500 11px/1.55 var(--sans)}

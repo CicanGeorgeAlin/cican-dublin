@@ -133,6 +133,10 @@ function renderUploads(){
  $("upload-count").textContent=state.photos.length+" UPLOADED";
  $("upload-list").innerHTML=state.photos.map(p=>'<a class="upload-row" href="'+esc(p.detail_url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(p.thumbnail_url)+'" alt=""><span><b>'+esc(p.object_name||p.object_id)+'</b><small>'+new Date(p.captured_at).toLocaleString()+" · "+Math.round(p.detail_size_bytes/1024)+" KB"+'</small></span><strong>OPEN ↗</strong></a>').join("")||'<p class="muted">Your successful uploads will appear here.</p>';
 }
+async function loadPublishedPhotos(){
+ try{const response=await fetch("../data/founder-photos.json",{cache:"no-cache"});if(!response.ok)throw Error("Photo index HTTP "+response.status);const data=await response.json();state.photos=Array.isArray(data.photos)?data.photos.slice(0,30):[];renderUploads();}
+ catch(error){console.warn("Published photo history could not be loaded",error);}
+}
 async function loadCatalogue(){
  try{const response=await fetch(CATALOGUE_URL,{cache:"no-cache"});if(!response.ok)throw Error("Catalogue HTTP "+response.status);state.records=await response.json();$("catalogue-count").textContent=state.records.length.toLocaleString()+" ENTRIES";renderSearch();
   const preselected=new URLSearchParams(location.search).get("object");if(preselected&&state.records.some(r=>r.id===preselected))selectObject(preselected);
@@ -148,7 +152,7 @@ function bind(){
 }
 function init(){
  $("client-id").value=localStorage.getItem("cican-photo-client-id")||"";
- bind();loadCatalogue();
+ bind();loadCatalogue();loadPublishedPhotos();
 }
 init();
 })();

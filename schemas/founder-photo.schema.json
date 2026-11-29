@@ -11,12 +11,13 @@
     "photographer",
     "captured_at",
     "mime_type",
-    "detail_url",
-    "thumbnail_url",
-    "detail_size_bytes",
-    "thumbnail_size_bytes",
     "rights_status",
-    "exif_removed"
+    "exif_removed",
+    "image_url",
+    "size_bytes",
+    "width",
+    "height",
+    "target_met"
   ],
   "properties": {
     "id": {
@@ -46,48 +47,6 @@
       "type": "string",
       "const": "image/webp"
     },
-    "detail_url": {
-      "type": "string",
-      "format": "uri",
-      "pattern": "^https://cicangeorgealin\\.github\\.io/cican-dublin/assets/founder-photos/"
-    },
-    "thumbnail_url": {
-      "type": "string",
-      "format": "uri",
-      "pattern": "^https://cicangeorgealin\\.github\\.io/cican-dublin/assets/founder-photos/"
-    },
-    "detail_size_bytes": {
-      "type": "integer",
-      "minimum": 1,
-      "maximum": 307200
-    },
-    "thumbnail_size_bytes": {
-      "type": "integer",
-      "minimum": 1,
-      "maximum": 307200
-    },
-    "detail_width": {
-      "type": "integer",
-      "minimum": 1
-    },
-    "detail_height": {
-      "type": "integer",
-      "minimum": 1
-    },
-    "thumbnail_width": {
-      "type": "integer",
-      "minimum": 1
-    },
-    "thumbnail_height": {
-      "type": "integer",
-      "minimum": 1
-    },
-    "detail_target_met": {
-      "type": "boolean"
-    },
-    "thumbnail_target_met": {
-      "type": "boolean"
-    },
     "rights_status": {
       "type": "string",
       "const": "FOUNDER_CREATED_PERMISSION_CONFIRMED"
@@ -95,6 +54,27 @@
     "exif_removed": {
       "type": "boolean",
       "const": true
+    },
+    "image_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://cicangeorgealin\\.github\\.io/cican-dublin/assets/founder-photos/"
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 225280
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "target_met": {
+      "type": "boolean"
     }
   }
 }

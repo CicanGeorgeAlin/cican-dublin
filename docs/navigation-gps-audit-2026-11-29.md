@@ -1,0 +1,65 @@
+# CICAN Dublin — GPS and Navigation Audit
+Date: 2026-11-29
+Development branch: `feature/navigation-gps-audit-20261129`
+Production branch: `main` (unchanged by this audit)
+
+## Scope
+Static review of the production MapLibre application, GPS tracking, pedestrian routing, service-worker caching, and place-detail actions. This document distinguishes code inspection from real-device testing.
+
+## Existing functionality confirmed by code inspection
+
+- MapLibre GL JS renders the vector map and clustered archive points.
+- The browser Geolocation API is used with `enableHighAccuracy: true`, `maximumAge: 15000`, and `timeout: 60000`.
+- GPS fixes with invalid coordinates, missing/non-positive accuracy, reported accuracy above 100 m, stale timestamps older than 15 seconds, and certain implausible jumps are rejected.
+- Raw fixes are stored separately in `state.locationLastFix`; a smoothed display position is stored in `state.locationDisplayFix`.
+- A live GPS readout displays raw latitude/longitude and the browser-reported horizontal accuracy. A session CSV export includes raw and display coordinates, accuracy, speed/heading, route offset and route progress.
+- Walking routes are requested from the public Valhalla endpoint `https://valhalla1.openstreetmap.de/route`.
+- The map draws the route, displays manoeuvre instructions, tracks route progress and attempts off-route recalculation.
+- Heading-up mode uses device orientation where available.
+- The root service worker caches the application shell and archive JSON. It does not cache a complete basemap or provide an offline routing graph.
+
+## Findings and risks
+
+1. **GPS accuracy display already exists.** Do not duplicate it. Improve its presentation only after device testing.
+2. **Raw versus smoothed position:** the raw fix is retained for the route origin and CSV evidence, while route progress is evaluated using the smoothed display position. Test the lag/offset behaviour during real walking before changing this logic.
+3. **Coordinate semantics:** `coordinate_accuracy_m` is archive metadata and must not be confused with the live device-reported `coords.accuracy`.
+4. **Reference coordinates:** records with `SOURCE_DERIVED`, `PARENT_BUILDING_REFERENCE`, or `NIAH_SITE_REFERENCE` must not be presented as exact object positions or public entrances.
+5. **Routing endpoint:** the current public Valhalla endpoint is not a guaranteed production SLA. It must be replaced or backed by a managed, monitored service before relying on it for public navigation.
+6. **Endpoint snapping:** a route engine may snap a building/site coordinate to a nearby routable pedestrian segment. Exact entrance/approach points require separate evidence and field verification.
+7. **Offline gap:** archive data caching is not equivalent to offline maps or offline route calculation. Both require separately licensed/downloadable regional map data and local routing data.
+8. **Google Maps fallback:** place-detail navigation now has a secondary link constructed from the record's numeric latitude/longitude, with walking mode. For reference-coordinate records it is explicitly labelled as a reference point and accompanied by an accuracy/access caution.
+
+## Changes on this branch
+
+- Added an `OPEN ARCHIVE COORDINATE IN GOOGLE MAPS` fallback for records with usable coordinates.
+- Reference-coordinate records use `WALK TO REFERENCE POINT` and `OPEN REFERENCE POINT IN GOOGLE MAPS` labels.
+- Added a warning that source-derived, parent-building and NIAH-site coordinates are not confirmed exact object positions or public entrances.
+- Added responsive styling for the additional destination action and warning.
+
+## Validation status
+
+- Static source review: completed.
+- Change inspection: completed.
+- Production deployment: not performed; `main` remains untouched.
+- Browser interaction test: not performed in this environment.
+- Pixel 6 GPS walk test: pending.
+- Google Maps hand-off test on Android: pending.
+- Live route/arrival test: pending.
+- Airplane-mode map and routing test: pending.
+
+## Required next tests
+
+1. Open a record with a field-verified coordinate and confirm both CICAN walking navigation and Google Maps open the same destination coordinate.
+2. Open a record with a parent/site/source-derived coordinate and confirm the reference-point warning is visible.
+3. Compare raw GPS samples against the smoothed marker while stationary and walking.
+4. Walk a short route, deliberately leave it, and verify off-route detection does not trigger on ordinary GPS drift.
+5. Confirm arrival handling and verify that no record is marked field-verified merely because the route ended nearby.
+6. Test the website with the network disabled. Record separately whether archive JSON, map tiles, route calculation and navigation instructions work.
+
+## Non-negotiable data rules
+
+- Never overwrite the original NIAH/source coordinate with a field photograph coordinate.
+- Keep source/site/building coordinates separate from exact object, entrance and navigation-approach coordinates.
+- Preserve raw GPS samples and their reported accuracy; smoothing is display-only.
+- Never describe a source-derived reference point as field-verified.
+- Do not claim offline maps or offline routing until verified in airplane mode.

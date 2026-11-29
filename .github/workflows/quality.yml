@@ -40,7 +40,11 @@ jobs:
         run: node scripts/generate-seo-pages.mjs
       - name: Test site-wide CICAN navigation links after page generation
         run: node --test scripts/test-cican-navigation-sitewide.mjs
-      - name: Generate compact founder field search index\n        run: node scripts/generate-field-search-index.mjs\n      - name: Test compact founder field search index\n        run: node --test scripts/test-field-search-index.mjs\n      - name: Check founder field recorder JavaScript syntax
+      - name: Generate compact founder field search index
+        run: node scripts/generate-field-search-index.mjs
+      - name: Test compact founder field search index
+        run: node --test scripts/test-field-search-index.mjs
+      - name: Check founder field recorder JavaScript syntax
         run: node --check field/field.js
       - name: Test encrypted founder field recorder and GPS evidence gates
         run: node --test scripts/test-founder-field-recorder.mjs

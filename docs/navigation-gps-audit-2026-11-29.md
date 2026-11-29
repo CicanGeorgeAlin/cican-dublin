@@ -49,6 +49,7 @@ The detail view now treats every destination as a reference point unless the rec
 - Fresh GPS route-origin gate: added; requires a valid coordinate, a fix no older than 15 seconds, and reported accuracy no worse than ±35 m. Low-quality fixes keep the requested route pending until a better fix arrives; regression tests added.
 - Route-progress accuracy gate: added; GPS fixes worse than ±35 m cannot advance route progress or manoeuvre prompts.
 - Map style startup fallback: added and covered by regression tests; archive list remains accessible if the map style fails to load.
+- Map app CSS and JavaScript now share the same navigation-release cache-busting version; regression assertions prevent the stylesheet from silently remaining on an older cached release.
 - Change inspection: completed.
 - Production deployment: not performed; `main` remains untouched.
 - Browser interaction test: not performed in this environment.

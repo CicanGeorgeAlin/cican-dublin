@@ -27,7 +27,7 @@ test("photograph uploads directly to the repository after capture",()=>{
 test("public archive displays uploaded founder photos against their selected record",()=>{
  assert.match(archive,/founder-photos/);
  assert.match(archive,/founderRecordPhotos/);
- assert.match(archive,/OPEN PHOTO UPLOADER/);
+ assert.match(archive,/OPEN PHOTO UPLOADER/);\n assert.doesNotMatch(archive,/placePhoto|photoPreview/);
 });
 test("founder photo manifest starts empty and has a strict schema",()=>{
  assert.deepEqual(manifest,{schema_version:1,photos:[]});

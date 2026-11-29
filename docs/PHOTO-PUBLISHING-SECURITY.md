@@ -1,6 +1,6 @@
 # CICAN Dublin — Founder Photo Publishing
 
-**Architecture:** Photo Archive V1 (development branch)
+**Architecture:** Photo Archive V1 (production code on GitHub Pages; first live upload test pending)
 
 ## Field workflow
 

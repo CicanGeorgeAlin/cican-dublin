@@ -33,7 +33,9 @@ test("archive place details offer CICAN walking navigation and a coordinate-base
   assert.match(app, /OPEN REFERENCE POINT IN GOOGLE MAPS/);
   assert.match(app, /google\.com\/maps\/dir\//);
   assert.match(app, /encodeURIComponent\(Number\(r\.latitude\)\+","\+Number\(r\.longitude\)\)/);
-  assert.match(app, /This destination is a reference point, not a confirmed exact object position or public entrance/);\n  assert.match(app, /coordinate_status===\\"FIELD_VERIFIED\\"/);\n  assert.match(app, /coordinate_role/);
+  assert.match(app, /This destination is a reference point, not a confirmed exact object position or public entrance/);
+  assert.match(app, /coordinate_status==="FIELD_VERIFIED"/);
+  assert.match(app, /coordinate_role/);
   assert.match(html, /id="navigation-panel"/);
   assert.match(html, /id="locate-button"/);
   assert.match(app, /new URLSearchParams\(location\.search\)\.get\("destination"\)/);

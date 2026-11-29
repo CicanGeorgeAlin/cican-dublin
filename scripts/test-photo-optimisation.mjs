@@ -13,7 +13,7 @@ test("photo-first recorder has no GPS or coordinate workflow",()=>{
 test("camera capture is compressed into one lightweight WebP file",()=>{
  assert.match(page,/capture="environment"/);
  assert.match(app,/makeVariant\(source,1280,55\*1024/);
- assert.match(app,/MAX_PUBLIC_BYTES=220\*1024/);
+ assert.match(app,/MAX_PUBLIC_BYTES=90\*1024/);
  assert.match(app,/image\/webp/);
  assert.match(app,/exif_removed:true/);
  assert.doesNotMatch(app,/thumbnail_url|detail_url|thumbnail_size_bytes|detail_size_bytes/);
@@ -27,7 +27,7 @@ test("photograph uploads directly to the repository after capture",()=>{
  assert.match(app,/FOUNDER_CREATED_PERMISSION_CONFIRMED/);
 });
 test("public archive displays uploaded founder photos against their selected record",()=>{
- assert.match(archive,/founder-photos/);
+ assert.match(archive,/photo-index\\/by-object/);\n assert.match(archive,/loadFounderPhotoGallery\\(record\\)/);\n assert.doesNotMatch(archive,/founder-photos\\.json/);
  assert.match(archive,/founderRecordPhotos/);
  assert.match(archive,/OPEN PHOTO UPLOADER/);
  assert.doesNotMatch(archive,/placePhoto|photoPreview/);

@@ -1,0 +1,17 @@
+{
+  "batch": "188",
+  "imported_at": "2026-11-29T00:38:11.715Z",
+  "registrations": [
+    "50930230"
+  ],
+  "authority_counts": {
+    "Dublin City Council": 1,
+    "Fingal County Council": 0,
+    "South Dublin County Council": 0,
+    "Dún Laoghaire-Rathdown County Council": 0
+  },
+  "master_count": 6700,
+  "public_niah_count": 6580,
+  "source_count": 6819,
+  "visual_count": 6700
+}

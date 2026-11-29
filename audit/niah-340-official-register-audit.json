@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:37:16.354Z",
+  "audited_at": "2026-11-29T00:38:22.515Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 6579,
-  "unique_archive_reference_count": 6579,
+  "archive_record_count": 6580,
+  "unique_archive_reference_count": 6580,
   "counts": {
-    "MATCHED": 6579
+    "MATCHED": 6580
   },
   "all_records_matched": true,
   "results": [
@@ -65798,6 +65798,16 @@
       "archive_id": "DUB-BLD-5985",
       "archive_name": "51-54 Pearse Street — house (NIAH 50930339)",
       "registration_number": "50930339",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5986",
+      "archive_name": "35 Fitzwilliam Square — coach house (NIAH 50930230)",
+      "registration_number": "50930230",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

@@ -260823,5 +260823,44 @@
     "feature_type": "PRIMARY_OBJECT",
     "research_notes": "Batch 187. Exact official NIAH registration: 50930339. The official national CSV NAME field is blank or contains a replacement character; the archive display title is an address/type descriptor generated from the official row, not a claimed official proper name. NIAH original type: house. Current use in CSV: office. Local authority in the official CSV: Dublin City Council. Survey: NIAH Survey of Dublin City Published. Rating: Regional. Special interest: ARCHITECTURAL, ARTISTIC. The separate registrations within named complexes are retained as distinct NIAH records; no parent relationship is inferred. The official national CSV row is the source for the published details. The individual record page, present condition, access and field position have not been independently rechecked in this batch.",
     "last_researched": "2026-11-29"
+  },
+  {
+    "id": "DUB-BLD-5986",
+    "name": "35 Fitzwilliam Square — coach house (NIAH 50930230)",
+    "category": "ARCHITECTURE",
+    "district": "Dublin 2",
+    "address": "35 Fitzwilliam Square, Pembroke Street Upper, Dublin 2, County Dublin, Ireland",
+    "historical_period": "1880–1900",
+    "historical_description": "Attached four-bay two-storey former coach house/mews building, built c. 1890, for townhouse at No. 35 Fitzwilliam Square (50930228). Now in use as offices. Irregular-plan comprising three street-fronted rectangular-plan piles. Hipped slate roofs, that to southern block running perpendicular to street, concealed behind brick parapets with granite coping. Lower outer bays having gabled central proportion over blind oculus. Parapet gutters with cast-iron hopper and downpipe breaking through to north-end of central block. Red brick walls laid in Flemish bond, with areas of upper walls rebuilt, over granite plinth course. Round-headed window openings with brick voussoirs and granite sills; that to south-end having multi-paned round-headed timber casement with recessed brick apron; recessed brick reveals to ground floor openings of central block having square-headed window openings and replacement three-over-three timber sashes. Single square-headed opening to first floor centre with six-over-six replacement timber sliding sash. Recessed square-headed integral carriage-arch to north-end, framed by round-headed brick voussoirs and having decorative replacement metal gates, approached via stone cobbles and replacement granite paving. Street-fronted on the eastern side of Pembroke Street Lower, having cast-iron railings with decorative corner posts over granite plinth enclosing western boundary of central and southern blocks. Enclosed yard to rear (east) providing principal access.",
+    "historical_significance": "The outer bays to the north and south are shown on the first edition OS map (1843) and were likely built in conjunction with the neighbouring terraces during the first half of the nineteenth century. The central proportion was added c. 1890, connecting the two earlier blocks. This work may have incorporated an existing boundary wall into the fabric of the principal elevation, or the building entirely dates to this time. Despite some remodelling and replacement fabric insertion, the building successfully addresses the junction between the grand four-storey terraced rows of Fitzwilliam Square and Pembroke Street Upper. Retention of the cast-iron railings and granite plinth maintains the continuity of the streetscape character.",
+    "national_inventory_reference": "50930230",
+    "national_grid_reference": null,
+    "latitude": 53.335049,
+    "longitude": -6.25351,
+    "coordinate_source": "Official NIAH national CSV: ITM_E=716319, ITM_N=733067 (EPSG:2157); LATITUDE=53.335049, LONGITUDE=-6.25351 copied directly from the same source. The national dataset metadata warns that existing point centroids were digitised relative to OSI 6-inch mapping and may require revision against larger-scale mapping. Positional accuracy is unspecified; this is not founder GPS.",
+    "coordinate_accuracy_m": null,
+    "coordinate_status": "SOURCE_DERIVED",
+    "address_source": "NIAH-50930230",
+    "verification_status": "PARTIALLY_VERIFIED",
+    "photography_status": "TO_PHOTOGRAPH",
+    "line_art_status": "TO_CREATE",
+    "publication_status": "NOT_PUBLISHED",
+    "parent_id": null,
+    "access_status": "Not assessed. Confirm current ownership, public access and site rules before visiting.",
+    "photography_restrictions": "NIAH registration does not grant entry or photography rights. Do not enter private or restricted property; confirm owner/operator permission and any site-specific photography rules.",
+    "map_url": "https://www.google.com/maps/dir/?api=1&destination=53.335049%2C-6.253510&travelmode=walking",
+    "photography_brief": [
+      "Overall view of the registered feature from a lawful public vantage point",
+      "Document the architectural or structural features described in the official NIAH record",
+      "Capture materials and setting only where visible and accessible",
+      "Record current condition without entering private or restricted property"
+    ],
+    "sources": [
+      "NIAH-50930230",
+      "SRC-NIAH-NATIONAL-DATASET"
+    ],
+    "feature_type": "PRIMARY_OBJECT",
+    "research_notes": "Batch 188. Exact official NIAH registration: 50930230. The official national CSV NAME field is blank or contains a replacement character; the archive display title is an address/type descriptor generated from the official row, not a claimed official proper name. NIAH original type: coach house. Current use in CSV: office. Local authority in the official CSV: Dublin City Council. Survey: NIAH Survey of Dublin City Published. Rating: Regional. Special interest: ARCHITECTURAL. The separate registrations within named complexes are retained as distinct NIAH records; no parent relationship is inferred. The official national CSV row is the source for the published details. The individual record page, present condition, access and field position have not been independently rechecked in this batch.",
+    "last_researched": "2026-11-29"
   }
 ]

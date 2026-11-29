@@ -6,7 +6,6 @@ const CATALOGUE = path.join(ROOT, "data/niah-registered-objects.json");
 const OUTPUT = path.join(ROOT, "audit/niah-footprint-positioning-audit.json");
 const LAYER = "https://services-eu1.arcgis.com/v5dOXTEOb7ZHdNyQ/ArcGIS/rest/services/NIAH_Building_Footprints/FeatureServer/0";
 const PAGE_SIZE = 500;
-const REGISTRATION_BATCH_SIZE = 50;
 
 function cleanRegistration(value) {
   if (value === null || value === undefined || value === "") return null;
@@ -119,24 +118,17 @@ async function requestJson(url) {
   if (json.error) throw new Error(`ArcGIS error: ${JSON.stringify(json.error)}`);
   return json;
 }
-async function fetchFootprints(registrations) {
-  const objectIds = new Set();
-  for (let i = 0; i < registrations.length; i += REGISTRATION_BATCH_SIZE) {
-    const numeric = registrations.slice(i, i + REGISTRATION_BATCH_SIZE)
-      .map(value => Number(value)).filter(Number.isSafeInteger);
-    if (!numeric.length) continue;
-    const url = new URL(LAYER + "/query");
-    url.search = new URLSearchParams({
-      where: `REG_NO IN (${numeric.join(",")})`,
-      returnIdsOnly: "true",
-      returnGeometry: "false",
-      f: "json"
-    });
-    const data = await requestJson(url);
-    for (const id of data.objectIds || []) objectIds.add(id);
-  }
-  const ids = [...objectIds];
-  if (!ids.length) throw new Error("No footprint IDs matched any catalogue registration; refusing to publish an unverified empty audit.");
+async function fetchFootprints() {
+  const idsUrl = new URL(LAYER + "/query");
+  idsUrl.search = new URLSearchParams({
+    where: "REG_NO IS NOT NULL",
+    returnIdsOnly: "true",
+    returnGeometry: "false",
+    f: "json"
+  });
+  const idsData = await requestJson(idsUrl);
+  const ids = idsData.objectIds || [];
+  if (!ids.length) throw new Error("The official footprint layer returned no registration-linked object IDs; refusing to publish an empty audit.");
   const features = [];
   for (let i = 0; i < ids.length; i += PAGE_SIZE) {
     const url = new URL(LAYER + "/query");
@@ -232,7 +224,7 @@ const catalogue = JSON.parse(await fs.readFile(CATALOGUE, "utf8"));
 if (!Array.isArray(catalogue)) throw new Error("Public NIAH catalogue is not an array.");
 const registrationsByRecord = catalogue.map(record => cleanRegistration(record.national_inventory_reference));
 const registrations = [...new Set(registrationsByRecord.filter(Boolean))];
-const { ids, features } = await fetchFootprints(registrations);
+const { ids, features } = await fetchFootprints();
 const grouped = new Map();
 for (const feature of features) {
   const reg = cleanRegistration(feature.properties?.REG_NO);
@@ -279,7 +271,7 @@ const report = {
     source_registration_field_type: "esriFieldTypeDouble",
     source_geometry: "Polygon / MultiPolygon",
     source_spatial_reference: "EPSG:2157; query output transformed to EPSG:4326 for comparison",
-    source_retrieval: "Official ArcGIS Feature Service queried by catalogue registration-number batches, then retrieved by object-ID batches.",
+    source_retrieval: "Official ArcGIS Feature Service queried once for all non-null registration object IDs, retrieved in object-ID batches, then matched locally against the catalogue.",
     source_note: "Multiple polygons for one registration may represent multiple buildings on one registered site. They are grouped as one site-level audit outcome, not incorrectly labelled as duplicate registrations."
   },
   catalogue_record_count: catalogue.length,

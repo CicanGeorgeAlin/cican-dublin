@@ -70,7 +70,7 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 
 test("app cache is refreshed for the navigation release", () => {
   assert.match(sw, /cican-dublin-app-v73/);
-  assert.match(rootSw, /cican-dublin-root-v34/);
+  assert.match(rootSw, /cican-dublin-root-v35/);
 });
 
 

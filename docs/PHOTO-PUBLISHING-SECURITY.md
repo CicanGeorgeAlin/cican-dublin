@@ -1,38 +1,53 @@
-# Founder Photo Publishing — Secure Implementation Plan
+# CICAN Dublin — Founder Photo Publishing
 
-**Status:** Design documented; live publishing is not enabled.
+**Status:** Photo-first browser uploader implemented on the staged feature branch. It requires a one-time GitHub App registration and installation before live uploads can work.
 
-## Why the current photo control is local-only
+## Field workflow
 
-The archive is hosted as a static GitHub Pages site. A browser-only page cannot safely write image files or catalogue changes into the GitHub repository without a server-side publishing component. A GitHub token must never be placed in public HTML, JavaScript, or a downloadable configuration file.
+1. Open the CICAN Photo Uploader on the Pixel 6.
+2. Connect GitHub once for the current browser session.
+3. Search for the existing archive building and select it.
+4. Confirm that the photograph is founder-created and approved for publication.
+5. Tap TAKE PHOTOGRAPH and capture the building.
+6. The browser automatically creates a WebP detail image (1,440 px long edge, target 120 KB) and a thumbnail (360 px, target 18 KB), then uploads both to the repository and appends the photo manifest.
+7. The public archive displays the uploaded photograph on the matching archive record after GitHub Pages deploys.
 
-## Recommended architecture
+No GPS permission, coordinates, location metadata, vault passphrase, export file or manual handoff is part of this workflow. Canvas re-encoding strips EXIF metadata. The original full-resolution file is not uploaded; only the compressed WebP derivatives are published.
 
-1. Keep the public archive on GitHub Pages.
-2. Add a small server-side upload service (Cloudflare Worker) and private object storage (Cloudflare R2).
-3. Restrict the upload service to the archive founder using Cloudflare Access authentication. Do not expose an anonymous public write endpoint.
-4. Validate file size, MIME type, actual image decoding, and the target archive object ID on the server.
-5. Strip EXIF metadata from public derivatives, especially embedded GPS and device details. Preserve the original privately only if needed for the archive's evidence workflow.
-6. Store files under stable object-based paths, for example `photos/DUB-MON-0001/2026-10-24-001.webp`.
-7. Generate a small web derivative and a full-resolution archival copy. Never overwrite an earlier original.
-8. Record photographer credit, capture date (if supplied), object ID, caption, licence/permission status, and derivative path in a versioned photo manifest.
-9. Publish manifest changes through a server-side GitHub App with narrowly scoped repository Contents permission, or through a reviewed pull request. Keep all credentials in server-side secrets.
-10. Display only successfully published manifest entries in the public archive.
+## One-time GitHub App setup
 
-## Required safeguards
+Create a GitHub App owned by the account that owns CicanGeorgeAlin/cican-dublin:
 
-- Founder authentication before upload.
-- No GitHub credentials in the browser.
-- File-size and image-dimension limits.
-- Image content validation; do not trust the filename or browser MIME type alone.
-- EXIF/GPS removal from public images.
-- No automatic publication of unreviewed uploads.
-- Preserve original files and a clear edit/derivative history.
-- Credit line: **CICAN GEORGE ALIN**.
-- Respect site photography restrictions, privacy, copyright, and permissions.
+- Homepage URL: https://cicangeorgealin.github.io/cican-dublin/
+- Enable Device Flow.
+- Repository permissions: Contents — Read and write only.
+- Install the app on only CicanGeorgeAlin/cican-dublin.
+- Copy the app's Client ID (not the App ID and not a client secret) into the uploader's Client ID field and save it on the phone.
 
-## What is needed to activate it
+The app uses GitHub's Device Authorization Flow and requests the repository ID to constrain the user token to this repository. The token remains in JavaScript memory only; it is not written to localStorage, IndexedDB, the repository or a public file. A refresh or expired session requires reconnecting.
 
-A Cloudflare account with Workers and R2 enabled, a founder-only Access identity, and a GitHub App (or equivalent narrowly scoped server-side credential). Once those are available, the service can be deployed and connected to the existing photo picker.
+Official documentation:
+- https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app
+- https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#device-flow
 
-Until then, the archive correctly labels photo selection as a local preview and does not claim that it has been saved or published.
+## Repository layout
+
+- assets/founder-photos/{object-id}/ — compressed WebP detail and thumbnail files.
+- data/founder-photos.json — versioned mapping from archive object IDs to published photographs.
+- schemas/founder-photo.schema.json — manifest record contract.
+
+Uploads write to the main branch through GitHub's Contents API. Each successful manifest update is committed to the repository and triggers the normal GitHub Pages deployment.
+
+## Limits and safeguards
+
+- Only existing archive entries can be selected.
+- JPEG, PNG and WebP still photographs are accepted; maximum source file size is 15 MB.
+- The app requires explicit confirmation that the photographer created the image and has permission to publish it.
+- Public output is capped at 300 KB per derivative. The preferred targets are 120 KB detail and 18 KB thumbnail; actual sizes are recorded.
+- The full-size original is not retained by the website. Keep a separate copy on the phone if archival preservation is required.
+- Do not photograph private property interiors, people, restricted locations or anything where publication would violate access rules or privacy.
+- The GitHub App client ID is public configuration. Never paste a client secret or personal access token into the page.
+
+## Verification
+
+Automated tests check the no-GPS contract, WebP generation, direct repository upload calls, rights confirmation and public archive rendering. A real Pixel 6 camera test and first authorised upload are required before the workflow can be called production-verified.

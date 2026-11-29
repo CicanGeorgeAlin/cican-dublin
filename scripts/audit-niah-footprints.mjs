@@ -172,8 +172,32 @@ async function fetchFootprints() {
   }
   return { ids, features };
 }
+function originalNiahType(record) {
+  if (record.original_type || record.niah_original_type) return String(record.original_type || record.niah_original_type).trim();
+  const notes = String(record.research_notes || "");
+  const match = notes.match(/NIAH original type:\s*([^.;]+)/i);
+  return match ? match[1].trim() : null;
+}
+function footprintApplicability(record) {
+  const type = originalNiahType(record) || "";
+  const name = String(record.name || record.title || "");
+  const category = String(record.category || "");
+  const text = `${type} ${name} ${category}`.toLowerCase();
+  if (/\b(bridge|milestone|wall|walls|gate|gates|railing|railings|boundary stone|plaque|pavement light|bench mark|benchmark|street furniture)\b/.test(text)) {
+    return "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE";
+  }
+  if (/demesne|designed landscape|landscape complex|gunpowder mills|industrial complex|estate grounds|walled garden/.test(text)) {
+    return "COMPLEX_SITE_FOOTPRINT_REVIEW_ONLY";
+  }
+  if (/church|house|tower|windmill|mill|castle|station|school|building|cottage|hotel|barracks|lighthouse|chapel|hall|store|warehouse/.test(text)) {
+    return "BUILDING_FOOTPRINT_COMPARISON_RELEVANT";
+  }
+  return "MANUAL_ASSET_FORM_REVIEW";
+}
 function footprintSummary(features, record) {
   const point = recordPoint(record);
+  const originalType = originalNiahType(record);
+  const applicability = footprintApplicability(record);
   const checks = features.map(feature => {
     const centroid = geometryCentroid(feature.geometry);
     const relation = point ? pointInGeometry(point, feature.geometry) : null;
@@ -202,6 +226,8 @@ function footprintSummary(features, record) {
     registration_number: cleanRegistration(record.national_inventory_reference),
     archive_id: record.archive_id ?? record.id ?? null,
     catalogue_title: record.name ?? record.title ?? null,
+    catalogue_original_niah_type: originalType,
+    footprint_comparison_applicability: applicability,
     catalogue_address: record.address ?? null,
     coordinate_status: record.coordinate_status ?? "UNSPECIFIED",
     coordinate_accuracy_m: record.coordinate_accuracy_m ?? null,
@@ -216,13 +242,17 @@ function footprintSummary(features, record) {
          minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 100 ? "ELEVATED_DISTANCE_REVIEW" :
          minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 25 ? "MODERATE_DISTANCE_REVIEW" : "NEAR_BOUNDARY_REVIEW")
       : status === "POINT_ON_FOOTPRINT_BOUNDARY_REVIEW_REQUIRED" ? "BOUNDARY_CONTACT_REVIEW" : "NO_DISTANCE_PRIORITY",
-    action: status === "POINT_WITHIN_OFFICIAL_FOOTPRINT"
-      ? "Building-level polygon corroboration only. Do not label the entrance, access point or any micro-feature exact without separate evidence."
-      : status === "MISSING_CATALOGUE_POINT"
-        ? "Investigate the missing source coordinate and seek an independent defensible location; do not infer a pin."
-        : status === "POINT_ON_FOOTPRINT_BOUNDARY_REVIEW_REQUIRED"
-          ? "Treat boundary contact as ambiguous; inspect source precision, polygon topology and imagery before deciding."
-          : "Review the official record, all matched structures, site layout and imagery. Do not move the production pin automatically."
+    action: applicability === "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE"
+      ? "This asset form is not reliably tested by a building-footprint polygon. Use feature-specific evidence such as bridge, wall, milestone, plaque or field-survey mapping; do not infer a coordinate correction from this polygon comparison."
+      : applicability === "COMPLEX_SITE_FOOTPRINT_REVIEW_ONLY"
+        ? "Treat the registration as a complex site or landscape. A single building footprint may represent only one component; compare the whole site boundary and individual components before judging the point."
+        : status === "POINT_WITHIN_OFFICIAL_FOOTPRINT"
+          ? "Building-level polygon corroboration only. Do not label the entrance, access point or any micro-feature exact without separate evidence."
+          : status === "MISSING_CATALOGUE_POINT"
+            ? "Investigate the missing source coordinate and seek an independent defensible location; do not infer a pin."
+            : status === "POINT_ON_FOOTPRINT_BOUNDARY_REVIEW_REQUIRED"
+              ? "Treat boundary contact as ambiguous; inspect source precision, polygon topology and imagery before deciding."
+              : "Review the official record, all matched structures, site layout and imagery. Do not move the production pin automatically."
   };
 }
 
@@ -237,6 +267,9 @@ if (process.argv.includes("--self-test")) {
     [[[0,0],[2,0],[2,2],[0,2],[0,0]]],
     [[[10,0],[11,0],[11,1],[10,1],[10,0]]]
   ] };
+  assert.equal(footprintApplicability({ name: "Murray's Bridge", research_notes: "NIAH original type: Bridge." }), "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE");
+  assert.equal(footprintApplicability({ name: "Church of the Assumption", research_notes: "NIAH original type: Church." }), "BUILDING_FOOTPRINT_COMPARISON_RELEVANT");
+  assert.equal(footprintApplicability({ name: "Seafield House", research_notes: "NIAH original type: Demesne walls." }), "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE");
   assert.equal(cleanRegistration("1234567"), "01234567");
   assert.equal(recordPoint({ latitude: null, longitude: 0 }), null);
   assert.deepEqual(recordPoint({ latitude: 53.35, longitude: -6.26 }), [-6.26, 53.35]);
@@ -276,6 +309,8 @@ const records = catalogue.map((record, index) => {
       registration_number: reg,
       archive_id: record.archive_id ?? record.id ?? null,
       catalogue_title: record.name ?? record.title ?? null,
+      catalogue_original_niah_type: originalNiahType(record),
+      footprint_comparison_applicability: footprintApplicability(record),
       catalogue_address: record.address ?? null,
       coordinate_status: record.coordinate_status ?? "UNSPECIFIED",
       coordinate_accuracy_m: record.coordinate_accuracy_m ?? null,
@@ -292,6 +327,11 @@ const records = catalogue.map((record, index) => {
   return footprintSummary(matches, record);
 });
 const statuses = records.reduce((acc, row) => (acc[row.positioning_status] = (acc[row.positioning_status] || 0) + 1, acc), {});
+const footprintApplicabilityCounts = records.reduce((acc, row) => {
+  const key = row.footprint_comparison_applicability || "MANUAL_ASSET_FORM_REVIEW";
+  acc[key] = (acc[key] || 0) + 1;
+  return acc;
+}, {});
 const multiFootprintRegistrations = [...grouped.entries()].filter(([, rows]) => rows.length > 1)
   .map(([registration_number, rows]) => ({ registration_number, footprint_count: rows.length }));
 const sourceFootprintFeatureCountByCounty = features.reduce((acc, feature) => {
@@ -357,9 +397,11 @@ const report = {
   boundary_contact_review_queue: boundaryContactReviewQueue,
   audit_row_count: records.length,
   positioning_status_counts: statuses,
+  footprint_comparison_applicability_counts: footprintApplicabilityCounts,
   limitations: [
     "Exactly one outcome row is generated for every catalogue record; the audit does not claim that every point is physically exact.",
     "A point inside any matched polygon supports only building/site-level alignment, not an entrance, doorway, plaque, pavement feature or other micro-feature position.",
+    "Asset-form applicability is a screening classification derived from the catalogue's NIAH original type/name; it is not a final expert classification. Non-building and complex-site records require feature-specific review rather than automatic building-footprint conclusions.",
     "Multiple polygons can be legitimate components of one registered site and are evaluated together.",
     "Records without a building polygon may be non-building assets, non-footprint structures, unmapped buildings or registration/data mismatches.",
     "No production coordinates are changed by this audit.",

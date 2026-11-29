@@ -173,7 +173,56 @@ function toggleLiveLocationTracking(){if(state.locationTracking){stopLiveLocatio
 function loadMapLibraryFallback(){return new Promise(resolve=>{const script=document.createElement("script");let settled=false;const finish=available=>{if(settled)return;settled=true;clearTimeout(timeout);resolve(available);};const timeout=setTimeout(()=>finish(false),8000);script.src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.12.0/dist/maplibre-gl.js";script.onload=()=>finish(!!window.maplibregl);script.onerror=()=>finish(false);document.head.appendChild(script);});}
 function loadMapStylesFallback(){const link=document.querySelector('link[href*="maplibre-gl.css"]');if(link&&link.sheet)return;const fallback=document.createElement("link");fallback.rel="stylesheet";fallback.href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.12.0/dist/maplibre-gl.css";document.head.appendChild(fallback);}
 function initNavigationControls(){const hide=$("hide-cican-navigation"),show=$("show-cican-navigation"),end=$("clear-cican-route"),follow=$("navigation-follow-toggle"),heading=$("navigation-heading-toggle");if(follow)follow.addEventListener("change",()=>{state.navigationCameraFollow=follow.checked;if(follow.checked)updateHeadingCamera();});if(heading)heading.addEventListener("change",()=>{setHeadingUpEnabled(heading.checked);});if(hide)hide.addEventListener("click",()=>{$("navigation-panel").hidden=true;if(show)show.hidden=false;});if(show)show.addEventListener("click",()=>{$("navigation-panel").hidden=false;show.hidden=true;});if(end)end.addEventListener("click",()=>{clearNavigationRoute();if(state.map)state.map.easeTo({pitch:0,bearing:0,duration:350});$("navigation-panel").hidden=true;if(show)show.hidden=true;$("catalogue-status").textContent="CICAN DUBLIN";});}
-async function start(){initNavigationControls();bind();let mapAvailable=!!window.maplibregl;if(!mapAvailable)mapAvailable=await loadMapLibraryFallback();if(mapAvailable){try{loadMapStylesFallback();initMap();}catch(error){console.error("Map initialisation failed",error);mapAvailable=false;}}if(!mapAvailable){$("catalogue-status").textContent="MAP OFFLINE — LOADING ARCHIVE LIST";$("map").innerHTML='<div class="map-fallback"><b>MAP TEMPORARILY UNAVAILABLE</b><span>The archive list remains available below.</span></div>';}try{const [res,sourceResponse,visualResponse]=await Promise.all([fetch(DATA_URL,{cache:"no-cache"}),fetch(SOURCES_URL,{cache:"no-cache"}).catch(()=>null),fetch(VISUALS_URL,{cache:"no-cache"}).catch(()=>null)]);if(!res.ok)throw Error("Archive data returned "+res.status);const data=await res.json();if(!Array.isArray(data))throw Error("Archive catalogue format is invalid");state.records=data;if(sourceResponse&&sourceResponse.ok){try{const sourceData=await sourceResponse.json();if(Array.isArray(sourceData)){state.sources=sourceData;state.sourceById=new Map(sourceData.filter(x=>x&&x.id).map(x=>[x.id,x]));}}catch(sourceError){console.warn("Source catalogue unavailable",sourceError);}}if(visualResponse&&visualResponse.ok){try{const visualData=await visualResponse.json();if(Array.isArray(visualData.records)){state.visualById=new Map(visualData.records.filter(x=>x&&x.record_id).map(x=>[x.record_id,x]));}}catch(visualError){console.warn("Visual asset inventory unavailable",visualError);}}populateFilters();addMarkers();updateArchiveStats();renderList();const requestedDestination=new URLSearchParams(location.search).get("destination");if(requestedDestination){const requestedRecord=state.records.find(record=>record.id===requestedDestination);if(requestedRecord)openDetail(requestedRecord.id,false);else $("catalogue-status").textContent="REQUESTED ARCHIVE PLACE NOT FOUND · "+state.records.length+" RECORDS CONNECTED";}$("catalogue-status").textContent=requestedDestination&&state.records.some(record=>record.id===requestedDestination)?state.records.length+" ARCHIVE RECORDS CONNECTED · DESTINATION LOADED":state.records.length+" ARCHIVE RECORDS CONNECTED";setTimeout(()=>{if(!document.hidden)startArchivePhotoDiscovery();},10000);}catch(error){$("catalogue-status").textContent="ARCHIVE CONNECTION FAILED";$("results").innerHTML='<p class="empty">The catalogue could not be loaded. Please refresh when you have a connection.</p>';console.error(error);}}
+async function start(){
+ initNavigationControls();
+ bind();
+ const archivePromise=Promise.all([
+  fetch(DATA_URL,{cache:"no-cache"}),
+  fetch(SOURCES_URL,{cache:"no-cache"}).catch(()=>null),
+  fetch(VISUALS_URL,{cache:"no-cache"}).catch(()=>null)
+ ]);
+ const mapPromise=(async()=>{
+  let mapAvailable=!!window.maplibregl;
+  if(!mapAvailable)mapAvailable=await loadMapLibraryFallback();
+  if(mapAvailable){
+   try{loadMapStylesFallback();initMap();}
+   catch(error){console.error("Map initialisation failed",error);mapAvailable=false;}
+  }
+  if(!mapAvailable){
+   $("catalogue-status").textContent="MAP OFFLINE — LOADING ARCHIVE LIST";
+   $("map").innerHTML='<div class="map-fallback"><b>MAP TEMPORARILY UNAVAILABLE</b><span>The archive list remains available below.</span></div>';
+  }
+ })();
+ try{
+  const [responses]=await Promise.all([archivePromise,mapPromise]);
+  const [res,sourceResponse,visualResponse]=responses;
+  if(!res.ok)throw Error("Archive data returned "+res.status);
+  const data=await res.json();
+  if(!Array.isArray(data))throw Error("Archive catalogue format is invalid");
+  state.records=data;
+  if(sourceResponse&&sourceResponse.ok){
+   try{const sourceData=await sourceResponse.json();if(Array.isArray(sourceData)){state.sources=sourceData;state.sourceById=new Map(sourceData.filter(x=>x&&x.id).map(x=>[x.id,x]));}}
+   catch(sourceError){console.warn("Source catalogue unavailable",sourceError);}
+  }
+  if(visualResponse&&visualResponse.ok){
+   try{const visualData=await visualResponse.json();if(Array.isArray(visualData.records))state.visualById=new Map(visualData.records.filter(x=>x&&x.record_id).map(x=>[x.record_id,x]));}
+   catch(visualError){console.warn("Visual asset inventory unavailable",visualError);}
+  }
+  populateFilters();addMarkers();updateArchiveStats();renderList();
+  const requestedDestination=new URLSearchParams(location.search).get("destination");
+  if(requestedDestination){
+   const requestedRecord=state.records.find(record=>record.id===requestedDestination);
+   if(requestedRecord)openDetail(requestedRecord.id,false);
+   else $("catalogue-status").textContent="REQUESTED ARCHIVE PLACE NOT FOUND · "+state.records.length+" RECORDS CONNECTED";
+  }
+  $("catalogue-status").textContent=requestedDestination&&state.records.some(record=>record.id===requestedDestination)?state.records.length+" ARCHIVE RECORDS CONNECTED · DESTINATION LOADED":state.records.length+" ARCHIVE RECORDS CONNECTED";
+  setTimeout(()=>{if(!document.hidden)startArchivePhotoDiscovery();},10000);
+ }catch(error){
+  $("catalogue-status").textContent="ARCHIVE CONNECTION FAILED";
+  $("results").innerHTML='<p class="empty">The catalogue could not be loaded. Please refresh when you have a connection.</p>';
+  console.error(error);
+ }
+}
 if("serviceWorker" in navigator && location.protocol!=="file:"){navigator.serviceWorker.getRegistrations().then(registrations=>Promise.all(registrations.filter(registration=>new URL(registration.scope).pathname==="/preview/").map(registration=>registration.unregister()))).then(()=>navigator.serviceWorker.register("../service-worker.js",{scope:"../"})).catch(()=>{});}
 start();
 })();

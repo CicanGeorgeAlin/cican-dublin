@@ -70,4 +70,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/objects.json data/niah-registered-objects.json data/sources.json data/visual-assets.json data/coverage-audit.json audit/niah-dublin-coverage-audit.json audit/niah-dublin-missing-registrations.json audit/niah-batch-183-imported.json documentation/NIAH-DUBLIN-FOUR-AUTHORITY-FASTTRACK-BATCH-183.md places sitemap.xml
           git commit -m "Publish NIAH bulk verification batch 183 — up to 100 reconciled records"
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main

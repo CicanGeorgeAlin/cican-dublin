@@ -237,11 +237,13 @@ function footprintSummary(features, record) {
     nearest_footprint_centroid_distance_m_review_only: minDistance.length ? Math.min(...minDistance) : null,
     nearest_footprint_boundary_distance_m_review_only: minBoundaryDistance.length ? Math.min(...minBoundaryDistance) : null,
     positioning_status: status,
-    review_priority: status === "POINT_OUTSIDE_ALL_MATCHED_FOOTPRINTS_REVIEW_REQUIRED"
-      ? (minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 500 ? "HIGH_DISTANCE_REVIEW" :
-         minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 100 ? "ELEVATED_DISTANCE_REVIEW" :
-         minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 25 ? "MODERATE_DISTANCE_REVIEW" : "NEAR_BOUNDARY_REVIEW")
-      : status === "POINT_ON_FOOTPRINT_BOUNDARY_REVIEW_REQUIRED" ? "BOUNDARY_CONTACT_REVIEW" : "NO_DISTANCE_PRIORITY",
+    review_priority: applicability === "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE" ? "ASSET_FORM_REVIEW_FIRST"
+      : applicability === "COMPLEX_SITE_FOOTPRINT_REVIEW_ONLY" ? "COMPLEX_SITE_REVIEW"
+      : status === "POINT_OUTSIDE_ALL_MATCHED_FOOTPRINTS_REVIEW_REQUIRED"
+        ? (minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 500 ? "HIGH_DISTANCE_REVIEW" :
+           minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 100 ? "ELEVATED_DISTANCE_REVIEW" :
+           minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 25 ? "MODERATE_DISTANCE_REVIEW" : "NEAR_BOUNDARY_REVIEW")
+        : status === "POINT_ON_FOOTPRINT_BOUNDARY_REVIEW_REQUIRED" ? "BOUNDARY_CONTACT_REVIEW" : "NO_DISTANCE_PRIORITY",
     action: applicability === "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE"
       ? "This asset form is not reliably tested by a building-footprint polygon. Use feature-specific evidence such as bridge, wall, milestone, plaque or field-survey mapping; do not infer a coordinate correction from this polygon comparison."
       : applicability === "COMPLEX_SITE_FOOTPRINT_REVIEW_ONLY"
@@ -356,6 +358,9 @@ const outsideFootprintReviewQueue = records.filter(row => row.positioning_status
     archive_id: row.archive_id,
     title: row.catalogue_title,
     address: row.catalogue_address,
+    catalogue_original_niah_type: row.catalogue_original_niah_type,
+    footprint_comparison_applicability: row.footprint_comparison_applicability,
+    review_priority: row.review_priority,
     nearest_footprint_boundary_distance_m_review_only: row.nearest_footprint_boundary_distance_m_review_only,
     nearest_footprint_centroid_distance_m_review_only: row.nearest_footprint_centroid_distance_m_review_only,
     matched_footprints: row.matched_footprints.map(f => ({ name: f.name, county: f.county_attribute, object_id: f.object_id }))
@@ -368,7 +373,7 @@ if (records.length !== catalogue.length) throw new Error("Audit must produce exa
 if (missingRegistrations.length) throw new Error(`Audit omitted ${missingRegistrations.length} catalogue registrations.`);
 const report = {
   audit_title: "CICAN Dublin — official NIAH building-footprint positioning audit",
-  audit_version: "1.2",
+  audit_version: "1.3",
   audited_at: new Date().toISOString(),
   source: {
     title: "NIAH Building Footprints",

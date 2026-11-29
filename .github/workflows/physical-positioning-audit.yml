@@ -19,8 +19,23 @@ jobs:
           node-version: 22
       - name: Check audit script syntax
         run: node --check scripts/audit-niah-footprints.mjs
-      - name: Reconcile official Dublin NIAH building footprints
+      - name: Reconcile official NIAH building footprints
         run: node scripts/audit-niah-footprints.mjs
+      - name: Validate audit coverage before publishing artifact
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const catalogue = JSON.parse(fs.readFileSync('data/niah-registered-objects.json', 'utf8'));
+          const report = JSON.parse(fs.readFileSync('audit/niah-footprint-positioning-audit.json', 'utf8'));
+          if (!Array.isArray(catalogue) || !Array.isArray(report.records)) throw new Error('Catalogue or audit rows are not arrays.');
+          if (report.catalogue_record_count !== catalogue.length) throw new Error('Catalogue count mismatch.');
+          if (report.audit_row_count !== report.records.length) throw new Error('Audit row count mismatch.');
+          if (report.records.length < catalogue.length) throw new Error('At least one catalogue record has no positioning outcome.');
+          const represented = new Set(report.records.map(row => row.registration_number));
+          const missing = [...new Set(catalogue.map(row => String(row.national_inventory_reference ?? '').replace(/\\D/g, '').padStart(8, '0')).filter(Boolean))].filter(reg => !represented.has(reg));
+          if (missing.length) throw new Error(`Missing registration outcomes: ${missing.length}`);
+          console.log(`Validated ${report.records.length} positioning rows across ${represented.size} registrations.`);
+          NODE
       - name: Upload read-only positioning audit
         uses: actions/upload-artifact@v4
         with:

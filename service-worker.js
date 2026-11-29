@@ -1,4 +1,4 @@
-const CACHE="cican-dublin-root-v35";
+const CACHE="cican-dublin-root-v36";
 const CACHE_PREFIX="cican-dublin-root-";
 const SHELL=[
   "./",
@@ -8,11 +8,11 @@ const SHELL=[
   "./preview/app/app.js",
   "./preview/manifest.webmanifest",
   "./preview/assets/favicon.svg",
-  "./data/niah-registered-objects.json",
   "./data/sources.json",
   "./data/visual-assets.json"
 ];
 const SHELL_PATHS=new Set(SHELL.map(path=>new URL(path,self.registration.scope).pathname));
+const ARCHIVE_DATA_PATHS=new Set(["./data/niah-registered-objects.json","./data/sources.json","./data/visual-assets.json"].map(path=>new URL(path,self.registration.scope).pathname));
 const HOME_URL=new URL("./",self.registration.scope).toString();
 const INDEX_URL=new URL("./index.html",self.registration.scope).toString();
 
@@ -38,25 +38,33 @@ self.addEventListener("activate",event=>{
 self.addEventListener("fetch",event=>{
   const request=event.request;
   const url=new URL(request.url);
-  if(request.method!=="GET"||url.origin!==self.location.origin||!SHELL_PATHS.has(url.pathname))return;
+  if(request.method!=="GET"||url.origin!==self.location.origin||(!SHELL_PATHS.has(url.pathname)&&!ARCHIVE_DATA_PATHS.has(url.pathname)))return;
   event.respondWith(
     caches.open(CACHE).then(async cache=>{
-      const isArchiveData=/\.json$/i.test(url.pathname);
+      const isArchiveData=ARCHIVE_DATA_PATHS.has(url.pathname);
       const isNavigation=request.mode==="navigate";
-      if(isArchiveData||isNavigation){
+      if(isArchiveData){
+        const cached=await cache.match(request);
+        if(cached){
+          event.waitUntil(fetch(request,{cache:"no-cache"}).then(fresh=>{
+            if(fresh.ok)return cache.put(request,fresh.clone());
+          }).catch(()=>{}));
+          return cached;
+        }
+        try{
+          const fresh=await fetch(request,{cache:"no-cache"});
+          if(fresh.ok)await cache.put(request,fresh.clone());
+          return fresh;
+        }catch(error){return Response.error();}
+      }
+      if(isNavigation){
         try{
           const fresh=await fetch(request,{cache:"no-cache"});
           if(fresh.ok)await cache.put(request,fresh.clone());
           if(fresh.ok)return fresh;
-          const cached=await cache.match(request);
-          if(cached)return cached;
-          if(isNavigation)return (await cache.match(HOME_URL))||(await cache.match(INDEX_URL))||fresh;
-          return fresh;
+          return (await cache.match(request))||(await cache.match(HOME_URL))||(await cache.match(INDEX_URL))||fresh;
         }catch(error){
-          const cached=await cache.match(request);
-          if(cached)return cached;
-          if(isNavigation)return (await cache.match(HOME_URL))||(await cache.match(INDEX_URL))||Response.error();
-          return Response.error();
+          return (await cache.match(request))||(await cache.match(HOME_URL))||(await cache.match(INDEX_URL))||Response.error();
         }
       }
       const cached=await cache.match(request);

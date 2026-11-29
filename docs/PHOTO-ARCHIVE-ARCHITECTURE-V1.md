@@ -13,7 +13,7 @@ Prepare the existing archive to accept founder photographs without downloading t
 3. Each published photograph is a compact WebP derivative stored under `assets/founder-photos/{object-id}/`.
 4. Each archive object has a small photo index at `data/photo-index/by-object/{object-id}.json`.
 5. The image and its per-location index are published together in one atomic Git tree commit.
-6. The archive fetches that index only when a visitor opens the matching record.
+6. The archive detail and map preview fetch that index only when a visitor opens or selects the matching record.
 7. The image itself uses native lazy loading and asynchronous decoding.
 8. Original photographs remain separately preserved by the photographer; they are not replaced by compressed derivatives.
 

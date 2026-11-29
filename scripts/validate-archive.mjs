@@ -151,7 +151,7 @@ for(const record of pageObjects){
 
 assert.ok(read("my-dublin.html").includes('<meta name="robots" content="noindex,follow">'),"Personal field notebook must not be indexed as a public landing page.");
 const home=read("index.html");
-const mapFirstHome=home.includes('id="map"')&&home.includes('<base href="./preview/">')&&home.includes('src="./app/app.js"');
+const mapFirstHome=home.includes('id="map"')&&home.includes('<base href="./preview/">')&&home.includes('src="./app/app.js')||home.includes('src="./app/app.js?v=');
 if(mapFirstHome){
  assert.ok(home.includes('rel="canonical" href="https://cicangeorgealin.github.io/cican-dublin/"'),"Map-first homepage must declare the canonical root URL.");
  assert.ok(home.includes('id="search"')&&home.includes('id="discovery-panel"')&&!home.includes('.top-left,.map-legend{display:none!important}'),"Map-first homepage must expose search and discovery controls.");

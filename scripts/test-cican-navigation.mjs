@@ -92,7 +92,7 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 });
 
 test("app cache is refreshed for the navigation release", () => {
-  assert.match(sw, /cican-dublin-app-v73/);
+  assert.match(sw, /cican-dublin-app-v74/);
   assert.match(rootSw, /cican-dublin-root-v33/);
 });
 
@@ -288,7 +288,7 @@ test("live GPS marker no longer extrapolates noisy fixes ahead of the measured p
 
 test("walking route origin requires a fresh GPS fix with reported accuracy of 35 metres or better", () => {
   const start = app.indexOf("function gpsRouteOriginStatus");
-  const end = app.indexOf("\nfunction requestWalkingNavigation", start);
+  const end = app.indexOf("\nasync function requestWalkingNavigation", start);
   assert.ok(start >= 0 && end > start, "GPS route-origin quality gate must be present");
   const context = {};
   vm.createContext(context);

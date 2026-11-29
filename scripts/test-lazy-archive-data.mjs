@@ -16,6 +16,7 @@ const shardName = id => String(shardFor(id)).padStart(2, "0") + ".json.gz";
 const niah = JSON.parse(fs.readFileSync("data/niah-registered-objects.json", "utf8"));
 const sources = JSON.parse(fs.readFileSync("data/sources.json", "utf8"));
 const visuals = JSON.parse(fs.readFileSync("data/visual-assets.json", "utf8"));
+const researchItems = JSON.parse(fs.readFileSync("data/research.json", "utf8"));
 const index = read("preview/data/map-index.json.gz");
 const search = read("preview/data/search-index.json.gz");
 const recordCache = new Map(), sourceCache = new Map(), visualCache = new Map();
@@ -74,6 +75,18 @@ test("source and visual provenance are fully retained in independently lazy-load
   }
   assert.equal(sourceIds.size, sources.length);
   assert.equal(visualIds.size, visuals.records.length);
+});
+
+test("research landing-page source bundle preserves every source cited by research notes", () => {
+  const bundle = read("preview/data/research-sources.json.gz");
+  const sourceById = new Map(sources.map(source => [source.id, source]));
+  const requiredIds = [...new Set(researchItems.flatMap(item => item.source_ids || []))];
+  const bundleById = new Map(bundle.map(source => [source.id, source]));
+  for (const id of requiredIds) {
+    assert.ok(sourceById.has(id), "research source reference must resolve in canonical source registry: " + id);
+    assert.deepEqual(bundleById.get(id), sourceById.get(id), "research source bundle must preserve source metadata: " + id);
+  }
+  assert.equal(bundle.length, requiredIds.length);
 });
 
 test("lazy search index retains the searchable content and source metadata", () => {
@@ -163,6 +176,7 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   const archivePage = fs.readFileSync("archive.html", "utf8");
   assert.match(archivePage, /fetchGzipJson\("\.\/preview\/data\/map-index\.json\.gz"\)/, "separate archive catalogue must also start from the compact index");
   assert.match(archivePage, /fetch\("\.\/data\/research\.json"\)/, "small research notes remain available at startup");
+  assert.match(archivePage, /fetchGzipJson\("\.\/preview\/data\/research-sources\.json\.gz"\)/, "only the research feed source subset is loaded at startup");
   assert.match(archivePage, /async function loadFullRecord\(id\)/, "archive page must load full evidence records on demand");
   assert.match(archivePage, /function loadSearchIndex\(\)/, "archive page must load full-text search only after a search is entered");
   const archiveStartup = archivePage.indexOf('fetchGzipJson("./preview/data/map-index.json.gz")');
@@ -173,13 +187,14 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   const bytes = fs.statSync("preview/data/map-index.json.gz").size;
   const researchBytes = fs.statSync("data/research.json").size;
+  const researchSourceBytes = fs.statSync("preview/data/research-sources.json.gz").size;
   const recordShardSizes = fs.readdirSync("preview/data/record-shards").filter(file => file.endsWith(".json.gz")).map(file => fs.statSync(path.join("preview/data/record-shards", file)).size);
   const sourceShardSizes = fs.readdirSync("preview/data/source-shards").filter(file => file.endsWith(".json.gz")).map(file => fs.statSync(path.join("preview/data/source-shards", file)).size);
   const visualShardSizes = fs.readdirSync("preview/data/visual-shards").filter(file => file.endsWith(".json.gz")).map(file => fs.statSync(path.join("preview/data/visual-shards", file)).size);
   assert.equal(recordShardSizes.length, 64);
   assert.equal(sourceShardSizes.length, 64);
   assert.equal(visualShardSizes.length, 64);
-  assert.ok(bytes + researchBytes < 1024 * 1024, "archive landing page initial data must stay below 1 MB");
+  assert.ok(bytes + researchBytes + researchSourceBytes < 1024 * 1024, "archive landing page initial data including research source links must stay below 1 MB");
   assert.ok(Math.max(...recordShardSizes) < 512 * 1024, "each full-record shard must stay below 512 KB");
   assert.ok(Math.max(...sourceShardSizes) < 256 * 1024, "each source shard must stay below 256 KB");
   assert.ok(Math.max(...visualShardSizes) < 256 * 1024, "each visual shard must stay below 256 KB");

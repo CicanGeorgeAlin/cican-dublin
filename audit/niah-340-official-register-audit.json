@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:56:59.602Z",
+  "audited_at": "2026-11-29T00:58:14.884Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 7380,
-  "unique_archive_reference_count": 7380,
+  "archive_record_count": 7480,
+  "unique_archive_reference_count": 7480,
   "counts": {
-    "MATCHED": 7380
+    "MATCHED": 7480
   },
   "all_records_matched": true,
   "results": [
@@ -73810,6 +73810,1006 @@
       "registration_number": "50130013",
       "status": "MATCHED",
       "official_name": "Pelletstown House",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6711",
+      "archive_name": "Irish Museum of Modern Art — officer's house (NIAH 50080063)",
+      "registration_number": "50080063",
+      "status": "MATCHED",
+      "official_name": "Irish Museum of Modern Art",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6712",
+      "archive_name": "Mandeville",
+      "registration_number": "60230026",
+      "status": "MATCHED",
+      "official_name": "Mandeville",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6713",
+      "archive_name": "Irish Museum of Modern Art — officer's house (NIAH 50080073)",
+      "registration_number": "50080073",
+      "status": "MATCHED",
+      "official_name": "Irish Museum of Modern Art",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6714",
+      "archive_name": "Willow Cottage",
+      "registration_number": "60230051",
+      "status": "MATCHED",
+      "official_name": "Willow Cottage",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6715",
+      "archive_name": "Oblate House of Retreat",
+      "registration_number": "50080393",
+      "status": "MATCHED",
+      "official_name": "Oblate House of Retreat",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6716",
+      "archive_name": "Deans Grange Cemetery",
+      "registration_number": "60230112",
+      "status": "MATCHED",
+      "official_name": "Deans Grange Cemetery",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6717",
+      "archive_name": "Cherry Orchard Hospital",
+      "registration_number": "50080470",
+      "status": "MATCHED",
+      "official_name": "Cherry Orchard Hospital",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6718",
+      "archive_name": "Clay Farm",
+      "registration_number": "60260009",
+      "status": "MATCHED",
+      "official_name": "Clay Farm",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0096",
+      "archive_name": "Constance Markievicz Memorial",
+      "registration_number": "50100272",
+      "status": "MATCHED",
+      "official_name": "Constance Markievicz Memorial",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6719",
+      "archive_name": "Ballycorus Grange",
+      "registration_number": "60260053",
+      "status": "MATCHED",
+      "official_name": "Ballycorus Grange",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6720",
+      "archive_name": "Merrion Square — park (NIAH 50100398)",
+      "registration_number": "50100398",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6721",
+      "archive_name": "Ballybride Cottage",
+      "registration_number": "60260066",
+      "status": "MATCHED",
+      "official_name": "Ballybride Cottage",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6722",
+      "archive_name": "Church of Our Lady of Mount Carmel",
+      "registration_number": "50110013",
+      "status": "MATCHED",
+      "official_name": "Church of Our Lady of Mount Carmel",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6723",
+      "archive_name": "Beechlands",
+      "registration_number": "60260124",
+      "status": "MATCHED",
+      "official_name": "Beechlands",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6724",
+      "archive_name": "Glasnevin Cemetery (Cemetery Office)",
+      "registration_number": "50130094",
+      "status": "MATCHED",
+      "official_name": "Glasnevin Cemetery (Cemetery Office)",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0165",
+      "archive_name": "Dorney Court",
+      "registration_number": "60260133",
+      "status": "MATCHED",
+      "official_name": "Dorney Court",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6725",
+      "archive_name": "Whitehall College of Further Education",
+      "registration_number": "50130149",
+      "status": "MATCHED",
+      "official_name": "Whitehall College of Further Education",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6726",
+      "archive_name": "Rosedale House",
+      "registration_number": "60260143",
+      "status": "MATCHED",
+      "official_name": "Rosedale House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6727",
+      "archive_name": "St. Alphonsus Road — post box (NIAH 50130193)",
+      "registration_number": "50130193",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6728",
+      "archive_name": "Crinken Cottage",
+      "registration_number": "60260145",
+      "status": "MATCHED",
+      "official_name": "Crinken Cottage",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6729",
+      "archive_name": "Oscar Traynor Road — post box (NIAH 50130219)",
+      "registration_number": "50130219",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0166",
+      "archive_name": "Woodbrook",
+      "registration_number": "60260161",
+      "status": "MATCHED",
+      "official_name": "Woodbrook",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6730",
+      "archive_name": "Main Street — post box (NIAH 50130223)",
+      "registration_number": "50130223",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6731",
+      "archive_name": "Beauchamp",
+      "registration_number": "60260169",
+      "status": "MATCHED",
+      "official_name": "Beauchamp",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6732",
+      "archive_name": "Lorcan Avenue — post box (NIAH 50130231)",
+      "registration_number": "50130231",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6733",
+      "archive_name": "Tullow Church (Tullow)",
+      "registration_number": "60260181",
+      "status": "MATCHED",
+      "official_name": "Tullow Church (Tullow)",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6734",
+      "archive_name": "Shantalla Road — post box (NIAH 50130236)",
+      "registration_number": "50130236",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6735",
+      "archive_name": "Heather Lodge",
+      "registration_number": "60260199",
+      "status": "MATCHED",
+      "official_name": "Heather Lodge",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6736",
+      "archive_name": "Maryfield Avenue — post box (NIAH 50130238)",
+      "registration_number": "50130238",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6737",
+      "archive_name": "Glendruid",
+      "registration_number": "60260216",
+      "status": "MATCHED",
+      "official_name": "Glendruid",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6738",
+      "archive_name": "Killester Avenue — post box (NIAH 50130249)",
+      "registration_number": "50130249",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6739",
+      "archive_name": "Priorsland",
+      "registration_number": "60260234",
+      "status": "MATCHED",
+      "official_name": "Priorsland",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6740",
+      "archive_name": "Church of St. Vincent de Paul",
+      "registration_number": "50130267",
+      "status": "MATCHED",
+      "official_name": "Church of St. Vincent de Paul",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6741",
+      "archive_name": "Cabinteely Carnegie Free Library",
+      "registration_number": "60260244",
+      "status": "MATCHED",
+      "official_name": "Cabinteely Carnegie Free Library",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6742",
+      "archive_name": "Dublin City Council",
+      "registration_number": "50910004",
+      "status": "MATCHED",
+      "official_name": "Dublin City Council",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6743",
+      "archive_name": "Harrow House",
+      "registration_number": "60260253",
+      "status": "MATCHED",
+      "official_name": "Harrow House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6744",
+      "archive_name": "St. Theresa's Carmelite Priory",
+      "registration_number": "50910114",
+      "status": "MATCHED",
+      "official_name": "St. Theresa's Carmelite Priory",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6745",
+      "archive_name": "Weir and Sons",
+      "registration_number": "50910135",
+      "status": "MATCHED",
+      "official_name": "Weir and Sons",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6746",
+      "archive_name": "St. Andrew Street — school (NIAH 50910147)",
+      "registration_number": "50910147",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6747",
+      "archive_name": "34 College Green — bank/financial institution (NIAH 50910179)",
+      "registration_number": "50910179",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6748",
+      "archive_name": "113 Grafton Street — shop/retail outlet (NIAH 50910188)",
+      "registration_number": "50910188",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6749",
+      "archive_name": "108 Grafton Street — shop/retail outlet (NIAH 50910193)",
+      "registration_number": "50910193",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6750",
+      "archive_name": "40-41 Dame Street — bank/financial institution (NIAH 50910227)",
+      "registration_number": "50910227",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6751",
+      "archive_name": "39 Dame Street — office (NIAH 50910228)",
+      "registration_number": "50910228",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6752",
+      "archive_name": "Allied Irish Bank",
+      "registration_number": "50910258",
+      "status": "MATCHED",
+      "official_name": "Allied Irish Bank",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0167",
+      "archive_name": "St. Theresa’s Carmelite Church",
+      "registration_number": "50910263",
+      "status": "MATCHED",
+      "official_name": "St. Theresa�s Carmelite Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6753",
+      "archive_name": "Dublin Castle (former Armoury)",
+      "registration_number": "50910287",
+      "status": "MATCHED",
+      "official_name": "Dublin Castle (former Armoury)",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6754",
+      "archive_name": "27 Anne Street South — house (NIAH 50920001)",
+      "registration_number": "50920001",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6755",
+      "archive_name": "41 Grafton Street — house (NIAH 50920012)",
+      "registration_number": "50920012",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6756",
+      "archive_name": "Bewley's Oriental Cafés",
+      "registration_number": "50920036",
+      "status": "MATCHED",
+      "official_name": "Bewley's Oriental Caf�s",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6757",
+      "archive_name": "Gray’s Antiques",
+      "registration_number": "50920045",
+      "status": "MATCHED",
+      "official_name": "Gray�s Antiques",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6758",
+      "archive_name": "McDaid's",
+      "registration_number": "50920052",
+      "status": "MATCHED",
+      "official_name": "McDaid's",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6759",
+      "archive_name": "Gaiety Theatre",
+      "registration_number": "50920074",
+      "status": "MATCHED",
+      "official_name": "Gaiety Theatre",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6760",
+      "archive_name": "Áras Treasa",
+      "registration_number": "50920084",
+      "status": "MATCHED",
+      "official_name": "�ras Treasa",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6761",
+      "archive_name": "51 South William Street — house (NIAH 50920094)",
+      "registration_number": "50920094",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6762",
+      "archive_name": "Mercer's Medical Centre",
+      "registration_number": "50920103",
+      "status": "MATCHED",
+      "official_name": "Mercer's Medical Centre",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6763",
+      "archive_name": "18 Aungier Street — house (NIAH 50920120)",
+      "registration_number": "50920120",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6764",
+      "archive_name": "22 Aungier Street — house (NIAH 50920125)",
+      "registration_number": "50920125",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6765",
+      "archive_name": "M. Kennedy & Sons",
+      "registration_number": "50920147",
+      "status": "MATCHED",
+      "official_name": "M. Kennedy & Sons ",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6766",
+      "archive_name": "88 Saint Stephen's Green — house (NIAH 50920167)",
+      "registration_number": "50920167",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6767",
+      "archive_name": "Delahunt",
+      "registration_number": "50920206",
+      "status": "MATCHED",
+      "official_name": "Delahunt",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6768",
+      "archive_name": "36 Harcourt Street — house (NIAH 50920230)",
+      "registration_number": "50920230",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6769",
+      "archive_name": "87-88 Harcourt Street — house (NIAH 50920234)",
+      "registration_number": "50920234",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6770",
+      "archive_name": "1 Clonmel Street — house (NIAH 50920239)",
+      "registration_number": "50920239",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6771",
+      "archive_name": "Harrington Hall",
+      "registration_number": "50920249",
+      "status": "MATCHED",
+      "official_name": "Harrington Hall",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6772",
+      "archive_name": "Leeson Street Lower — post box (NIAH 50920291)",
+      "registration_number": "50920291",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6773",
+      "archive_name": "Hartigan’s",
+      "registration_number": "50920296",
+      "status": "MATCHED",
+      "official_name": "Hartigan�s",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6774",
+      "archive_name": "Loreto College",
+      "registration_number": "50920300",
+      "status": "MATCHED",
+      "official_name": "Loreto College",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6775",
+      "archive_name": "51 Saint Stephen's Green — house (NIAH 50920303)",
+      "registration_number": "50920303",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6776",
+      "archive_name": "03-Apr Hume Street — house (NIAH 50920305)",
+      "registration_number": "50920305",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6777",
+      "archive_name": "4 Ely Place Upper — house (NIAH 50930002)",
+      "registration_number": "50930002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6778",
+      "archive_name": "1 Ely Place Upper — house (NIAH 50930005)",
+      "registration_number": "50930005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6779",
+      "archive_name": "Ely House",
+      "registration_number": "50930012",
+      "status": "MATCHED",
+      "official_name": "Ely House",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6780",
+      "archive_name": "136 Baggot Street Lower — house (NIAH 50930022)",
+      "registration_number": "50930022",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6781",
+      "archive_name": "15 Pembroke Street Lower — house (NIAH 50930036)",
+      "registration_number": "50930036",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6782",
+      "archive_name": "128 Baggot Street Lower — house (NIAH 50930042)",
+      "registration_number": "50930042",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6783",
+      "archive_name": "55 Fitzwilliam Square — house (NIAH 50930092)",
+      "registration_number": "50930092",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6784",
+      "archive_name": "112 Baggot Street Lower — house (NIAH 50930160)",
+      "registration_number": "50930160",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6785",
+      "archive_name": "111 Baggot Street Lower — house (NIAH 50930161)",
+      "registration_number": "50930161",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6786",
+      "archive_name": "109 Baggot Street Lower — house (NIAH 50930163)",
+      "registration_number": "50930163",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6787",
+      "archive_name": "104 Baggot Street Lower — house (NIAH 50930168)",
+      "registration_number": "50930168",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6788",
+      "archive_name": "103 Baggot Street Lower — house (NIAH 50930169)",
+      "registration_number": "50930169",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6789",
+      "archive_name": "102 Baggot Street Lower — house (NIAH 50930170)",
+      "registration_number": "50930170",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6790",
+      "archive_name": "101 Baggot Street Lower — house (NIAH 50930171)",
+      "registration_number": "50930171",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6791",
+      "archive_name": "100 Baggot Street Lower — house (NIAH 50930172)",
+      "registration_number": "50930172",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6792",
+      "archive_name": "99 Baggot Street Lower — house (NIAH 50930173)",
+      "registration_number": "50930173",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6793",
+      "archive_name": "98 Baggot Street Lower — house (NIAH 50930174)",
+      "registration_number": "50930174",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6794",
+      "archive_name": "97 Baggot Street Lower — house (NIAH 50930175)",
+      "registration_number": "50930175",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6795",
+      "archive_name": "96 Baggot Street Lower — house (NIAH 50930176)",
+      "registration_number": "50930176",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6796",
+      "archive_name": "94 Baggot Street Lower — house (NIAH 50930178)",
+      "registration_number": "50930178",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6797",
+      "archive_name": "93 Baggot Street Lower — house (NIAH 50930179)",
+      "registration_number": "50930179",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6798",
+      "archive_name": "92 Baggot Street Lower — house (NIAH 50930180)",
+      "registration_number": "50930180",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6799",
+      "archive_name": "1 Wilton Place — house (NIAH 50930186)",
+      "registration_number": "50930186",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6800",
+      "archive_name": "18 Fitzwilliam Square — house (NIAH 50930211)",
+      "registration_number": "50930211",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0467",
+      "archive_name": "Eustace Bridge",
+      "registration_number": "50930261",
+      "status": "MATCHED",
+      "official_name": "Eustace Bridge",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6801",
+      "archive_name": "31 Pembroke Street Upper — house (NIAH 50930281)",
+      "registration_number": "50930281",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6802",
+      "archive_name": "30 Pembroke Street Upper — house (NIAH 50930282)",
+      "registration_number": "50930282",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6803",
+      "archive_name": "29 Pembroke Street Upper — house (NIAH 50930283)",
+      "registration_number": "50930283",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6804",
+      "archive_name": "28 Pembroke Street Upper — house (NIAH 50930284)",
+      "registration_number": "50930284",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6805",
+      "archive_name": "27 Pembroke Street Upper — house (NIAH 50930285)",
+      "registration_number": "50930285",
+      "status": "MATCHED",
+      "official_name": "",
       "official_local_authority": "Dublin City Council",
       "official_county": "DUBLIN",
       "source_match_count": 1

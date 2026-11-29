@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T01:00:35.167Z",
+  "audited_at": "2026-11-29T01:01:32.255Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 7502,
-  "unique_archive_reference_count": 7502,
+  "archive_record_count": 7530,
+  "unique_archive_reference_count": 7530,
   "counts": {
-    "MATCHED": 7502
+    "MATCHED": 7530
   },
   "all_records_matched": true,
   "results": [
@@ -75028,6 +75028,286 @@
       "archive_id": "DUB-BLD-6825",
       "archive_name": "Kylemore",
       "registration_number": "60260257",
+      "status": "MATCHED",
+      "official_name": "Kylemore",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6826",
+      "archive_name": "Tyrconnell Road — post box (NIAH 50080443)",
+      "registration_number": "50080443",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6827",
+      "archive_name": "Cullenwaine",
+      "registration_number": "60230028",
+      "status": "MATCHED",
+      "official_name": "Cullenwaine",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6828",
+      "archive_name": "Unitarian Church",
+      "registration_number": "50920135",
+      "status": "MATCHED",
+      "official_name": "Unitarian Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0169",
+      "archive_name": "Deans Grange Cemetery",
+      "registration_number": "60230114",
+      "status": "MATCHED",
+      "official_name": "Deans Grange Cemetery",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6829",
+      "archive_name": "Saint Stephen's Green — post box (NIAH 50920136)",
+      "registration_number": "50920136",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6830",
+      "archive_name": "Emerald",
+      "registration_number": "60260068",
+      "status": "MATCHED",
+      "official_name": "Emerald",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6831",
+      "archive_name": "Saint Stephen's Green — church/chapel (NIAH 50920161)",
+      "registration_number": "50920161",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6832",
+      "archive_name": "Florenceville",
+      "registration_number": "60260126",
+      "status": "MATCHED",
+      "official_name": "Florenceville",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6833",
+      "archive_name": "Leeson Lane — building misc (NIAH 50930320)",
+      "registration_number": "50930320",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0098",
+      "archive_name": "Shanganagh Castle — monument",
+      "registration_number": "60260147",
+      "status": "MATCHED",
+      "official_name": "Shanganagh Castle",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6834",
+      "archive_name": "Shanganagh Castle — gate lodge",
+      "registration_number": "60260148",
+      "status": "MATCHED",
+      "official_name": "Shanganagh Castle",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6835",
+      "archive_name": "Crinken House — house",
+      "registration_number": "60260150",
+      "status": "MATCHED",
+      "official_name": "Crinken House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0170",
+      "archive_name": "Crinken House — gates/railings/walls",
+      "registration_number": "60260151",
+      "status": "MATCHED",
+      "official_name": "Crinken House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6836",
+      "archive_name": "Askefield House",
+      "registration_number": "60260171",
+      "status": "MATCHED",
+      "official_name": "Askefield House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6837",
+      "archive_name": "Dublin Road — milestone/milepost (NIAH 60260172)",
+      "registration_number": "60260172",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6838",
+      "archive_name": "Hackett Memorial Hall",
+      "registration_number": "60260173",
+      "status": "MATCHED",
+      "official_name": "Hackett Memorial Hall",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6839",
+      "archive_name": "The Orchard",
+      "registration_number": "60260175",
+      "status": "MATCHED",
+      "official_name": "The Orchard",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6840",
+      "archive_name": "Mountsandel",
+      "registration_number": "60260184",
+      "status": "MATCHED",
+      "official_name": "Mountsandel",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6841",
+      "archive_name": "Carrickmines House",
+      "registration_number": "60260185",
+      "status": "MATCHED",
+      "official_name": "Carrickmines House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6842",
+      "archive_name": "Brighton Road — post box (NIAH 60260189)",
+      "registration_number": "60260189",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6843",
+      "archive_name": "Carrickbyrn",
+      "registration_number": "60260192",
+      "status": "MATCHED",
+      "official_name": "Carrickbyrn",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6844",
+      "archive_name": "Rosefield",
+      "registration_number": "60260206",
+      "status": "MATCHED",
+      "official_name": "Rosefield",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6845",
+      "archive_name": "Brennanstown Road — post box (NIAH 60260218)",
+      "registration_number": "60260218",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6846",
+      "archive_name": "Brennanstown Road — mausoleum (NIAH 60260219)",
+      "registration_number": "60260219",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6847",
+      "archive_name": "Barrington's Tower",
+      "registration_number": "60260220",
+      "status": "MATCHED",
+      "official_name": "Barrington's Tower",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0468",
+      "archive_name": "Brennanstown Road — water pump (NIAH 60260221)",
+      "registration_number": "60260221",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6848",
+      "archive_name": "Coolgreen",
+      "registration_number": "60260225",
+      "status": "MATCHED",
+      "official_name": "Coolgreen",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6849",
+      "archive_name": "Kylemore",
+      "registration_number": "60260258",
       "status": "MATCHED",
       "official_name": "Kylemore",
       "official_local_authority": "Dun Laoghaire-Rathdown County Council",

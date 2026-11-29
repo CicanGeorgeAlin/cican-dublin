@@ -9,7 +9,7 @@
 3. Search for the existing archive building and select it.
 4. Confirm that the photograph is founder-created and approved for publication.
 5. Tap TAKE PHOTOGRAPH and capture the building.
-6. The browser automatically creates a WebP detail image (1,440 px long edge, target 120 KB) and a thumbnail (360 px, target 18 KB), then uploads both to the repository and appends the photo manifest.
+6. The browser automatically creates one compact WebP image (1,280 px maximum long edge, target 55 KB, hard publication ceiling 220 KB), then uploads that single file to the repository and appends the photo manifest.
 7. The public archive displays the uploaded photograph on the matching archive record after GitHub Pages deploys.
 
 No GPS permission, coordinates, location metadata, vault passphrase, export file or manual handoff is part of this workflow. Canvas re-encoding strips EXIF metadata. The original full-resolution file is not uploaded; only the compressed WebP derivatives are published.
@@ -32,7 +32,7 @@ Official documentation:
 
 ## Repository layout
 
-- assets/founder-photos/{object-id}/ — compressed WebP detail and thumbnail files.
+- assets/founder-photos/{object-id}/ — one compact WebP file per photograph.
 - data/founder-photos.json — versioned mapping from archive object IDs to published photographs.
 - schemas/founder-photo.schema.json — manifest record contract.
 
@@ -43,7 +43,7 @@ Uploads write to the main branch through GitHub's Contents API. Each successful 
 - Only existing archive entries can be selected.
 - JPEG, PNG and WebP still photographs are accepted; maximum source file size is 15 MB.
 - The app requires explicit confirmation that the photographer created the image and has permission to publish it.
-- Public output is capped at 300 KB per derivative. The preferred targets are 120 KB detail and 18 KB thumbnail; actual sizes are recorded.
+- Each published image is capped at 220 KB, with a preferred target of 55 KB. The same compact image is used in the archive gallery and detail view to avoid storing duplicate derivatives. Actual dimensions and byte size are recorded.
 - The full-size original is not retained by the website. Keep a separate copy on the phone if archival preservation is required.
 - Do not photograph private property interiors, people, restricted locations or anything where publication would violate access rules or privacy.
 - The GitHub App client ID is public configuration. Never paste a client secret or personal access token into the page.

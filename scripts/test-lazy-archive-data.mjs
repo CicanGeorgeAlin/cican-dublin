@@ -131,10 +131,10 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   assert.match(archivePage, /fetch\("\.\/data\/research\.json"\)/, "small research notes remain available at startup");
   assert.match(archivePage, /async function loadFullRecord\(id\)/, "archive page must load full evidence records on demand");
   assert.match(archivePage, /function loadSearchIndex\(\)/, "archive page must load full-text search only after a search is entered");
-  const archiveStartup = archivePage.indexOf('Promise.all([\\n fetchGzipJson("./preview/data/map-index.json.gz")');
+  const archiveStartup = archivePage.indexOf('fetchGzipJson("./preview/data/map-index.json.gz")');
   const archiveRender = archivePage.indexOf("render();syncFromUrl();", archiveStartup);
   assert.ok(archiveStartup >= 0 && archiveRender > archiveStartup, "archive page initial data loading block must be identifiable");
-  assert.doesNotMatch(archivePage.slice(archiveStartup, archiveRender), /niah-registered-objects\\.json|sources\\.json|visual-assets\\.json/, "archive page startup must not fetch the three large canonical datasets");
+  assert.doesNotMatch(archivePage.slice(archiveStartup, archiveRender), /niah-registered-objects\.json|sources\.json|visual-assets\.json/, "archive page startup must not fetch the three large canonical datasets");
   assert.match(app, /const DATA_URL="\.\/data\/map-index\.json\.gz"/);
   assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   const bytes = fs.statSync("preview/data/map-index.json.gz").size;

@@ -183,13 +183,16 @@ function footprintApplicability(record) {
   const name = String(record.name || record.title || "");
   const category = String(record.category || "");
   const text = `${type} ${name} ${category}`.toLowerCase();
-  if (/\b(bridge|milestone|wall|walls|gate|gates|railing|railings|boundary stone|plaque|pavement light|bench mark|benchmark|street furniture)\b/.test(text)) {
+  if (/lodge/.test(text) && /gates|railings|walls/.test(text)) {
+    return "COMPLEX_SITE_FOOTPRINT_REVIEW_ONLY";
+  }
+  if (/\b(bridge|milestone|wall|walls|gates|railing|railings|boundary stone|plaque|pavement light|bench mark|benchmark|street furniture)\b/.test(text)) {
     return "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE";
   }
   if (/demesne|designed landscape|landscape complex|gunpowder mills|industrial complex|estate grounds|walled garden/.test(text)) {
     return "COMPLEX_SITE_FOOTPRINT_REVIEW_ONLY";
   }
-  if (/church|house|tower|windmill|mill|castle|station|school|building|cottage|hotel|barracks|lighthouse|chapel|hall|store|warehouse/.test(text)) {
+  if (/church|house|tower|windmill|mill|castle|station|school|building|cottage|hotel|barracks|lighthouse|chapel|hall|store|warehouse|lodge/.test(text)) {
     return "BUILDING_FOOTPRINT_COMPARISON_RELEVANT";
   }
   return "MANUAL_ASSET_FORM_REVIEW";
@@ -272,6 +275,8 @@ if (process.argv.includes("--self-test")) {
   assert.equal(footprintApplicability({ name: "Murray's Bridge", research_notes: "NIAH original type: Bridge." }), "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE");
   assert.equal(footprintApplicability({ name: "Church of the Assumption", research_notes: "NIAH original type: Church." }), "BUILDING_FOOTPRINT_COMPARISON_RELEVANT");
   assert.equal(footprintApplicability({ name: "Seafield House", research_notes: "NIAH original type: Demesne walls." }), "NON_BUILDING_FEATURE_FOOTPRINT_NOT_APPLICABLE");
+  assert.equal(footprintApplicability({ name: "Knockmaroon House gate lodge", research_notes: "NIAH original type: Gate lodge." }), "BUILDING_FOOTPRINT_COMPARISON_RELEVANT");
+  assert.equal(footprintApplicability({ name: "Front Lodge and Entrance Gates", research_notes: "NIAH original type: Gates/railings/walls." }), "COMPLEX_SITE_FOOTPRINT_REVIEW_ONLY");
   assert.equal(cleanRegistration("1234567"), "01234567");
   assert.equal(recordPoint({ latitude: null, longitude: 0 }), null);
   assert.deepEqual(recordPoint({ latitude: 53.35, longitude: -6.26 }), [-6.26, 53.35]);

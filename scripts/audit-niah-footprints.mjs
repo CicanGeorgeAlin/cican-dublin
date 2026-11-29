@@ -6,7 +6,7 @@ const CATALOGUE = path.join(ROOT, "data/niah-registered-objects.json");
 const OUTPUT = path.join(ROOT, "audit/niah-footprint-positioning-audit.json");
 const LAYER = "https://services-eu1.arcgis.com/v5dOXTEOb7ZHdNyQ/ArcGIS/rest/services/NIAH_Building_Footprints/FeatureServer/0";
 const PAGE_SIZE = 500;
-const REGISTRATION_BATCH_SIZE = 200;
+const REGISTRATION_BATCH_SIZE = 50;
 
 function cleanRegistration(value) {
   if (value === null || value === undefined || value === "") return null;
@@ -111,7 +111,10 @@ function geometryCentroid(geometry) {
 }
 async function requestJson(url) {
   const response = await fetch(url, { headers: { "User-Agent": "CICAN-DUBLIN-Physical-Positioning-Audit/1.2" } });
-  if (!response.ok) throw new Error(`ArcGIS request failed: HTTP ${response.status} ${response.statusText}`);
+  if (!response.ok) {
+    const body = await response.text();
+    throw new Error(`ArcGIS request failed: HTTP ${response.status} ${response.statusText}; URL=${url.toString()}; BODY=${body.slice(0, 1000)}`);
+  }
   const json = await response.json();
   if (json.error) throw new Error(`ArcGIS error: ${JSON.stringify(json.error)}`);
   return json;

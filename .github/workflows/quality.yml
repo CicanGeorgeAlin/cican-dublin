@@ -19,6 +19,24 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
+      - name: Generate compact lazy archive index and detail shards
+        run: node scripts/generate-lazy-archive-data.mjs
+      - name: Test archive shard integrity, provenance and first-visit payload
+        run: node --test scripts/test-lazy-archive-data.mjs
+      - name: Persist generated lazy archive assets on the same PR branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add preview/data
+          if git diff --cached --quiet; then
+            echo "Generated lazy archive assets are already current."
+            exit 0
+          fi
+          git commit -m "Build compressed lazy-loaded archive data"
+          git push origin "HEAD:${BRANCH}"
       - name: Check map application JavaScript syntax
         run: |
           node --check preview/app/app.js

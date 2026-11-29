@@ -30,12 +30,15 @@ function haversine(a, b) {
   return 2 * R * Math.asin(Math.sqrt(h));
 }
 function pointOnSegment(point, a, b, epsilon = 1e-10) {
-  const cross = (point[1] - a[1]) * (b[0] - a[0]) - (point[0] - a[0]) * (b[1] - a[1]);
+  const dx = b[0] - a[0], dy = b[1] - a[1];
+  const lengthSquared = dx * dx + dy * dy;
+  if (lengthSquared <= epsilon * epsilon) {
+    return Math.hypot(point[0] - a[0], point[1] - a[1]) <= epsilon;
+  }
+  const cross = (point[1] - a[1]) * dx - (point[0] - a[0]) * dy;
   if (Math.abs(cross) > epsilon) return false;
-  const dot = (point[0] - a[0]) * (b[0] - a[0]) + (point[1] - a[1]) * (b[1] - a[1]);
-  if (dot < -epsilon) return false;
-  const lengthSquared = (b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2;
-  return dot <= lengthSquared + epsilon;
+  const dot = (point[0] - a[0]) * dx + (point[1] - a[1]) * dy;
+  return dot >= -epsilon && dot <= lengthSquared + epsilon;
 }
 function pointInRing(point, ring) {
   let inside = false;

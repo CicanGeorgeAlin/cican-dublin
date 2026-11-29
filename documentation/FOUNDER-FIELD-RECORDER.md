@@ -12,7 +12,7 @@ The page is intentionally unlinked from the public map and declares `noindex,nof
 
 GitHub Pages is static hosting and does not provide private server-side sessions, a database write API or protected file uploads. This first release therefore uses a **device-local encrypted vault**, not a cloud account.
 
-- The founder creates a strong passphrase on the Pixel 6.
+- The founder creates a strong passphrase on the Pixel 6. The recorder loads the complete master object catalogue, not only the 7,535-record NIAH subset.
 - A key is derived locally with PBKDF2-SHA-256 (310,000 iterations) and used with AES-256-GCM.
 - The passphrase and derived key are never sent to the website.
 - Field records and original photograph bytes are encrypted before being written to IndexedDB.
@@ -29,7 +29,7 @@ Do not store the only copy of field evidence in browser storage. Export encrypte
 
 1. Open the field recorder over HTTPS on the founder's Pixel 6 with mobile data and Android Location enabled.
 2. Create the encrypted vault with a unique passphrase of at least 12 characters.
-3. Search the official NIAH archive catalogue by object name, registration number, address or CICAN object ID.
+3. Search the complete master catalogue (all physical-object records, including NIAH and non-NIAH objects) by object name, NIAH registration number, address or CICAN object ID.
 4. Select the exact catalogue object before capturing anything.
 5. Choose what the point represents: physical object, entrance, façade, structure centre, site access, or photographer position.
 6. Request five fresh high-accuracy browser geolocation fixes. Fixes with invalid coordinates, missing accuracy or reported horizontal accuracy worse than 100 m are not accepted. The displayed coordinate is the median of accepted latitude and longitude readings; the median reported accuracy is retained separately.

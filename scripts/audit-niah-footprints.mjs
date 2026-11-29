@@ -28,6 +28,31 @@ function haversine(a, b) {
   const h = Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2;
   return 2 * R * Math.asin(Math.sqrt(h));
 }
+function pointToSegmentDistanceMeters(point, a, b) {
+  const latitudeScale = 110574;
+  const longitudeScale = 111320 * Math.cos(point[1] * Math.PI / 180);
+  const ax = (a[0] - point[0]) * longitudeScale;
+  const ay = (a[1] - point[1]) * latitudeScale;
+  const bx = (b[0] - point[0]) * longitudeScale;
+  const by = (b[1] - point[1]) * latitudeScale;
+  const dx = bx - ax, dy = by - ay;
+  const lengthSquared = dx * dx + dy * dy;
+  const t = lengthSquared === 0 ? 0 : Math.max(0, Math.min(1, -(ax * dx + ay * dy) / lengthSquared));
+  return Math.hypot(ax + t * dx, ay + t * dy);
+}
+function geometryBoundaryDistanceMeters(point, geometry) {
+  const polygons = geometry?.type === "Polygon" ? [geometry.coordinates] :
+    geometry?.type === "MultiPolygon" ? geometry.coordinates : [];
+  let minimum = Infinity;
+  for (const rings of polygons) {
+    for (const ring of rings) {
+      for (let i = 0; i < ring.length - 1; i++) {
+        minimum = Math.min(minimum, pointToSegmentDistanceMeters(point, ring[i], ring[i + 1]));
+      }
+    }
+  }
+  return Number.isFinite(minimum) ? minimum : null;
+}
 function pointOnSegment(point, a, b, epsilon = 1e-10) {
   const dx = b[0] - a[0], dy = b[1] - a[1];
   const lengthSquared = dx * dx + dy * dy;
@@ -158,12 +183,14 @@ function footprintSummary(features, record) {
       address: [feature.properties?.NUMBER_, feature.properties?.STREET1, feature.properties?.STREET2, feature.properties?.TOWN].filter(Boolean).join(", "),
       county_attribute: feature.properties?.County ?? null,
       point_polygon_relation: relation,
+      point_to_polygon_boundary_distance_m_review_only: point ? Math.round(geometryBoundaryDistanceMeters(point, feature.geometry) * 10) / 10 : null,
       centroid_distance_m_review_only: point && centroid ? Math.round(haversine(point, centroid) * 10) / 10 : null,
       centroid_wgs84_review_only: centroid ? { latitude: centroid[1], longitude: centroid[0] } : null
     };
   });
   const relations = checks.map(row => row.point_polygon_relation);
   const minDistance = checks.map(row => row.centroid_distance_m_review_only).filter(Number.isFinite);
+  const minBoundaryDistance = checks.map(row => row.point_to_polygon_boundary_distance_m_review_only).filter(Number.isFinite);
   let status = "MISSING_CATALOGUE_POINT";
   if (point) {
     if (relations.includes("INSIDE")) status = "POINT_WITHIN_OFFICIAL_FOOTPRINT";
@@ -181,7 +208,13 @@ function footprintSummary(features, record) {
     matched_footprint_count: features.length,
     matched_footprints: checks,
     nearest_footprint_centroid_distance_m_review_only: minDistance.length ? Math.min(...minDistance) : null,
+    nearest_footprint_boundary_distance_m_review_only: minBoundaryDistance.length ? Math.min(...minBoundaryDistance) : null,
     positioning_status: status,
+    review_priority: status === "POINT_OUTSIDE_ALL_MATCHED_FOOTPRINTS_REVIEW_REQUIRED"
+      ? (minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 500 ? "HIGH_DISTANCE_REVIEW" :
+         minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 100 ? "ELEVATED_DISTANCE_REVIEW" :
+         minBoundaryDistance.length && Math.min(...minBoundaryDistance) >= 25 ? "MODERATE_DISTANCE_REVIEW" : "NEAR_BOUNDARY_REVIEW")
+      : status === "POINT_ON_FOOTPRINT_BOUNDARY_REVIEW_REQUIRED" ? "BOUNDARY_CONTACT_REVIEW" : "NO_DISTANCE_PRIORITY",
     action: status === "POINT_WITHIN_OFFICIAL_FOOTPRINT"
       ? "Building-level polygon corroboration only. Do not label the entrance, access point or any micro-feature exact without separate evidence."
       : status === "MISSING_CATALOGUE_POINT"
@@ -249,7 +282,9 @@ const records = catalogue.map((record, index) => {
       matched_footprint_count: 0,
       matched_footprints: [],
       nearest_footprint_centroid_distance_m_review_only: null,
+      nearest_footprint_boundary_distance_m_review_only: null,
       positioning_status: recordPoint(record) ? "NO_FOOTPRINT_MATCH" : "MISSING_POINT_AND_NO_FOOTPRINT",
+      review_priority: "NO_MATCH_IN_FOOTPRINT_LAYER",
       action: "No matched building polygon is not proof of a bad coordinate. Determine whether this is a non-building asset, missing footprint, missing registration or source-coverage gap; verify through independent evidence."
     };
   }
@@ -258,6 +293,34 @@ const records = catalogue.map((record, index) => {
 const statuses = records.reduce((acc, row) => (acc[row.positioning_status] = (acc[row.positioning_status] || 0) + 1, acc), {});
 const multiFootprintRegistrations = [...grouped.entries()].filter(([, rows]) => rows.length > 1)
   .map(([registration_number, rows]) => ({ registration_number, footprint_count: rows.length }));
+const sourceFootprintFeatureCountByCounty = features.reduce((acc, feature) => {
+  const county = feature.properties?.County || "UNSPECIFIED";
+  acc[county] = (acc[county] || 0) + 1;
+  return acc;
+}, {});
+const catalogueRecordCountByRegistrationPrefix = records.reduce((acc, row) => {
+  const prefix = row.registration_number?.slice(0, 3) || "NO_REGISTRATION";
+  acc[prefix] = (acc[prefix] || 0) + 1;
+  return acc;
+}, {});
+const matchedRecordCountByRegistrationPrefix = records.filter(row => row.matched_footprint_count > 0).reduce((acc, row) => {
+  const prefix = row.registration_number?.slice(0, 3) || "NO_REGISTRATION";
+  acc[prefix] = (acc[prefix] || 0) + 1;
+  return acc;
+}, {});
+const outsideFootprintReviewQueue = records.filter(row => row.positioning_status === "POINT_OUTSIDE_ALL_MATCHED_FOOTPRINTS_REVIEW_REQUIRED")
+  .sort((a, b) => (b.nearest_footprint_boundary_distance_m_review_only ?? -1) - (a.nearest_footprint_boundary_distance_m_review_only ?? -1))
+  .map(row => ({
+    registration_number: row.registration_number,
+    archive_id: row.archive_id,
+    title: row.catalogue_title,
+    address: row.catalogue_address,
+    nearest_footprint_boundary_distance_m_review_only: row.nearest_footprint_boundary_distance_m_review_only,
+    nearest_footprint_centroid_distance_m_review_only: row.nearest_footprint_centroid_distance_m_review_only,
+    matched_footprints: row.matched_footprints.map(f => ({ name: f.name, county: f.county_attribute, object_id: f.object_id }))
+  }));
+const boundaryContactReviewQueue = records.filter(row => row.positioning_status === "POINT_ON_FOOTPRINT_BOUNDARY_REVIEW_REQUIRED")
+  .map(row => ({ registration_number: row.registration_number, archive_id: row.archive_id, title: row.catalogue_title, address: row.catalogue_address }));
 const representedRegistrations = new Set(records.map(row => row.registration_number).filter(Boolean));
 const missingRegistrations = registrations.filter(reg => !representedRegistrations.has(reg));
 if (records.length !== catalogue.length) throw new Error("Audit must produce exactly one positioning row per catalogue record.");
@@ -284,6 +347,13 @@ const report = {
   registrations_without_a_footprint: registrations.filter(reg => !grouped.has(reg)).length,
   registrations_with_multiple_footprints: multiFootprintRegistrations.length,
   multi_footprint_registrations: multiFootprintRegistrations,
+  source_footprint_feature_count_by_county: sourceFootprintFeatureCountByCounty,
+  catalogue_record_count_by_registration_prefix: catalogueRecordCountByRegistrationPrefix,
+  matched_record_count_by_registration_prefix: matchedRecordCountByRegistrationPrefix,
+  outside_footprint_review_queue_count: outsideFootprintReviewQueue.length,
+  outside_footprint_review_queue: outsideFootprintReviewQueue,
+  boundary_contact_review_queue_count: boundaryContactReviewQueue.length,
+  boundary_contact_review_queue: boundaryContactReviewQueue,
   audit_row_count: records.length,
   positioning_status_counts: statuses,
   limitations: [
@@ -293,6 +363,8 @@ const report = {
     "Records without a building polygon may be non-building assets, non-footprint structures, unmapped buildings or registration/data mismatches.",
     "No production coordinates are changed by this audit.",
     "Centroid distances are calculated from WGS84 polygon geometry and are approximate review aids, not surveyed distances or replacement coordinates.",
+    "Point-to-boundary distances use a local planar approximation at each catalogue point; they are triage aids, not survey-grade measurements or proof of a coordinate error.",
+    "The footprint layer's county distribution is reported separately so absent coverage is not mistaken for a catalogue coordinate failure.",
     "Founder GPS verification and current on-site condition remain separate evidence requirements."
   ],
   records

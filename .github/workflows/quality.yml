@@ -32,13 +32,25 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add preview/data
-          if git diff --cached --quiet; then
-            echo "Generated lazy archive assets are already current."
-            exit 0
-          fi
-          git commit -m "Build compressed lazy-loaded archive data"
-          git push origin "HEAD:${BRANCH}"
+          # Another workflow may update this branch while the quality job runs.
+          # Rebase generated assets onto the latest branch, regenerate, then push.
+          for attempt in 1 2 3; do
+            git fetch origin "${BRANCH}"
+            git checkout -B "${BRANCH}" "origin/${BRANCH}"
+            node scripts/generate-lazy-archive-data.mjs
+            git add preview/data
+            if git diff --cached --quiet; then
+              echo "Generated lazy archive assets are already current."
+              exit 0
+            fi
+            git commit -m "Build compressed lazy-loaded archive data"
+            if git push origin "HEAD:${BRANCH}"; then
+              exit 0
+            fi
+            echo "Branch advanced during persistence; retrying against latest branch."
+          done
+          echo "Unable to persist generated archive assets after three attempts."
+          exit 1
       - name: Check map application JavaScript syntax
         run: |
           node --check preview/app/app.js

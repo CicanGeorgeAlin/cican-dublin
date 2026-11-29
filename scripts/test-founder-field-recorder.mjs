@@ -30,3 +30,9 @@ test("field recorder loads versioned assets to avoid stale mobile cache", () => 
   assert.match(html, /field\.css\?v=\d{8}-\d{4}/);
   assert.match(html, /field\.js\?v=\d{8}-\d{4}/);
 });
+
+test("IndexedDB reads always use readonly transaction mode", () => {
+  assert.match(js, /function request\(store,operation="getAll",value\)[\s\S]*?state\.db\.transaction\(store,"readonly"\)/);
+  assert.match(js, /operation==="get"\?objectStore\.get\(value\):objectStore\.getAll\(\)/);
+  assert.doesNotMatch(js, /state\.db\.transaction\(store,method\)/);
+});

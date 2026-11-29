@@ -21,7 +21,7 @@ async function connect(){
  $("connect-github").disabled=true;$("connect-github").textContent="CONNECTING…";
  try{
   status("Requesting a secure one-time GitHub authorisation…");
-  const response=await fetch("https://github.com/login/device/code",{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({client_id:clientId,repository_id:REPOSITORY_ID,scope:"offline_access"})});
+  const response=await fetch("https://github.com/login/device/code",{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({client_id:clientId,scope:"offline_access"})});
   const device=await response.json();if(!response.ok||!device.device_code)throw Error(device.error_description||device.error||"GitHub device authorisation could not start.");
   state.deviceCode=device.device_code;$("device-auth").hidden=false;$("user-code").textContent=device.user_code;$("verify-link").href=device.verification_uri||"https://github.com/login/device";$("auth-message").textContent="Code expires in about "+Math.round(device.expires_in/60)+" minutes. Approve the app, then leave this page open.";
   status("Open GitHub, enter the displayed code and approve CICAN Dublin photo publishing.","warning");
@@ -33,7 +33,7 @@ function pollToken(clientId,deviceCode,interval,expiresAt){
  state.pollTimer=setTimeout(async()=>{
   if(Date.now()>expiresAt){$("connect-github").disabled=false;$("connect-github").textContent="CONNECT GITHUB";$("auth-message").textContent="The code expired. Connect again to get a new code.";return;}
   try{
-   const response=await fetch("https://github.com/login/oauth/access_token",{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({client_id:clientId,device_code:deviceCode,grant_type:"urn:ietf:params:oauth:grant-type:device_code"})});
+   const response=await fetch("https://github.com/login/oauth/access_token",{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({client_id:clientId,device_code:deviceCode,grant_type:"urn:ietf:params:oauth:grant-type:device_code",repository_id:REPOSITORY_ID})});
    const data=await response.json();
    if(data.access_token){state.token=data.access_token;clearTimeout(state.pollTimer);await verifyRepository();$("device-auth").hidden=true;$("connection-state").textContent="CONNECTED";$("connection-state").dataset.state="connected";$("connect-github").textContent="CONNECTED";$("connect-github").disabled=true;updateTakeButton();status("GitHub connected. Select a building and take your photograph.","success");return;}
    if(data.error==="authorization_pending"){ $("auth-message").textContent="Waiting for your approval…";pollToken(clientId,deviceCode,interval,expiresAt);return;}

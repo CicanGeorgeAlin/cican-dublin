@@ -82,6 +82,8 @@ The read-only GitHub Actions audit retrieved 33,395 footprint polygons and gener
 
 The footprint service's Dublin-area coverage is incomplete: its county attributes include 992 Fingal and 974 South County Dublin polygons, but no Dublin City or Dún Laoghaire–Rathdown features. Therefore, the 6,100 no-match outcomes are not evidence that the source coordinates are wrong. They include areas for which this particular footprint layer has no corresponding coverage. See the draft audit pull request and its GitHub Actions artifact for the full per-record report and county distribution.
 
+The v1.3 audit also classifies asset-form applicability: 5,479 records are building-footprint-comparison relevant, 497 are non-building features for which a building footprint is not an appropriate primary test, 17 are complex sites/landscapes requiring site-level review, and 1,542 need manual asset-form classification. Of the 230 outside-footprint records, 112 are currently classed as building-relevant, 80 still need manual asset-form classification, 36 are non-building features, and 2 are complex sites. Distance-based priorities are 7 high (>500 m), 6 elevated (100–500 m), 29 moderate (25–100 m), and 150 near-boundary (<25 m); these are triage categories, not measured coordinate error.
+
 Among the 230 outside-footprint records, the approximate nearest-boundary triage distances place 12 above 500 m, 9 between 100–500 m, 31 between 25–100 m, and 178 under 25 m. These values are review priorities only; they are not survey-grade positional errors. The 85 boundary contacts remain ambiguous.
 
 ## Completion gate

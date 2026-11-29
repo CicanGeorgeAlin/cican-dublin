@@ -26,6 +26,8 @@ jobs:
           node --check service-worker.js
       - name: Test homepage entry point and production app assets
         run: node --test scripts/test-homepage-entrypoint.mjs
+      - name: Stress test live GitHub Pages assets, concurrency and map dependencies
+        run: node --test scripts/test-live-site-network.mjs
       - name: Test full NIAH map data volume, GeoJSON generation and clustering performance
         run: node --test scripts/test-map-data-performance.mjs
       - name: Test live GPS tracking start, updates, stop and errors

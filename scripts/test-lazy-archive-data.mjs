@@ -80,7 +80,7 @@ test("lazy search index retains the searchable content and source metadata", () 
   for (const record of niah) {
     const text = byId.get(record.id);
     assert.equal(typeof text, "string");
-    assert.ok(text.includes(String(record.name || "").toLocaleLowerCase()), "search text includes record name: " + record.id);
+    assert.ok(text.includes(String(record.name || "").replace(/\s+/g, " ").trim().toLocaleLowerCase()), "search text includes record name: " + record.id);
     for (const id of record.sources || []) {
       const source = sourceById.get(id);
       if (source?.name) assert.ok(text.includes(String(source.name).toLocaleLowerCase()), "search text includes source title: " + record.id);
@@ -95,7 +95,7 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   assert.ok(mapIndexBytes < 5 * 1024 * 1024, "compressed first-visit map index must stay below 5 MB");
   assert.ok(mapIndexBytes < canonicalBytes * 0.15, "first-visit payload must be at least 85% smaller than the former initial datasets");
   const app = fs.readFileSync("preview/app/app.js", "utf8");
-  assert.match(app, /const DATA_URL="\.\.\/data\/map-index\.json\.gz"/);
+  assert.match(app, /const DATA_URL="\.\/data\/map-index\.json\.gz"/);
   assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   const bytes = fs.statSync("preview/data/map-index.json.gz").size;
   console.log("First-visit map index: " + bytes + " bytes; former initial archive datasets: " + canonicalBytes + " bytes; reduction: " + (100 - bytes / canonicalBytes * 100).toFixed(1) + "%.");

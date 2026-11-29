@@ -22,6 +22,8 @@ jobs:
           node-version: 22
       - name: Check audit script syntax
         run: node --check scripts/audit-niah-footprints.mjs
+      - name: Test coordinate and polygon geometry logic
+        run: node scripts/audit-niah-footprints.mjs --self-test
       - name: Reconcile official NIAH building footprints
         run: node scripts/audit-niah-footprints.mjs
       - name: Validate audit coverage before publishing artifact

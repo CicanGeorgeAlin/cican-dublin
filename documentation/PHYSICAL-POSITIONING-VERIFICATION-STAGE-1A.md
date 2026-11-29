@@ -31,7 +31,10 @@ The script:
 - Retrieves polygon features in safe object-ID batches.
 - Matches polygon `REG_NO` values to the canonical public catalogue.
 - Tests whether the current catalogue point falls inside the corresponding footprint.
-- Calculates a polygon centroid and the distance from the current point to that centroid as a review aid.
+- Calculates an area-weighted polygon centroid and point-to-centroid distance as review aids.
+- Calculates an approximate local-plane distance from the current point to the nearest matched polygon boundary, helping prioritise outside-footprint review without claiming survey accuracy.
+- Reports the source layer's footprint counts by county and the registration-prefix coverage so missing source coverage is not confused with an incorrect catalogue coordinate.
+- Produces prioritised queues for points outside all matched footprints and points touching polygon boundaries.
 - Writes an explicit positioning outcome row for every catalogue record, including records with no footprint match; also lists duplicate footprint references.
 - Writes `audit/niah-footprint-positioning-audit.json`.
 
@@ -43,7 +46,7 @@ The audit is deliberately read-only: it does not change public coordinates or ma
 |---|---|---|
 | `SOURCE_DERIVED` | Official NIAH point only | Keep provenance explicit; not exact-position verified |
 | `POINT_WITHIN_OFFICIAL_FOOTPRINT` | Existing point falls inside matched NIAH polygon | Building-level spatial corroboration; not entrance/micro-feature proof |
-| `POINT_OUTSIDE_ALL_MATCHED_FOOTPRINTS_REVIEW_REQUIRED` | Existing point falls outside matched polygon | Investigate geometry, source point, registration match and mapping alignment; do not auto-correct |
+| `POINT_OUTSIDE_ALL_MATCHED_FOOTPRINTS_REVIEW_REQUIRED` | Existing point falls outside every matched polygon for the registration | Investigate geometry, source point, registration match and mapping alignment; use approximate boundary distance only to prioritise review; do not auto-correct |
 | `NO_FOOTPRINT_MATCH` | No polygon matched by registration number | Determine whether non-building asset, missing polygon or data conflict |
 | `FIELD_GPS_VERIFIED` | Founder records a field GPS fix at the actual target feature | Promote only with date, device/accuracy metadata, photographs and explicit target description |
 | `MICRO_FEATURE_POSITION_VERIFIED` | Individual detail is identified and physically positioned | Requires direct visual/field evidence; host-building point is insufficient |
@@ -72,6 +75,14 @@ Never fabricate a GPS accuracy radius. If the device does not report accuracy, s
 - For multi-building sites, distinguish the registered site from each component structure.
 - For micro-features, create or retain a separate child object with its own evidence and location rather than reusing a host building's point as if exact.
 - Keep source-derived, footprint-corroborated, imagery-estimated and founder-field-verified positions visibly distinct.
+
+## First live footprint audit — 29 November 2026
+
+The read-only GitHub Actions audit retrieved 33,395 footprint polygons and generated exactly 7,535 outcome rows for 7,535 unique catalogue registrations. It found 1,435 registrations with at least one matched footprint and 6,100 without a match in this service. Of the matched records, 1,120 source points fell inside a matched polygon, 85 touched a polygon boundary, and 230 fell outside all matched polygons. There were 221 registrations with multiple footprint polygons; these are treated as potentially multi-building sites, not duplicates.
+
+The footprint service's Dublin-area coverage is incomplete: its county attributes include 992 Fingal and 974 South County Dublin polygons, but no Dublin City or Dún Laoghaire–Rathdown features. Therefore, the 6,100 no-match outcomes are not evidence that the source coordinates are wrong. They include areas for which this particular footprint layer has no corresponding coverage. See the draft audit pull request and its GitHub Actions artifact for the full per-record report and county distribution.
+
+Among the 230 outside-footprint records, the approximate nearest-boundary triage distances place 12 above 500 m, 9 between 100–500 m, 31 between 25–100 m, and 178 under 25 m. These values are review priorities only; they are not survey-grade positional errors. The 85 boundary contacts remain ambiguous.
 
 ## Completion gate
 

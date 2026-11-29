@@ -43,7 +43,7 @@ test("archive place details offer CICAN walking navigation and a coordinate-base
 
 test("coordinate trust requires field verification plus an explicit exact-object or public-entrance role", () => {
   const start = app.indexOf("function coordinateNavigationTrust");
-  const end = app.indexOf("\\n", start);
+  const end = app.indexOf("\n", start);
   assert.ok(start >= 0 && end > start, "coordinate trust helper must be present");
   const context = {};
   vm.createContext(context);

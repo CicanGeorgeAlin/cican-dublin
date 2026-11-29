@@ -97,17 +97,18 @@ for(const r of objects){
 for(const s of sources){assert.ok(s.name,"Source "+s.id+" needs a name.");if(s.source_type)assert.ok(sourceSchema.properties.source_type.enum.includes(s.source_type),"Source "+s.id+" has an unregistered source_type: "+s.source_type);if(s.url){const u=new URL(s.url);assert.ok(["https:","http:"].includes(u.protocol),"Invalid source URL: "+s.id);}}
 const mapApp=read("preview/app/app.js"),serviceWorker=read("preview/service-worker.js"),rootServiceWorker=read("service-worker.js");
 for(const stale of ["preview/data/objects.json","preview/data/sources.json","preview/data/visual-assets.json"])assert.ok(!fs.existsSync(path.join(root,stale)),"Remove stale duplicate data so the map cannot diverge from the canonical catalogue: "+stale);
-for(const [label,url] of [["object catalogue",'const DATA_URL="../data/niah-registered-objects.json";'],["source registry",'const SOURCES_URL="../data/sources.json";'],["visual inventory",'const VISUALS_URL="../data/visual-assets.json";']])assert.ok(mapApp.includes(url),"Map application must use the canonical root "+label+".");
-assert.ok(serviceWorker.includes('"../data/niah-registered-objects.json"')&&serviceWorker.includes('"../data/sources.json"')&&serviceWorker.includes('"../data/visual-assets.json"'),"App service worker must cache the canonical root data files.");
+assert.ok(mapApp.includes('const DATA_URL="./data/map-index.json.gz"')&&mapApp.includes("loadFullRecord(id)")&&mapApp.includes("loadArchiveShardNumber"),"Map must load compact metadata initially and resolve complete records through lazy shards.");
+assert.ok(serviceWorker.includes('"./data/map-index.json.gz"')&&!serviceWorker.includes("niah-registered-objects.json")&&!serviceWorker.includes("sources.json")&&!serviceWorker.includes("visual-assets.json"),"Preview service worker must precache only the compact map index, never the canonical full datasets.");
 assert.ok(mapApp.includes('navigator.serviceWorker.register("../service-worker.js",{scope:"../"})'),"Map app must register the root-scoped service worker so the public homepage is controlled.");
-assert.ok(rootServiceWorker.includes('"./index.html"')&&rootServiceWorker.includes('"./data/niah-registered-objects.json"')&&rootServiceWorker.includes('"./data/sources.json"')&&rootServiceWorker.includes('"./data/visual-assets.json"'),"Root service worker must cache the public homepage and canonical archive data.");
-assert.ok(rootServiceWorker.includes("const ARCHIVE_DATA_PATHS=new Set")&&rootServiceWorker.includes("const isArchiveData=ARCHIVE_DATA_PATHS.has(url.pathname)"),"Root service worker must correctly identify the explicit JSON archive paths.");
+assert.ok(rootServiceWorker.includes('"./index.html"')&&rootServiceWorker.includes('"./preview/data/map-index.json.gz"')&&!rootServiceWorker.includes('"./data/niah-registered-objects.json"')&&!rootServiceWorker.includes('"./data/sources.json"')&&!rootServiceWorker.includes('"./data/visual-assets.json"'),"Root service worker must cache the public homepage and compact index only.");
+assert.ok(rootServiceWorker.includes("const ARCHIVE_DATA_PREFIX=")&&rootServiceWorker.includes("url.pathname.startsWith(ARCHIVE_DATA_PREFIX)"),"Root service worker must identify generated lazy archive shards by their preview data path.");
 assert.ok(mapApp.includes("const walk=isValidPoint(r)?")&&mapApp.includes("LOCATION NOT MAPPED"),"Unmapped records must never receive broken walking directions.");
 assert.ok(mapApp.includes('const DATA_URL="../data/niah-registered-objects.json"'),"Map must load the NIAH-only Stage 1 catalogue.");
-const archiveStartupStart=mapApp.indexOf("const archivePromise=Promise.all([");
-const archiveStartupEnd=archiveStartupStart<0?-1:mapApp.indexOf("]);",archiveStartupStart);
-const archiveStartup=archiveStartupStart<0||archiveStartupEnd<0?"":mapApp.slice(archiveStartupStart,archiveStartupEnd);
-assert.ok(archiveStartup.includes("fetch(DATA_URL")&&archiveStartup.includes("fetch(SOURCES_URL")&&archiveStartup.includes("fetch(VISUALS_URL"),"Archive datasets must load concurrently to reduce initial wait time.");
+const archiveStartupStart=mapApp.indexOf("const archivePromise=fetchGzipJson(DATA_URL)");
+assert.ok(archiveStartupStart>=0,"Initial map startup must request only the compressed lightweight map index.");
+const archiveStartupEnd=mapApp.indexOf("const mapPromise=",archiveStartupStart);
+assert.ok(archiveStartupEnd>archiveStartupStart,"Map dependencies must start concurrently with the compact index request.");
+assert.doesNotMatch(mapApp.slice(archiveStartupStart,mapApp.indexOf("populateFilters();addMarkers();updateArchiveStats();renderList();")),/niah-registered-objects\.json|sources\.json|visual-assets\.json/,"Initial map startup must not fetch canonical full archive datasets.");
 assert.ok(mapApp.includes("editorial-photo-note")&&mapApp.includes("photo.licence"),"Photo details must display creator attribution and reuse licence.");
 assert.ok(mapApp.includes("const coordinateText=isValidPoint(r)?")&&mapApp.includes("NOT MAPPED · FIELD LOCATION NEEDED"),"Unmapped records must show a clear coordinate status instead of NaN.");
 assert.ok(mapApp.includes('mode==="field"?"Fieldwork planner."'),"The FIELD navigation mode must have its own clear heading.");

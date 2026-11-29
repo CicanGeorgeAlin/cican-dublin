@@ -43,6 +43,12 @@ test("IndexedDB open reports blocked tabs and has a finite timeout", () => {
   assert.ok(js.includes("db.onversionchange=()=>db.close()"));
 });
 
+test("field recorder loads the compact full-archive index rather than the 36 MB master catalogue", () => {
+  assert.ok(js.includes('const CATALOGUE_URL = "../data/field-search-index.json";'));
+  assert.ok(!js.includes('../data/objects.json'));
+  assert.ok(html.includes('field.js?v=20261129-1215'));
+});
+
 test("field visit cannot be saved before five accepted GPS fixes", () => {
   assert.ok(js.includes("state.gpsSamples.length<5"));
   assert.ok(js.includes("Capture all five accepted high-accuracy GPS readings"));

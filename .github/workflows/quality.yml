@@ -40,6 +40,10 @@ jobs:
         run: node scripts/generate-seo-pages.mjs
       - name: Test site-wide CICAN navigation links after page generation
         run: node --test scripts/test-cican-navigation-sitewide.mjs
+      - name: Check founder field recorder JavaScript syntax
+        run: node --check field/field.js
+      - name: Test encrypted founder field recorder and GPS evidence gates
+        run: node --test scripts/test-founder-field-recorder.mjs
       - name: Validate catalogue, images, links and page scripts
         run: node scripts/validate-archive.mjs
       - name: Audit existing NIAH registrations against the official national CSV

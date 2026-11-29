@@ -92,7 +92,7 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 });
 
 test("app cache is refreshed for the navigation release", () => {
-  assert.match(sw, /cican-dublin-app-v74/);
+  assert.match(sw, /cican-dublin-app-v75/);
   assert.match(rootSw, /cican-dublin-root-v33/);
 });
 
@@ -313,4 +313,11 @@ test("live route progress pauses rather than advancing on GPS fixes worse than 3
   assert.ok(handler.indexOf("if(accuracy>35)") >= 0, "poor GPS accuracy must be gated");
   assert.ok(handler.indexOf("if(accuracy>35)") < handler.indexOf("nearestRouteProgress("), "accuracy gate must run before route matching");
   assert.match(handler, /WAITING FOR A MORE ACCURATE FIX/);
+});
+
+test("MapLibre startup errors show a graceful map fallback and a successful load removes it", () => {
+  assert.match(app, /state\.map\.on\("error",event=>\{if\(state\.mapReady\)return;/);
+  assert.match(app, /MAP TEMPORARILY UNAVAILABLE/);
+  assert.match(app, /ARCHIVE LIST REMAINS AVAILABLE/);
+  assert.match(app, /const fallback=\$\("map"\)\?\.querySelector\("\.map-fallback"\);if\(fallback\)fallback\.remove\(\)/);
 });

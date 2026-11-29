@@ -10,7 +10,8 @@ const SHELL=[
   "./preview/assets/favicon.svg",
   "./data/niah-registered-objects.json",
   "./data/sources.json",
-  "./data/visual-assets.json"
+  "./data/visual-assets.json",
+  "./data/niah-photo-additions.json"
 ];
 const SHELL_PATHS=new Set(SHELL.map(path=>new URL(path,self.registration.scope).pathname));
 const HOME_URL=new URL("./",self.registration.scope).toString();

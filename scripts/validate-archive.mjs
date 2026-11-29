@@ -103,7 +103,7 @@ assert.ok(mapApp.includes('navigator.serviceWorker.register("../service-worker.j
 assert.ok(rootServiceWorker.includes('"./index.html"')&&rootServiceWorker.includes('"./preview/data/map-index.json.gz"')&&!rootServiceWorker.includes('"./data/niah-registered-objects.json"')&&!rootServiceWorker.includes('"./data/sources.json"')&&!rootServiceWorker.includes('"./data/visual-assets.json"'),"Root service worker must cache the public homepage and compact index only.");
 assert.ok(rootServiceWorker.includes("const ARCHIVE_DATA_PREFIX=")&&rootServiceWorker.includes("url.pathname.startsWith(ARCHIVE_DATA_PREFIX)"),"Root service worker must identify generated lazy archive shards by their preview data path.");
 assert.ok(mapApp.includes("const walk=isValidPoint(r)?")&&mapApp.includes("LOCATION NOT MAPPED"),"Unmapped records must never receive broken walking directions.");
-assert.ok(mapApp.includes('const DATA_URL="../data/niah-registered-objects.json"'),"Map must load the NIAH-only Stage 1 catalogue.");
+assert.ok(mapApp.includes('const DATA_URL="./data/map-index.json.gz"'),"Map must load the generated compact Stage 1 index.");
 const archiveStartupStart=mapApp.indexOf("const archivePromise=fetchGzipJson(DATA_URL)");
 assert.ok(archiveStartupStart>=0,"Initial map startup must request only the compressed lightweight map index.");
 const archiveStartupEnd=mapApp.indexOf("const mapPromise=",archiveStartupStart);

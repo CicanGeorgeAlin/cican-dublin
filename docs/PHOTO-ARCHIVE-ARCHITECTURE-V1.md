@@ -46,11 +46,11 @@ V1 is sized around the current 7,535-record photographic target and one primary 
 |---|---:|
 | Number of images | 7,535 |
 | Combined target average | ~67 KB |
-| Target image storage | ~405 MiB (~425 MB) |
+| Target image storage | ~493 MiB (~517 MB) |
 | Combined hard maximum | 80 KB |
 | Worst-case image storage | ~589 MiB (~618 MB) |
 
-The current repository tree contains approximately 184 MiB of files outside `.github` (sum of tracked file sizes; this is a planning estimate, not the measured Pages artifact). At 7,535 images, the target image budget is approximately 405 MiB, producing an estimated total near 589 MiB. At the 80 KiB hard ceiling, the image budget is approximately 589 MiB, producing an estimated total near 773 MiB. These estimates exclude deployment overhead and any future site growth. Before bulk publication, measure the actual GitHub Pages artifact and preserve a substantial margin below the 1 GB published-site limit. Stop uploads if the measured site approaches the safety threshold.
+The current repository tree contains approximately 184 MiB of files outside `.github` (sum of tracked file sizes; this is a planning estimate, not the measured Pages artifact). At 7,535 images, the target combined image budget is approximately 493 MiB, producing an estimated total near 677 MiB. At the 80 KiB hard ceiling, the image budget is approximately 589 MiB, producing an estimated total near 773 MiB. These estimates exclude deployment overhead and any future site growth. Before bulk publication, measure the actual GitHub Pages artifact and preserve a substantial margin below the 1 GB published-site limit. Stop uploads if the measured site approaches the safety threshold.
 
 V1 allows one primary founder photo per archive record. Additional views require a separate capacity design. The architecture must not silently expand beyond the free hosting budget.
 

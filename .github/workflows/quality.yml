@@ -28,6 +28,10 @@ jobs:
         run: node --test scripts/test-homepage-entrypoint.mjs
       - name: Test full NIAH map data volume, GeoJSON generation and clustering performance
         run: node --test scripts/test-map-data-performance.mjs
+      - name: Test Field Recorder WebP optimisation and original preservation
+        run: node --test scripts/test-photo-optimisation.mjs
+      - name: Check Field Recorder JavaScript syntax
+        run: node --check field/field.js
       - name: Test live GPS tracking start, updates, stop and errors
         run: node --test scripts/test-live-gps-tracking.mjs
       - name: Test GPS session analysis report

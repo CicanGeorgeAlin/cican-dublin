@@ -194,8 +194,8 @@ async function start(){
   }
  })();
  try{
-  const [responses]=await Promise.all([archivePromise,mapPromise]);
-  const [res,sourceResponse,visualResponse]=responses;
+  void mapPromise;
+  const [res,sourceResponse,visualResponse]=await archivePromise;
   if(!res.ok)throw Error("Archive data returned "+res.status);
   const data=await res.json();
   if(!Array.isArray(data))throw Error("Archive catalogue format is invalid");

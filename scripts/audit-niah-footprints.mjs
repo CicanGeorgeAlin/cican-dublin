@@ -119,6 +119,8 @@ async function fetchFootprints(registrations) {
   return { ids, features };
 }
 function recordPoint(record) {
+  if (record.latitude === null || record.latitude === undefined || record.latitude === "" ||
+      record.longitude === null || record.longitude === undefined || record.longitude === "") return null;
   const lat = Number(record.latitude), lon = Number(record.longitude);
   return pointValid(lat, lon) ? [lon, lat] : null;
 }

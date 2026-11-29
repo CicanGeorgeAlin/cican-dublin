@@ -103,10 +103,10 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 });
 
 test("app cache is refreshed for the navigation release", () => {
-  assert.match(sw, /cican-dublin-app-v75/);
-  assert.match(rootSw, /cican-dublin-root-v33/);
-  assert.ok(html.includes("app/app.css?v=gps-navigation-quality-20261129"));
-  assert.ok(html.includes("app/app.js?v=gps-navigation-quality-20261129"));
+  assert.match(sw, /cican-dublin-app-v76/);
+  assert.match(rootSw, /cican-dublin-root-v34/);
+  assert.ok(html.includes("app/app.css?v=gps-location-startup-fix-20261129"));
+  assert.ok(html.includes("app/app.js?v=gps-location-startup-fix-20261129"));
 });
 
 

@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id);
 const OWNER="CicanGeorgeAlin",REPO="cican-dublin",REPOSITORY_ID="1432305209",BRANCH="main";
 const SITE="https://cicangeorgealin.github.io/cican-dublin/";
 const CATALOGUE_URL="../data/niah-registered-objects.json";
-const MANIFEST_PATH="data/founder-photos.json";
+const PHOTO_INDEX_DIR="data/photo-index/by-object/";
 const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=220*1024;
 const state={records:[],selected:null,token:null,photos:[],deviceCode:null,pollTimer:null};
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -58,7 +58,7 @@ function renderSearch(){
 function selectObject(id){
  const record=state.records.find(r=>r.id===id);if(!record)return;
  state.selected=record;$("selected-object").hidden=false;$("selected-name").textContent=record.name||"Unnamed archive entry";$("selected-meta").textContent=[record.id,record.national_inventory_reference?"NIAH "+record.national_inventory_reference:null,record.address,record.district].filter(Boolean).join(" · ");
- $("object-results").innerHTML="";$("object-search").value=record.name||record.id;$("photo-preview").hidden=true;$("photo-preview").innerHTML="";updateTakeButton();$("selected-object").scrollIntoView({behavior:"smooth",block:"center"});
+ $("object-results").innerHTML="";$("object-search").value=record.name||record.id;$("photo-preview").hidden=true;$("photo-preview").innerHTML="";updateTakeButton();loadPublishedPhotos(record.id);$("selected-object").scrollIntoView({behavior:"smooth",block:"center"});
 }
 function updateTakeButton(){$("take-photo").disabled=!(state.selected&&state.token&&$("rights-confirm").checked);$("take-photo").textContent=state.token?"TAKE PHOTOGRAPH":"CONNECT GITHUB TO UPLOAD";}
 function canvasBlob(canvas,quality){if(typeof canvas.convertToBlob==="function")return canvas.convertToBlob({type:"image/webp",quality});return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(Error("WebP encoding failed.")),"image/webp",quality));}
@@ -89,12 +89,19 @@ async function optimise(file){
   return{image};
  }finally{if(typeof source.close==="function")source.close();}
 }
-async function getManifest(){
+async function getObjectPhotoIndex(objectId){
+ const safeObjectId=cleanId(objectId);
+ const path=PHOTO_INDEX_DIR+safeObjectId+".json";
  try{
-  const data=await github("/repos/"+OWNER+"/"+REPO+"/contents/"+MANIFEST_PATH+"?ref="+BRANCH);
-  if(data.encoding!=="base64"||!data.content)throw Error("The photo manifest is not readable.");
-  return{manifest:JSON.parse(base64ToText(data.content)),sha:data.sha};
- }catch(error){if(String(error.message).includes("Not Found"))return{manifest:{schema_version:1,photos:[]},sha:null};throw error;}
+  const data=await github("/repos/"+OWNER+"/"+REPO+"/contents/"+path+"?ref="+BRANCH);
+  if(data.encoding!=="base64"||!data.content)throw Error("The location photo index is not readable.");
+  const index=JSON.parse(base64ToText(data.content));
+  if(index.object_id!==objectId||!Array.isArray(index.photos))throw Error("The location photo index does not match the selected archive record.");
+  return{index,path,sha:data.sha};
+ }catch(error){
+  if(String(error.message).includes("Not Found"))return{index:{schema_version:1,object_id:objectId,photos:[]},path,sha:null};
+  throw error;
+ }
 }
 async function putFile(path,bytesOrText,isText,message,sha){
  const content=isText?textToBase64(bytesOrText):bytesToBase64(bytesOrText);
@@ -117,8 +124,8 @@ async function uploadPhoto(file){
   const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",image_url:SITE+base+".webp",size_bytes:variants.image.blob.size,width:variants.image.width,height:variants.image.height,target_met:variants.image.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
   let saved=false,lastError;
   for(let attempt=0;attempt<3&&!saved;attempt++){
-   const current=await getManifest();current.manifest.photos.unshift(photo);
-   try{await putFile(MANIFEST_PATH,JSON.stringify(current.manifest,null,2),true,"Publish founder photograph for "+state.selected.id,current.sha);saved=true;}
+   const current=await getObjectPhotoIndex(state.selected.id);current.index.photos.unshift(photo);
+   try{await putFile(current.path,JSON.stringify(current.index,null,2),true,"Publish photo index for "+state.selected.id,current.sha);saved=true;}
    catch(error){lastError=error;if(!String(error.message).includes("sha")&&!String(error.message).includes("409"))throw error;}
   }
   if(!saved)throw lastError||Error("Photo files uploaded, but the public photo index could not be updated. Retry the upload index step.");
@@ -132,9 +139,17 @@ function renderUploads(){
  $("upload-count").textContent=state.photos.length+" UPLOADED";
  $("upload-list").innerHTML=state.photos.map(p=>'<a class="upload-row" href="'+esc(p.image_url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(p.image_url)+'" alt=""><span><b>'+esc(p.object_name||p.object_id)+'</b><small>'+new Date(p.captured_at).toLocaleString()+" · "+Math.round(p.size_bytes/1024)+" KB"+'</small></span><strong>OPEN ↗</strong></a>').join("")||'<p class="muted">Your successful uploads will appear here.</p>';
 }
-async function loadPublishedPhotos(){
- try{const response=await fetch("../data/founder-photos.json",{cache:"no-cache"});if(!response.ok)throw Error("Photo index HTTP "+response.status);const data=await response.json();state.photos=Array.isArray(data.photos)?data.photos.slice(0,30):[];renderUploads();}
- catch(error){console.warn("Published photo history could not be loaded",error);}
+async function loadPublishedPhotos(objectId){
+ if(!objectId){state.photos=[];renderUploads();return;}
+ try{
+  const response=await fetch("../"+PHOTO_INDEX_DIR+encodeURIComponent(cleanId(objectId))+".json",{cache:"no-cache"});
+  if(!response.ok&&response.status!==404)throw Error("Location photo index HTTP "+response.status);
+  const data=response.ok?await response.json():{object_id:objectId,photos:[]};
+  if(state.selected&&state.selected.id===objectId){
+   state.photos=Array.isArray(data.photos)?data.photos.slice(0,30):[];
+   renderUploads();
+  }
+ }catch(error){console.warn("Location photo history could not be loaded",error);}
 }
 async function loadCatalogue(){
  try{const response=await fetch(CATALOGUE_URL,{cache:"no-cache"});if(!response.ok)throw Error("Catalogue HTTP "+response.status);state.records=await response.json();$("catalogue-count").textContent=state.records.length.toLocaleString()+" ENTRIES";renderSearch();
@@ -151,7 +166,7 @@ function bind(){
 }
 function init(){
  $("client-id").value=localStorage.getItem("cican-photo-client-id")||"";
- bind();loadCatalogue();loadPublishedPhotos();
+ bind();loadCatalogue();
 }
 init();
 })();

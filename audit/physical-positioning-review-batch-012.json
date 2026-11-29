@@ -1,0 +1,150 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-012",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five additional moderate-priority outside-footprint records reviewed against official NIAH individual records, Fingal heritage assessment and the official footprint-audit results.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "NIAH individual-page coordinate CRS is not explicitly stated in the pages reviewed. EPSG:29903 transformations are provisional. Footprint centroids are not exact GPS truth; a close footprint match is corroboration only. No automatic pin changes."
+  },
+  "records": [
+    {
+      "registration_number": "11213019",
+      "archive_id": "DUB-BLD-4043",
+      "archive_title": "Main Street, Rathcoole — semi-detached house",
+      "asset_form": "Semi-detached three-bay two-storey house, c.1840; eastern neighbour forms a strong historic street group",
+      "current_catalogue_point_wgs84": {"latitude": 53.281524, "longitude": -6.468252},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11213019",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11213019/main-street-rathcoole-rathcoole-co-dublin",
+        "source_detail": "NIAH describes a semi-detached three-bay two-storey house c.1840 and publishes coordinate pair 302147,226748. It notes the house forms a strong group with its eastern neighbour. CRS is not stated on the individual page.",
+        "raw_coordinates": {"easting": 302147, "northing": 226748, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.281466, "longitude": -6.469295, "distance_to_catalogue_point_m": 69.7}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56703,
+        "matched_footprint_address": "Main Street, Rathcoole",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 67.5,
+        "nearest_centroid_distance_m_review_only": 70.7,
+        "centroid_wgs84_review_only": {"latitude": 53.2814177224, "longitude": -6.4693010776},
+        "note": "The provisional NIAH page transformation lies about 0.8 m from the matched footprint centroid. The current point is about 70 m away. The neighbouring registered pair 11213021 and 11213022 has already been reviewed; maintain individual registration identity and exact frontage distinction."
+      },
+      "assessment": "PROVISIONAL_NIAH_PAGE_COORDINATE_ALIGNS_WITH_MAIN_STREET_FOOTPRINT; CURRENT_POINT_APPROX_70M_AWAY; ADJOINING_ASSET_IDENTITY_MUST_BE_PRESERVED",
+      "recommended_action": "Do not move automatically. Compare the NIAH page point and footprint with the actual c.1840 eastern-neighbour frontage, adjacent registrations and street imagery. Confirm CRS and field-check the specific house frontage before proposing a correction.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11209080",
+      "archive_id": "DUB-BLD-0610",
+      "archive_title": "Belgard Cottage, Belgard Road",
+      "asset_form": "Detached four-bay two-storey house, c.1860, with circular first-floor window, carved bargeboards, extensions and separate eastern outbuilding",
+      "current_catalogue_point_wgs84": {"latitude": 53.308389, "longitude": -6.385424},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11209080",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11209080/belgard-cottage-belgard-road-garranstown-or-kingswood-co-dublin",
+        "source_detail": "NIAH describes the detached c.1860 house and its distinctive circular window and carved bargeboards. It publishes coordinate pair 307714,229838. The page says the house is concealed from the road by a high garden wall. CRS is not stated.",
+        "raw_coordinates": {"easting": 307714, "northing": 229838, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.308118, "longitude": -6.384820, "distance_to_catalogue_point_m": 50.2}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56414,
+        "matched_footprint_name": "Belgard Cottage",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 41.0,
+        "nearest_centroid_distance_m_review_only": 52.1,
+        "centroid_wgs84_review_only": {"latitude": 53.3080892955, "longitude": -6.3848212478},
+        "note": "The provisional NIAH page coordinate is approximately 3.2 m from the named footprint centroid; the current archive point is approximately 52.1 m from it. The named footprint is a strong building-identity match but not survey-grade positional evidence."
+      },
+      "assessment": "PROVISIONAL_NIAH_PAGE_COORDINATE_ALIGNS_WITH_NAMED_BELGARD_COTTAGE_FOOTPRINT; CURRENT_POINT_APPROX_50M_AWAY",
+      "recommended_action": "High-priority field check despite no high-distance flag: inspect the house behind its high garden wall, distinguish the main house from the eastern outbuilding and modern extensions, confirm the page CRS and record the actual building/entrance reference with GPS.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11309005",
+      "archive_id": "DUB-BLD-2891",
+      "archive_title": "Dermotstown — farmyard complex",
+      "asset_form": "NIAH farmyard complex; exact component/building footprint not yet resolved",
+      "current_catalogue_point_wgs84": {"latitude": 53.587824, "longitude": -6.224857},
+      "independent_authority_evidence": {
+        "source": "Fingal Cultural Heritage & Climate Change Risk Assessment, July 2021, Appendix E — Heritage Risk Register",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail": "The Fingal register explicitly lists original reference 11309005 as an NIAH asset named 'Undefined Farmyard Complex' and typology 'Upstanding structure - individual'. This confirms the asset's official identity and complex form, but the cited register row does not supply an exact coordinate or identify the component building."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 3,
+        "matched_footprints": [
+          {"object_id": 59675, "boundary_distance_m_review_only": 38.8, "centroid_distance_m_review_only": 46.2, "centroid_wgs84_review_only": {"latitude": 53.5874746851, "longitude": -6.2244767677}},
+          {"object_id": 59676, "boundary_distance_m_review_only": 37.0, "centroid_distance_m_review_only": 44.8, "centroid_wgs84_review_only": {"latitude": 53.5874336880, "longitude": -6.2246913514}},
+          {"object_id": 59681, "boundary_distance_m_review_only": 60.5, "centroid_distance_m_review_only": 52.9, "centroid_wgs84_review_only": {"latitude": 53.5873641315, "longitude": -6.2246517868}}
+        ],
+        "point_polygon_relation": "OUTSIDE_ALL_THREE",
+        "note": "All three matched polygons have blank names and address fields. Their proximity suggests a local farmyard cluster but does not identify which building or range is the registered NIAH asset."
+      },
+      "assessment": "OFFICIAL_FINGAL_REGISTER_CONFIRMS_NIAH_IDENTITY; THREE_NEARBY_UNLABELLED_POLYGONS; EXACT_COMPONENT_UNRESOLVED",
+      "recommended_action": "Do not select a polygon centroid. Retrieve the NIAH individual record and full description, inspect historic OS mapping and aerial imagery, determine which surviving farmyard range corresponds to 11309005, then record the principal building or agreed complex reference with field GPS.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11208009",
+      "archive_id": "DUB-BLD-0545",
+      "archive_title": "The Manor, Peamount Hospital, Loughtown Upper",
+      "asset_form": "Detached three-bay two-storey former farmhouse, c.1815, disused; associated with farm outbuilding and stable building in yard opposite",
+      "current_catalogue_point_wgs84": {"latitude": 53.31828, "longitude": -6.479441},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11208009",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11208009/the-manor-peamount-hospital-loughtown-upper-newcastle-dublin",
+        "source_detail": "NIAH describes a detached c.1815 former farmhouse, now disused, and explicitly notes a single-storey farm outbuilding and two-storey stable building in the yard opposite. Published coordinate pair 301355,230863; CRS not stated.",
+        "raw_coordinates": {"easting": 301355, "northing": 230863, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.318578, "longitude": -6.479852, "distance_to_catalogue_point_m": 43.0}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56343,
+        "matched_footprint_name": "The Manor",
+        "matched_footprint_address": "Peamount Hospital, Newcastle",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 36.6,
+        "nearest_centroid_distance_m_review_only": 45.4,
+        "centroid_wgs84_review_only": {"latitude": 53.3186018894, "longitude": -6.4798620420},
+        "note": "The provisional NIAH page transform is about 2.5 m from the named footprint centroid; the current point is about 45.4 m from it. NIAH's description distinguishes the principal farmhouse from the yard buildings opposite."
+      },
+      "assessment": "PROVISIONAL_NIAH_PAGE_COORDINATE_ALIGNS_WITH_NAMED_MANOR_FOOTPRINT; CURRENT_POINT_APPROX_43M_AWAY; MULTI_COMPONENT_FARMYARD_CONTEXT",
+      "recommended_action": "Keep provisional pending field check. Confirm the named footprint is the c.1815 farmhouse rather than the stable/outbuilding yard opposite. Use historic maps and current imagery to distinguish the farmhouse entrance from ancillary buildings; confirm CRS and record field GPS.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11311023",
+      "archive_id": "DUB-BLD-2915",
+      "archive_title": "42 Quay Street, Skerries",
+      "asset_form": "Four-bay single-storey thatched house, c.1800, with projecting entrance porch and later rear extension",
+      "current_catalogue_point_wgs84": {"latitude": 53.581222, "longitude": -6.110406},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11311023",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11311023/quay-street-townparks-ba-e-by-skerries",
+        "source_detail": "NIAH describes the c.1800 four-bay single-storey thatched house with projecting entrance porch and later rear extension. Published coordinate pair 325235,260680; CRS not stated.",
+        "raw_coordinates": {"easting": 325235, "northing": 260680, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.581231, "longitude": -6.109856, "distance_to_catalogue_point_m": 36.3}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59695,
+        "matched_footprint_address": "42 Quay Street, Skerries",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 31.1,
+        "nearest_centroid_distance_m_review_only": 36.6,
+        "centroid_wgs84_review_only": {"latitude": 53.5811901774, "longitude": -6.1098535956},
+        "note": "The provisional NIAH page transform is about 4.5 m from the footprint centroid; the current point is about 36.6 m away. The entrance porch is a distinct physical reference from the house centre."
+      },
+      "assessment": "PROVISIONAL_NIAH_PAGE_COORDINATE_ALIGNS_WITH_42_QUAY_STREET_FOOTPRINT; CURRENT_POINT_APPROX_36M_AWAY",
+      "recommended_action": "Retain provisional until field check. Inspect the thatched house and projecting entrance porch at No. 42, distinguish the main house from its rear extension, confirm CRS and capture a repeatable building or porch reference point.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Four records (11213019, 11209080, 11208009 and 11311023) have provisional NIAH page-coordinate transformations within approximately 0.8–4.5 m of their corresponding footprint centroids, while current catalogue points are approximately 36–70 m away. These are strong candidates for field verification, not automatic corrections because the individual-page CRS remains unconfirmed. Dermotstown farmyard complex 11309005 is confirmed by Fingal's heritage risk register but three nearby footprint polygons are unlabelled; exact component identity must be resolved. No production coordinates or map pins were changed."
+}

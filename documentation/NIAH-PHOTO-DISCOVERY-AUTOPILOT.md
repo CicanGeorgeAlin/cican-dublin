@@ -95,7 +95,8 @@ For each Continue batch:
 
 - **Batch 001:** NIAH gallery re-verification of registrations 50030164, 50030328 and 50030336. Seven image files inspected; all previously known or inaccessible. See `documentation/NIAH-PHOTO-DISCOVERY-BATCH-001.md`.
 - **Batch 002:** Clontarf NIAH gallery discovery for registrations 50030149, 50030152, 50030163 and 50030274. Nineteen unique image files opened and visually inspected; all exact gallery matches; all remain link-only pending rights confirmation. See `documentation/NIAH-PHOTO-DISCOVERY-BATCH-002.md` and `research/niah-photo-discovery-batch-002.json`.
-- **Next cursor:** Continue with unprocessed Dublin registration-number galleries beyond 50030274, while seeking bulk access to the official NIAH Buildings Open Data `IMAGE_LINK` / `WEBSITE_LINK` fields and the Thatch Census `Image_Link` field.
+- **Batch 003:** Added 19 visually verified NIAH 800px preview references to four existing archive records (50030149, 50030152, 50030163, 50030274) through `data/niah-photo-additions.json`. The archive page, map preview, SEO page generator and both service workers now consume the compact overlay. Manifest size is about 29.2 KiB; no image binaries were copied. See `documentation/NIAH-PHOTO-DISCOVERY-BATCH-003.md`.
+- **Next cursor:** Continue with unprocessed Dublin registration-number galleries beyond 50030274, while seeking bulk access to the official NIAH Buildings Open Data `IMAGE_LINK` / `WEBSITE_LINK` fields and the Thatch Census `Image_Link` field. Continue using the additive overlay rather than rewriting the 10.9 MB base visual inventory.
 
 ## First batch target
 

@@ -690,12 +690,12 @@ $("#pagination").addEventListener("click",event=>{const button=event.target.clos
 
 Promise.all([
  fetchGzipJson("./preview/data/map-index.json.gz"),
- fetch("./data/research.json").then(response=>{if(!response.ok)throw Error("Could not load research notes (HTTP "+response.status+")");return response.json();})
+ fetch("./data/research.json").then(response=>{if(!response.ok)throw Error("Could not load research notes (HTTP "+response.status+")");return response.json();}).catch(error=>{console.warn("Research feed unavailable",error);return [];})
 ]).then(async([mapIndex,researchData])=>{
  if(!mapIndex||!Array.isArray(mapIndex.records)||!Array.isArray(researchData))throw Error("The compact archive data format is invalid.");
  objects=mapIndex.records;researchItems=researchData;
  const researchSourceIds=[...new Set(researchItems.flatMap(item=>item.source_ids||[]))];
- sources=await loadSourceRecords(researchSourceIds);
+ sources=await loadSourceRecords(researchSourceIds).catch(error=>{console.warn("Research source links unavailable",error);return [];});
  renderResearch();
  const districts=[...new Set(objects.map(r=>r.district).filter(Boolean))].sort();
  const categories=[...new Set(objects.map(r=>r.category).filter(Boolean))].sort();

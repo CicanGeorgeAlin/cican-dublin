@@ -1,0 +1,47 @@
+{
+  "50020128": {
+    "type": "Building",
+    "source_id": "SRC-NIAH-50020128-PAGE",
+    "source_url": "https://www.buildingsofireland.ie/buildings-search/building/50020128/dame-cafe-the-company-shop-dame-street-dublin-2-dublin-city",
+    "publisher": "Department of Housing, Local Government and Heritage — National Inventory of Architectural Heritage",
+    "source_type": "OFFICIAL_HERITAGE_REGISTER",
+    "specific_reference": "NIAH 50020128; official Buildings of Ireland record categorised under the building survey; description identifies attached single-bay four-storey commercial premises.",
+    "note": "The national CSV ORIGINAL_TYPE field is blank. The archive classification Building is derived from the official NIAH building record page and its description. The blank source field is preserved as original_type_raw."
+  },
+  "50020175": {
+    "type": "Building",
+    "source_id": "SRC-NIAH-50020175-PAGE",
+    "source_url": "https://www.buildingsofireland.ie/buildings-search/building/50020175/crown-alley-cocktail-club-15-16-crown-alley-dublin-2-dublin",
+    "publisher": "Department of Housing, Local Government and Heritage — National Inventory of Architectural Heritage",
+    "source_type": "OFFICIAL_HERITAGE_REGISTER",
+    "specific_reference": "NIAH 50020175; official Buildings of Ireland record categorised under the building survey; description identifies attached three-bay three-storey former house over basement.",
+    "note": "The national CSV ORIGINAL_TYPE field is blank. The archive classification Building is derived from the official NIAH building record page and its description. The blank source field is preserved as original_type_raw."
+  },
+  "50020238": {
+    "type": "Building",
+    "source_id": "SRC-NIAH-50020238-PAGE",
+    "source_url": "https://www.buildingsofireland.ie/buildings-search/building/50020238/the-wax-museum-foster-place-dublin-2-dublin",
+    "publisher": "Department of Housing, Local Government and Heritage — National Inventory of Architectural Heritage",
+    "source_type": "OFFICIAL_HERITAGE_REGISTER",
+    "specific_reference": "NIAH 50020238; official Buildings of Ireland record identifies the former bank guard house, now museum, at Foster Place.",
+    "note": "The national CSV ORIGINAL_TYPE field is blank. The archive classification Building is derived from the official NIAH building record page and its description. The blank source field is preserved as original_type_raw."
+  },
+  "50060306": {
+    "type": "Building",
+    "source_id": "SRC-NIAH-50060306-PAGE",
+    "source_url": "https://www.buildingsofireland.ie/buildings-search/building/50060306/drummond-house-54-54a-martins-row-chapelizod-chapelizod-dublin-20-dublin",
+    "publisher": "Department of Housing, Local Government and Heritage — National Inventory of Architectural Heritage",
+    "source_type": "OFFICIAL_HERITAGE_REGISTER",
+    "specific_reference": "NIAH 50060306; official Buildings of Ireland record identifies a semi-detached pair of two-bay houses, part of the former Drummond Institution.",
+    "note": "The national CSV ORIGINAL_TYPE field is blank. The archive classification Building is derived from the official NIAH building record page and its description. The blank source field is preserved as original_type_raw."
+  },
+  "50080323": {
+    "type": "Building",
+    "source_id": "SRC-EIAR-50080323",
+    "source_url": "https://www.pleanala.ie/publicaccess/EIAR-NIS/314056/EIAR%20%28incl%20NTS%20in%20Irish%29/Volume%204%20-%20Appendices/Part%202%20of%202/Ch.%2016%20Architectural%20Heritage/EIAR%20Appendix%20A16.1-A16.3%20Architectural%20Heritage.pdf",
+    "publisher": "An Bord Pleanála — Liffey Valley to City Centre Core Bus Corridor Scheme Environmental Impact Assessment Report",
+    "source_type": "OFFICIAL_PLANNING_DOCUMENT",
+    "specific_reference": "Volume 4, Appendix A16.2, page 38; DCC RPS 4049; additional identifier NIAH 50080323; Guinness Brewery, 98 James's Street; report describes a detached five-bay four-storey building over basement house, built c.1905.",
+    "note": "The national CSV ORIGINAL_TYPE field is blank. The archive classification Building is derived from the official planning report's NIAH cross-reference and explicit building description. The blank source field is preserved as original_type_raw."
+  }
+}

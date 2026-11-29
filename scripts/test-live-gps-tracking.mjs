@@ -210,6 +210,19 @@ test("temporary GPS timeouts and unavailable fixes keep the watch active", () =>
   assert.deepEqual(h.calls.clearWatch, [17]);
 });
 
+test("synchronous browser geolocation failures reset the tracking control and explain the problem", () => {
+  const h = makeHarness();
+  h.context.navigator.geolocation.watchPosition = () => {
+    const error = new Error("blocked");
+    error.name = "SecurityError";
+    throw error;
+  };
+  h.context.toggleLiveLocationTracking();
+  assert.equal(h.state.locationTracking, false);
+  assert.equal(h.button.attrs["aria-pressed"], "false");
+  assert.match(h.status.textContent, /BROWSER PERMISSIONS POLICY/);
+});
+
 test("secure context and geolocation support are required", () => {
   const h = makeHarness();
   h.context.location.protocol = "http:";
@@ -224,12 +237,15 @@ test("poor, stale and physically implausible GPS fixes are rejected",()=>{
   const base={timestamp:Date.now(),coords:{latitude:53.123456,longitude:-6.123456,accuracy:8,speed:1,heading:90}};
   h.callbacks.success({...base,coords:{...base.coords,accuracy:150}});
   assert.equal(h.state.locationLastFix,null,"very poor accuracy must not seed navigation");
+  assert.match(h.status.textContent,/TOO INACCURATE \(±150 M\)/,"poor GPS accuracy must explain why the fix was rejected");
   h.callbacks.success({...base,timestamp:base.timestamp-60000});
   assert.equal(h.state.locationLastFix,null,"stale fixes must be ignored");
+  assert.match(h.status.textContent,/STALE GPS FIX IGNORED/,"stale readings must be visible to the user");
   h.callbacks.success(base);
   assert.equal(h.state.locationLastFix.latitude,53.123456);
   h.callbacks.success({...base,timestamp:base.timestamp+1000,coords:{...base.coords,latitude:53.130000}});
   assert.equal(h.state.locationLastFix.latitude,53.123456,"an implausible GPS jump must not move the accepted position");
+  assert.match(h.status.textContent,/POSITION JUMP REJECTED/,"implausible jumps must be reported instead of silently ignored");
 });
 
 test("GPS confidence label distinguishes high, usable and weak estimates",()=>{

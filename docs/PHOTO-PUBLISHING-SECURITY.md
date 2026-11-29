@@ -1,53 +1,63 @@
 # CICAN Dublin — Founder Photo Publishing
 
-**Status:** Photo-first browser uploader implemented on the staged feature branch. It requires a one-time GitHub App registration and installation before live uploads can work.
+**Architecture:** Photo Archive V1 (development branch)
 
 ## Field workflow
 
-1. Open the CICAN Photo Uploader on the Pixel 6.
-2. Connect GitHub once for the current browser session.
-3. Search for the existing archive building and select it.
-4. Confirm that the photograph is founder-created and approved for publication.
-5. Tap TAKE PHOTOGRAPH and capture the building.
-6. The browser automatically creates one compact WebP image (1,280 px maximum long edge, target 55 KB, hard publication ceiling 220 KB), then uploads that single file to the repository and appends the photo manifest.
-7. The public archive displays the uploaded photograph on the matching archive record after GitHub Pages deploys.
+1. Open the CICAN Photo Uploader on the phone.
+2. Connect GitHub using the one-time GitHub App Device Flow.
+3. Search for the existing archive record and select it.
+4. Confirm that the photograph was taken by the founder and may be published.
+5. Capture the photograph.
+6. The browser re-encodes it as WebP, with a 1,280 px maximum long edge, a 55 KB target and a 90 KB hard publication ceiling. Canvas re-encoding removes EXIF metadata.
+7. The WebP file is uploaded under `assets/founder-photos/{object-id}/`.
+8. Its metadata is written to `data/photo-index/by-object/{object-id}.json`.
+9. The archive retrieves that small index only when the matching record is opened.
 
-No GPS permission, coordinates, location metadata, vault passphrase, export file or manual handoff is part of this workflow. Canvas re-encoding strips EXIF metadata. The original full-resolution file is not uploaded; only the compressed WebP image is published.
+## Storage model
 
-## One-time GitHub App setup
+- `assets/founder-photos/{object-id}/`: published WebP image.
+- `data/photo-index/by-object/{object-id}.json`: per-record photo metadata.
+- `schemas/founder-photo.schema.json`: photo metadata contract.
+- `schemas/founder-photo-index.schema.json`: per-record index contract.
+- `photos/originals/`: reserved for separately preserved original photographs; originals are not uploaded by the public uploader.
 
-Create a GitHub App owned by the account that owns CicanGeorgeAlin/cican-dublin:
+The legacy `data/founder-photos.json` remains untouched for backward compatibility but is no longer loaded by the archive or updated by the V1 uploader.
 
-- Homepage URL: https://cicangeorgealin.github.io/cican-dublin/
-- Enable Device Flow.
-- Repository permissions: Contents — Read and write only.
-- Install the app on only CicanGeorgeAlin/cican-dublin.
-- Copy the app's Client ID (not the App ID and not a client secret) into the uploader's Client ID field and save it on the phone.
+## Why indexes are per location
 
-The app uses GitHub's Device Authorization Flow and requests the repository ID to constrain the user token to this repository. The token remains in JavaScript memory only; it is not written to localStorage, IndexedDB, the repository or a public file. A refresh or expired session requires reconnecting.
+The archive no longer downloads a global photo manifest on startup. Opening a record requests only its own index. This keeps initial page loading independent of the total number of photographs and avoids rewriting one growing global manifest after every upload.
 
-Official documentation:
-- https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app
-- https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#device-flow
+## Free-hosting budget
 
-## Repository layout
+V1 targets one primary founder photograph per archive record. The target image size is 55 KB; the hard ceiling is 90 KB. For 7,535 photographs:
 
-- assets/founder-photos/{object-id}/ — one compact WebP file per photograph.
-- data/founder-photos.json — versioned mapping from archive object IDs to published photographs.
-- schemas/founder-photo.schema.json — manifest record contract.
+- At the target: approximately 414 MB.
+- At the hard ceiling: approximately 678 MB.
 
-Uploads write to the main branch through GitHub's Contents API. Each successful manifest update is committed to the repository and triggers the normal GitHub Pages deployment.
+These are image-only estimates, not measured deployment sizes. The complete published site must be measured before the full collection is uploaded. GitHub Pages has a 1 GB published-site limit. Keep a safety margin and stop publication before approaching that limit. The GitHub repository and Pages deployment limits must be monitored; free hosting is not unlimited.
 
-## Limits and safeguards
+V1 intentionally does not promise unlimited additional angles per location. A multi-image gallery or external storage provider requires a separately reviewed capacity plan and explicit approval before any paid service is enabled.
 
-- Only existing archive entries can be selected.
-- JPEG, PNG and WebP still photographs are accepted; maximum source file size is 15 MB.
-- The app requires explicit confirmation that the photographer created the image and has permission to publish it.
-- Each published image is capped at 220 KB, with a preferred target of 55 KB. The same compact image is used in the archive gallery and detail view to avoid storing duplicate derivatives. Actual dimensions and byte size are recorded.
-- The full-size original is not retained by the website. Keep a separate copy on the phone if archival preservation is required.
-- Do not photograph private property interiors, people, restricted locations or anything where publication would violate access rules or privacy.
-- The GitHub App client ID is public configuration. Never paste a client secret or personal access token into the page.
+## Security and provenance
 
-## Verification
+- Only existing archive IDs can be selected.
+- Maximum source file size: 15 MB.
+- Published image format: WebP.
+- Maximum published derivative: 90 KB.
+- EXIF metadata is removed during browser re-encoding.
+- Rights confirmation is required.
+- The GitHub token remains in page memory only.
+- Never put a GitHub App client secret or personal access token in the website.
+- Preserve the original image separately; the website stores only the compressed derivative.
+- Do not photograph people, private interiors, restricted areas or anything where publication would violate privacy or access rules.
 
-Automated tests check the no-GPS contract, WebP generation, direct repository upload calls, rights confirmation and public archive rendering. A real Pixel 6 camera test and first authorised upload are required before the workflow can be called production-verified.
+## Verification required before production
+
+- Run the photo uploader automated tests.
+- Validate a sample per-record index against the JSON schema.
+- Confirm that opening the archive does not request photo indexes globally.
+- Confirm that opening one record requests only that record's index.
+- Test one authorised upload on the Pixel 6.
+- Measure the deployed site size and check GitHub Pages limits.
+- Keep production unchanged until the development branch passes verification.

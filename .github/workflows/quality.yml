@@ -26,6 +26,8 @@ jobs:
           node --check service-worker.js
       - name: Test homepage entry point and production app assets
         run: node --test scripts/test-homepage-entrypoint.mjs
+      - name: Test full NIAH map data volume, GeoJSON generation and clustering performance
+        run: node --test scripts/test-map-data-performance.mjs
       - name: Test live GPS tracking start, updates, stop and errors
         run: node --test scripts/test-live-gps-tracking.mjs
       - name: Test GPS session analysis report

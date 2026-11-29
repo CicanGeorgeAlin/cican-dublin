@@ -104,9 +104,9 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 
 test("app cache is refreshed for the navigation release", () => {
   assert.match(sw, /cican-dublin-app-v77/);
-  assert.match(rootSw, /cican-dublin-root-v35/);
-  assert.ok(html.includes("app/app.css?v=gps-live-network-20261129"));
-  assert.ok(html.includes("app/app.js?v=gps-live-network-20261129"));
+  assert.match(rootSw, /cican-dublin-root-v36/);
+  assert.ok(html.includes("app/app.css?v=gps-parallel-cache-20261129"));
+  assert.ok(html.includes("app/app.js?v=gps-parallel-cache-20261129"));
 });
 
 

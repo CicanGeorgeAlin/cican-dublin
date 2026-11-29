@@ -33,7 +33,7 @@ test("archive place details offer CICAN walking navigation and a coordinate-base
   assert.match(app, /OPEN REFERENCE POINT IN GOOGLE MAPS/);
   assert.match(app, /google\.com\/maps\/dir\//);
   assert.match(app, /encodeURIComponent\(Number\(r\.latitude\)\+","\+Number\(r\.longitude\)\)/);
-  assert.match(app, /This route uses a source-derived or parent\/site reference coordinate/);
+  assert.match(app, /This destination is a reference point, not a confirmed exact object position or public entrance/);\n  assert.match(app, /coordinate_status===\\"FIELD_VERIFIED\\"/);\n  assert.match(app, /coordinate_role/);
   assert.match(html, /id="navigation-panel"/);
   assert.match(html, /id="locate-button"/);
   assert.match(app, /new URLSearchParams\(location\.search\)\.get\("destination"\)/);
@@ -74,8 +74,8 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 });
 
 test("app cache is refreshed for the navigation release", () => {
-  assert.match(sw, /cican-dublin-app-v72/);
-  assert.match(rootSw, /cican-dublin-root-v32/);
+  assert.match(sw, /cican-dublin-app-v73/);
+  assert.match(rootSw, /cican-dublin-root-v33/);
 });
 
 

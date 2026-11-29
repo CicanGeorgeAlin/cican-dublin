@@ -63,7 +63,7 @@
     "size_bytes": {
       "type": "integer",
       "minimum": 1,
-      "maximum": 92160
+      "maximum": 81920
     },
     "width": {
       "type": "integer",

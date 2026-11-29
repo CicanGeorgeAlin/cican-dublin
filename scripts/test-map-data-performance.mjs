@@ -27,6 +27,8 @@ test("all NIAH map points have valid coordinates and resolvable source reference
   if (invalid.length) console.log("INVALID_NIAH_COORDINATE_EXAMPLES", JSON.stringify(invalid.slice(0,100).map(row => ({ id: row.id, ref: row.national_inventory_reference, name: row.name, latitude: row.latitude, longitude: row.longitude, itm_e: row.itm_e, itm_n: row.itm_n }))));
   assert.equal(invalid.length, 0, "all NIAH points must have source-derived coordinates within Ireland bounds");
   assert.equal(missingSources.length, 0, "every NIAH point must resolve at least one source record");
+  const incorrectlyClassified = niah.filter(row => row.coordinate_status !== "SOURCE_DERIVED" || row.coordinate_source !== "SRC-NIAH-NATIONAL-DATASET");
+  assert.equal(incorrectlyClassified.length, 0, "all official NIAH map coordinates must be explicitly marked SOURCE_DERIVED with the national dataset as their source");
 });
 
 test("the actual map GeoJSON builder can represent the complete public NIAH catalogue", () => {

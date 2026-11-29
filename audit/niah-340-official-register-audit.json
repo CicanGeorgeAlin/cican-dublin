@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:13:36.066Z",
+  "audited_at": "2026-11-29T00:31:59.539Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 6101,
-  "unique_archive_reference_count": 6101,
+  "archive_record_count": 6201,
+  "unique_archive_reference_count": 6201,
   "counts": {
-    "MATCHED": 6101
+    "MATCHED": 6201
   },
   "all_records_matched": true,
   "results": [
@@ -61018,6 +61018,1006 @@
       "archive_id": "DUB-BLD-5509",
       "archive_name": "36 College Green — bank/financial institution (NIAH 50910181)",
       "registration_number": "50910181",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5510",
+      "archive_name": "St. Andrew Street — statue (NIAH 50910059)",
+      "registration_number": "50910059",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5511",
+      "archive_name": "119 Grafton Street — bank/financial institution (NIAH 50910182)",
+      "registration_number": "50910182",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5512",
+      "archive_name": "117 Grafton Street — house (NIAH 50910184)",
+      "registration_number": "50910184",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5513",
+      "archive_name": "116 Grafton Street — shop/retail outlet (NIAH 50910185)",
+      "registration_number": "50910185",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5514",
+      "archive_name": "115 Grafton Street — house (NIAH 50910186)",
+      "registration_number": "50910186",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5515",
+      "archive_name": "114 Grafton Street — bank/financial institution (NIAH 50910187)",
+      "registration_number": "50910187",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5516",
+      "archive_name": "112 Grafton Street — shop/retail outlet (NIAH 50910189)",
+      "registration_number": "50910189",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5517",
+      "archive_name": "110 Grafton Street — shop/retail outlet (NIAH 50910191)",
+      "registration_number": "50910191",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5518",
+      "archive_name": "109 Grafton Street — shop/retail outlet (NIAH 50910192)",
+      "registration_number": "50910192",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5519",
+      "archive_name": "18 St. Andrew Street — shop/retail outlet (NIAH 50910196)",
+      "registration_number": "50910196",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5520",
+      "archive_name": "17 St. Andrew Street — shop/retail outlet (NIAH 50910197)",
+      "registration_number": "50910197",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5521",
+      "archive_name": "12�14 College Green — bank/financial institution (NIAH 50910198)",
+      "registration_number": "50910198",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5522",
+      "archive_name": "15 College Green — house (NIAH 50910199)",
+      "registration_number": "50910199",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5523",
+      "archive_name": "16-17 College Green — bank/financial institution (NIAH 50910200)",
+      "registration_number": "50910200",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5524",
+      "archive_name": "18-19 College Green — office (NIAH 50910201)",
+      "registration_number": "50910201",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5525",
+      "archive_name": "23-27 College Green — bank/financial institution (NIAH 50910203)",
+      "registration_number": "50910203",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5526",
+      "archive_name": "14-15 St. Andrew Street — shop/retail outlet (NIAH 50910204)",
+      "registration_number": "50910204",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5527",
+      "archive_name": "13 St. Andrew Street — shop/retail outlet (NIAH 50910205)",
+      "registration_number": "50910205",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5528",
+      "archive_name": "12 St. Andrew Street — shop/retail outlet (NIAH 50910206)",
+      "registration_number": "50910206",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5529",
+      "archive_name": "11 St. Andrew Street — shop/retail outlet (NIAH 50910207)",
+      "registration_number": "50910207",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5530",
+      "archive_name": "35 Exchequer Street — shop/retail outlet (NIAH 50910210)",
+      "registration_number": "50910210",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5531",
+      "archive_name": "33 Exchequer Street — shop/retail outlet (NIAH 50910211)",
+      "registration_number": "50910211",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5532",
+      "archive_name": "31 Exchequer Street — office (NIAH 50910212)",
+      "registration_number": "50910212",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5533",
+      "archive_name": "29 Exchequer Street — office (NIAH 50910213)",
+      "registration_number": "50910213",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5534",
+      "archive_name": "Nov-17 Exchequer Street — shop/retail outlet (NIAH 50910215)",
+      "registration_number": "50910215",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5535",
+      "archive_name": "1 Dame Court — public house (NIAH 50910216)",
+      "registration_number": "50910216",
+      "status": "MATCHED",
+      "official_name": "The Stag�s Head",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5536",
+      "archive_name": "09-Oct South Great George's Street — shop/retail outlet (NIAH 50910219)",
+      "registration_number": "50910219",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5537",
+      "archive_name": "8 South Great George's Street — shop/retail outlet (NIAH 50910220)",
+      "registration_number": "50910220",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5538",
+      "archive_name": "7 South Great George's Street — shop/retail outlet (NIAH 50910221)",
+      "registration_number": "50910221",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5539",
+      "archive_name": "05-Jun South Great George's Street — shop/retail outlet (NIAH 50910222)",
+      "registration_number": "50910222",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5540",
+      "archive_name": "4 South Great George's Street — shop/retail outlet (NIAH 50910223)",
+      "registration_number": "50910223",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5541",
+      "archive_name": "3 South Great George's Street — shop/retail outlet (NIAH 50910224)",
+      "registration_number": "50910224",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5542",
+      "archive_name": "16 Trinity Street — house (NIAH 50910225)",
+      "registration_number": "50910225",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5543",
+      "archive_name": "38 Dame Street — house (NIAH 50910229)",
+      "registration_number": "50910229",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5544",
+      "archive_name": "37 Dame Street — shop/retail outlet (NIAH 50910230)",
+      "registration_number": "50910230",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5545",
+      "archive_name": "32 Dame Street — office (NIAH 50910234)",
+      "registration_number": "50910234",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5546",
+      "archive_name": "31 Dame Street — bank/financial institution (NIAH 50910235)",
+      "registration_number": "50910235",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5547",
+      "archive_name": "29-30 Dame Street — house (NIAH 50910236)",
+      "registration_number": "50910236",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5548",
+      "archive_name": "27-28 Dame Street — house (NIAH 50910237)",
+      "registration_number": "50910237",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5549",
+      "archive_name": "70 South Great George's Street — shop/retail outlet (NIAH 50910241)",
+      "registration_number": "50910241",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5550",
+      "archive_name": "68 South Great George's Street — shop/retail outlet (NIAH 50910242)",
+      "registration_number": "50910242",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5551",
+      "archive_name": "67 South Great George's Street — shop/retail outlet (NIAH 50910243)",
+      "registration_number": "50910243",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5552",
+      "archive_name": "64-65 South Great George's Street — bank/financial institution (NIAH 50910244)",
+      "registration_number": "50910244",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5553",
+      "archive_name": "63 South Great George's Street — shop/retail outlet (NIAH 50910245)",
+      "registration_number": "50910245",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5554",
+      "archive_name": "61 South Great George's Street — shop/retail outlet (NIAH 50910247)",
+      "registration_number": "50910247",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5555",
+      "archive_name": "South Great George's Street — school (NIAH 50910249)",
+      "registration_number": "50910249",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5556",
+      "archive_name": "19-22 Dame Street — shop/retail outlet (NIAH 50910251)",
+      "registration_number": "50910251",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5557",
+      "archive_name": "17 Dame Street — shop/retail outlet (NIAH 50910253)",
+      "registration_number": "50910253",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5558",
+      "archive_name": "16 Dame Street — shop/retail outlet (NIAH 50910254)",
+      "registration_number": "50910254",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5559",
+      "archive_name": "15 Dame Street — shop/retail outlet (NIAH 50910255)",
+      "registration_number": "50910255",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5560",
+      "archive_name": "14 Dame Street — shop/retail outlet (NIAH 50910256)",
+      "registration_number": "50910256",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5561",
+      "archive_name": "13 Dame Street — shop/retail outlet (NIAH 50910257)",
+      "registration_number": "50910257",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5562",
+      "archive_name": "Dame Street — post box (NIAH 50910259)",
+      "registration_number": "50910259",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5563",
+      "archive_name": "2 Palace Street — house (NIAH 50910261)",
+      "registration_number": "50910261",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5564",
+      "archive_name": "104 Grafton Street — shop/retail outlet (NIAH 50910264)",
+      "registration_number": "50910264",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5565",
+      "archive_name": "47 South Great George's Street — shop/retail outlet (NIAH 50910297)",
+      "registration_number": "50910297",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5566",
+      "archive_name": "13 Trinity Street — shop/retail outlet (NIAH 50910298)",
+      "registration_number": "50910298",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5567",
+      "archive_name": "5 Dame Lane — print works (NIAH 50910299)",
+      "registration_number": "50910299",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5568",
+      "archive_name": "19 Lord Edward Street — shop/retail outlet (NIAH 50910301)",
+      "registration_number": "50910301",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5569",
+      "archive_name": "Stephen Street Upper — factory (NIAH 50910302)",
+      "registration_number": "50910302",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5570",
+      "archive_name": "66 South Great George's Street — shop/retail outlet (NIAH 50910303)",
+      "registration_number": "50910303",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5571",
+      "archive_name": "60 South Great George's Street — shop/retail outlet (NIAH 50910304)",
+      "registration_number": "50910304",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5572",
+      "archive_name": "3 Trinity Street — shop/retail outlet (NIAH 50910307)",
+      "registration_number": "50910307",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5573",
+      "archive_name": "04-May Trinity Street — shop/retail outlet (NIAH 50910308)",
+      "registration_number": "50910308",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5574",
+      "archive_name": "28 Anne Street South — house (NIAH 50920002)",
+      "registration_number": "50920002",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5575",
+      "archive_name": "29 Anne Street South — house (NIAH 50920003)",
+      "registration_number": "50920003",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5576",
+      "archive_name": "30 Anne Street South — house (NIAH 50920004)",
+      "registration_number": "50920004",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5577",
+      "archive_name": "31 Anne Street South — shop/retail outlet (NIAH 50920005)",
+      "registration_number": "50920005",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5578",
+      "archive_name": "36 Grafton Street — shop/retail outlet (NIAH 50920008)",
+      "registration_number": "50920008",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5579",
+      "archive_name": "37 Grafton Street — house (NIAH 50920009)",
+      "registration_number": "50920009",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5580",
+      "archive_name": "38 Grafton Street — shop/retail outlet (NIAH 50920010)",
+      "registration_number": "50920010",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5581",
+      "archive_name": "39 Grafton Street — shop/retail outlet (NIAH 50920011)",
+      "registration_number": "50920011",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5582",
+      "archive_name": "42 Grafton Street — shop/retail outlet (NIAH 50920013)",
+      "registration_number": "50920013",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5583",
+      "archive_name": "43 Grafton Street — house (NIAH 50920014)",
+      "registration_number": "50920014",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5584",
+      "archive_name": "44 Grafton Street — house (NIAH 50920015)",
+      "registration_number": "50920015",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5585",
+      "archive_name": "45 Grafton Street — house (NIAH 50920016)",
+      "registration_number": "50920016",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5586",
+      "archive_name": "46 Grafton Street — house (NIAH 50920017)",
+      "registration_number": "50920017",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5587",
+      "archive_name": "47 Grafton Street — house (NIAH 50920018)",
+      "registration_number": "50920018",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5588",
+      "archive_name": "48 Grafton Street — house (NIAH 50920019)",
+      "registration_number": "50920019",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5589",
+      "archive_name": "49 Grafton Street — house (NIAH 50920020)",
+      "registration_number": "50920020",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5590",
+      "archive_name": "50 Grafton Street — house (NIAH 50920021)",
+      "registration_number": "50920021",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5591",
+      "archive_name": "51 Grafton Street — shop/retail outlet (NIAH 50920022)",
+      "registration_number": "50920022",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5592",
+      "archive_name": "3 Saint Stephen's Green — house (NIAH 50920025)",
+      "registration_number": "50920025",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5593",
+      "archive_name": "4 Saint Stephen's Green — house (NIAH 50920026)",
+      "registration_number": "50920026",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5594",
+      "archive_name": "5 Saint Stephen's Green — house (NIAH 50920027)",
+      "registration_number": "50920027",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5595",
+      "archive_name": "9 Harry Street — shop/retail outlet (NIAH 50920029)",
+      "registration_number": "50920029",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5596",
+      "archive_name": "Harry Street — shop/retail outlet (NIAH 50920030)",
+      "registration_number": "50920030",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5597",
+      "archive_name": "72 Grafton Street — cinema (NIAH 50920031)",
+      "registration_number": "50920031",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5598",
+      "archive_name": "74 Grafton Street — shop/retail outlet (NIAH 50920033)",
+      "registration_number": "50920033",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5599",
+      "archive_name": "75 Grafton Street — house (NIAH 50920034)",
+      "registration_number": "50920034",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5600",
+      "archive_name": "76-77 Grafton Street — house (NIAH 50920035)",
+      "registration_number": "50920035",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5601",
+      "archive_name": "80 Grafton Street — shop/retail outlet (NIAH 50920037)",
+      "registration_number": "50920037",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5602",
+      "archive_name": "17 Chatham Street — public house (NIAH 50920048)",
+      "registration_number": "50920048",
+      "status": "MATCHED",
+      "official_name": "J. Sheehan�s ",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5603",
+      "archive_name": "70 Grafton Street — shop/retail outlet (NIAH 50920053)",
+      "registration_number": "50920053",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5604",
+      "archive_name": "69 Grafton Street — shop/retail outlet (NIAH 50920054)",
+      "registration_number": "50920054",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5605",
+      "archive_name": "64 Grafton Street — shop/retail outlet (NIAH 50920055)",
+      "registration_number": "50920055",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5606",
+      "archive_name": "2 Chatham Street — shop/retail outlet (NIAH 50920059)",
+      "registration_number": "50920059",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5607",
+      "archive_name": "1 Chatham Street — house (NIAH 50920060)",
+      "registration_number": "50920060",
+      "status": "MATCHED",
+      "official_name": "Neary�s ",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5608",
+      "archive_name": "63 Grafton Street — shop/retail outlet (NIAH 50920061)",
+      "registration_number": "50920061",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5609",
+      "archive_name": "62 Grafton Street — shop/retail outlet (NIAH 50920062)",
+      "registration_number": "50920062",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

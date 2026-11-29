@@ -163,5 +163,17 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   assert.match(app, /const DATA_URL="\.\/data\/map-index\.json\.gz"/);
   assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   const bytes = fs.statSync("preview/data/map-index.json.gz").size;
-  console.log("First-visit map index: " + bytes + " bytes; former initial archive datasets: " + canonicalBytes + " bytes; reduction: " + (100 - bytes / canonicalBytes * 100).toFixed(1) + "%.");
+  const researchBytes = fs.statSync("data/research.json").size;
+  const recordShardSizes = fs.readdirSync("preview/data/record-shards").filter(file => file.endsWith(".json.gz")).map(file => fs.statSync(path.join("preview/data/record-shards", file)).size);
+  const sourceShardSizes = fs.readdirSync("preview/data/source-shards").filter(file => file.endsWith(".json.gz")).map(file => fs.statSync(path.join("preview/data/source-shards", file)).size);
+  const visualShardSizes = fs.readdirSync("preview/data/visual-shards").filter(file => file.endsWith(".json.gz")).map(file => fs.statSync(path.join("preview/data/visual-shards", file)).size);
+  assert.equal(recordShardSizes.length, 64);
+  assert.equal(sourceShardSizes.length, 64);
+  assert.equal(visualShardSizes.length, 64);
+  assert.ok(bytes + researchBytes < 1024 * 1024, "archive landing page initial data must stay below 1 MB");
+  assert.ok(Math.max(...recordShardSizes) < 512 * 1024, "each full-record shard must stay below 512 KB");
+  assert.ok(Math.max(...sourceShardSizes) < 256 * 1024, "each source shard must stay below 256 KB");
+  assert.ok(Math.max(...visualShardSizes) < 256 * 1024, "each visual shard must stay below 256 KB");
+  console.log("Map first-visit data: " + bytes + " bytes; archive landing data including research: " + (bytes + researchBytes) + " bytes; former initial archive datasets: " + canonicalBytes + " bytes; reduction: " + (100 - bytes / canonicalBytes * 100).toFixed(2) + "%.");
+  console.log("Lazy shard maxima: record " + Math.max(...recordShardSizes) + " bytes; source " + Math.max(...sourceShardSizes) + " bytes; visual " + Math.max(...visualShardSizes) + " bytes; search index " + fs.statSync("preview/data/search-index.json.gz").size + " bytes (loaded only when searching).");
 });

@@ -31,7 +31,7 @@ The Lucan to City Centre Core Bus Corridor EIAR identifies NIAH 11202027 as a c.
 ## Source register
 
 - NIAH 11201104, 11 Weirview: https://www.buildingsofireland.ie/buildings-search/building/11201104/11-weirview-laraghcon-lucan-co-dublin
-- NIAH 11201141, Lucan Demesne principal entrance: https://www.buildingsofireland.ie/buildings-search/building/11201141/lucan-house-demesme-main-street-lucan-demesme-lucan-co-dublin
+- NIAH 11201141, Lucan Demesne principal entrance: https://www.buildingsofireland.ie/buildings-search/building/11201141/lucan-house-demesne-main-street-lucan-demesme-lucan-co-dublin
 - NIAH 11201147, Lucan Demesne boundary wall: https://www.buildingsofireland.ie/buildings-search/building/11201147/lucan-house-lucan-demesne-lucan-co-dublin
 - NIAH 11202025, Avondale entrance gates: https://www.buildingsofireland.ie/buildings-search/building/11202025/avondale-old-lucan-road-quarryvale-dublin
 - NIAH 11202027, Quarryvale post box listing: https://www.buildingsofireland.ie/buildings-search/?county=&date_from=&date_to=&group=&location_type=building&query=lucan&search_page=10&type=

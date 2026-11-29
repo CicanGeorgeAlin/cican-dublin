@@ -1,0 +1,29 @@
+name: CICAN physical positioning audit
+on:
+  push:
+    branches:
+      - work/physical-positioning-audit
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  niah-footprint-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout positioning audit branch
+        uses: actions/checkout@v7
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check audit script syntax
+        run: node --check scripts/audit-niah-footprints.mjs
+      - name: Reconcile official Dublin NIAH building footprints
+        run: node scripts/audit-niah-footprints.mjs
+      - name: Upload read-only positioning audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: cican-niah-physical-positioning-audit
+          path: audit/niah-footprint-positioning-audit.json
+          if-no-files-found: error

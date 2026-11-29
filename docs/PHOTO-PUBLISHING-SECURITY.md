@@ -9,7 +9,7 @@
 3. Search for the existing archive record and select it.
 4. Confirm that the photograph was taken by the founder and may be published.
 5. Capture the photograph.
-6. The browser re-encodes it as WebP, with a 1,280 px maximum long edge, a 55 KB target and a 90 KB hard publication ceiling. Canvas re-encoding removes EXIF metadata.
+6. The browser re-encodes it as WebP, with a 1,280 px maximum long edge, a 55 KB target and a 80 KB hard publication ceiling. Canvas re-encoding removes EXIF metadata.
 7. The WebP file is uploaded under `assets/founder-photos/{object-id}/`.
 8. Its metadata is written to `data/photo-index/by-object/{object-id}.json`.
 9. The archive retrieves that small index only when the matching record is opened.
@@ -30,7 +30,7 @@ The archive no longer downloads a global photo manifest on startup. Opening a re
 
 ## Free-hosting budget
 
-V1 targets one primary founder photograph per archive record. The target image size is 55 KB; the hard ceiling is 90 KB. For 7,535 photographs:
+V1 targets one primary founder photograph per archive record. The target image size is 55 KB; the hard ceiling is 80 KB. For 7,535 photographs:
 
 - At the target: approximately 414 MB.
 - At the hard ceiling: approximately 678 MB.
@@ -44,7 +44,7 @@ V1 intentionally does not promise unlimited additional angles per location. A mu
 - Only existing archive IDs can be selected.
 - Maximum source file size: 15 MB.
 - Published image format: WebP.
-- Maximum published derivative: 90 KB.
+- Maximum published derivative: 80 KB.
 - EXIF metadata is removed during browser re-encoding.
 - Rights confirmation is required.
 - The GitHub token remains in page memory only.

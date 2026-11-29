@@ -33,7 +33,7 @@ jobs:
           if (!Array.isArray(catalogue) || !Array.isArray(report.records)) throw new Error('Catalogue or audit rows are not arrays.');
           if (report.catalogue_record_count !== catalogue.length) throw new Error('Catalogue count mismatch.');
           if (report.audit_row_count !== report.records.length) throw new Error('Audit row count mismatch.');
-          if (report.records.length < catalogue.length) throw new Error('At least one catalogue record has no positioning outcome.');
+          if (report.records.length !== catalogue.length) throw new Error('Audit must contain exactly one row per catalogue record.');
           const represented = new Set(report.records.map(row => row.registration_number));
           const catalogueRegs = catalogue.map(row => { const digits = String(row.national_inventory_reference ?? '').replace(/\\D/g, ''); return digits ? digits.padStart(8, '0') : null; }).filter(Boolean);
           const missing = [...new Set(catalogueRegs)].filter(reg => !represented.has(reg));

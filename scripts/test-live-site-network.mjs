@@ -7,9 +7,10 @@ const timeoutMs = 20000;
 async function get(url) {
   const response = await fetch(url, { signal: AbortSignal.timeout(timeoutMs), redirect: "follow" });
   assert.equal(response.ok, true, url + " returned HTTP " + response.status);
+  const style = url.includes("/styles/liberty") ? await response.clone().json() : null;
   const body = await response.arrayBuffer();
   assert.ok(body.byteLength > 0, url + " returned an empty response");
-  return { response, bytes: body.byteLength };
+  return { response, bytes: body.byteLength, style };
 }
 
 test("live GitHub Pages shell and critical assets survive three sequential network passes", { timeout: 120000 }, async () => {
@@ -49,7 +50,7 @@ test("live MapLibre CDN and OpenFreeMap style endpoints respond", { timeout: 600
   ];
   const results = await Promise.all(urls.map(get));
   assert.equal(results.length, urls.length);
-  const style = await results[2].response.json();
+  const style = results[2].style;
   assert.ok(style && typeof style.version === "number", "OpenFreeMap must return a style JSON document");
   console.log("Map dependencies:", results.map((item, index) => ({ url: urls[index], bytes: item.bytes })));
 });

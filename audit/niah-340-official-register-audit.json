@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:52:43.374Z",
+  "audited_at": "2026-11-29T00:54:12.634Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 7080,
-  "unique_archive_reference_count": 7080,
+  "archive_record_count": 7180,
+  "unique_archive_reference_count": 7180,
   "counts": {
-    "MATCHED": 7080
+    "MATCHED": 7180
   },
   "all_records_matched": true,
   "results": [
@@ -70811,6 +70811,1006 @@
       "status": "MATCHED",
       "official_name": "Tudor Lodge",
       "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6439",
+      "archive_name": "Physiology and Zoology Building",
+      "registration_number": "50020413",
+      "status": "MATCHED",
+      "official_name": "Physiology and Zoology Building",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6440",
+      "archive_name": "Glenarm",
+      "registration_number": "60230023",
+      "status": "MATCHED",
+      "official_name": "Glenarm",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6441",
+      "archive_name": "Clontarf Golf Club",
+      "registration_number": "50030292",
+      "status": "MATCHED",
+      "official_name": "Clontarf Golf Club",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6442",
+      "archive_name": "Cairnhill",
+      "registration_number": "60230047",
+      "status": "MATCHED",
+      "official_name": "Cairnhill",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6443",
+      "archive_name": "Phoenix Park — park",
+      "registration_number": "50060001",
+      "status": "MATCHED",
+      "official_name": "Phoenix Park",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6444",
+      "archive_name": "Iona",
+      "registration_number": "60230071",
+      "status": "MATCHED",
+      "official_name": "Iona",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6445",
+      "archive_name": "Phoenix Park — gate lodge (NIAH 50060014)",
+      "registration_number": "50060014",
+      "status": "MATCHED",
+      "official_name": "Phoenix Park",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0151",
+      "archive_name": "Ardmeen",
+      "registration_number": "60230081",
+      "status": "MATCHED",
+      "official_name": "Ardmeen",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6446",
+      "archive_name": "Phoenix Park — gate lodge (NIAH 50060016)",
+      "registration_number": "50060016",
+      "status": "MATCHED",
+      "official_name": "Phoenix Park",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6447",
+      "archive_name": "Deans Grange Cemetery",
+      "registration_number": "60230109",
+      "status": "MATCHED",
+      "official_name": "Deans Grange Cemetery",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0152",
+      "archive_name": "Park Superintendent's Lodge",
+      "registration_number": "50060030",
+      "status": "MATCHED",
+      "official_name": "Park Superintendent's Lodge",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6448",
+      "archive_name": "Glencullen Carnegie Free Library",
+      "registration_number": "60250024",
+      "status": "MATCHED",
+      "official_name": "Glencullen Carnegie Free Library",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6449",
+      "archive_name": "Phoenix Park School",
+      "registration_number": "50060042",
+      "status": "MATCHED",
+      "official_name": "Phoenix Park School",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6450",
+      "archive_name": "Greenfield House",
+      "registration_number": "60260006",
+      "status": "MATCHED",
+      "official_name": "Greenfield House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6451",
+      "archive_name": "People's Garden",
+      "registration_number": "50060075",
+      "status": "MATCHED",
+      "official_name": "People's Garden",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6452",
+      "archive_name": "Verney House",
+      "registration_number": "60260032",
+      "status": "MATCHED",
+      "official_name": "Verney House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0090",
+      "archive_name": "Carlisle Monument",
+      "registration_number": "50060077",
+      "status": "MATCHED",
+      "official_name": "Carlisle Monument",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6453",
+      "archive_name": "Mine Hill Lane — building misc (NIAH 60260048)",
+      "registration_number": "60260048",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6454",
+      "archive_name": "Saint Mary's Hospital",
+      "registration_number": "50060109",
+      "status": "MATCHED",
+      "official_name": "Saint Mary's Hospital",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6455",
+      "archive_name": "Sylvan Mount",
+      "registration_number": "60260063",
+      "status": "MATCHED",
+      "official_name": "Sylvan Mount",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6456",
+      "archive_name": "Phoenix Park — worker's house",
+      "registration_number": "50060114",
+      "status": "MATCHED",
+      "official_name": "Phoenix Park",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0153",
+      "archive_name": "Old Connaught House",
+      "registration_number": "60260075",
+      "status": "MATCHED",
+      "official_name": "Old Connaught House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0154",
+      "archive_name": "Saint Dominic's Secondary School",
+      "registration_number": "50060135",
+      "status": "MATCHED",
+      "official_name": "Saint Dominic's Secondary School",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6457",
+      "archive_name": "Graigueconna House",
+      "registration_number": "60260079",
+      "status": "MATCHED",
+      "official_name": "Graigueconna House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6458",
+      "archive_name": "Saint Finbarr's Boys National School",
+      "registration_number": "50060144",
+      "status": "MATCHED",
+      "official_name": "Saint Finbarr's Boys National School",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6459",
+      "archive_name": "Knocklinn",
+      "registration_number": "60260088",
+      "status": "MATCHED",
+      "official_name": "Knocklinn",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6460",
+      "archive_name": "6th Lock, Royal Canal",
+      "registration_number": "50060182",
+      "status": "MATCHED",
+      "official_name": "6th Lock, Royal Canal",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6461",
+      "archive_name": "Saint Columcille's Hospital",
+      "registration_number": "60260101",
+      "status": "MATCHED",
+      "official_name": "Saint Columcille's Hospital",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6462",
+      "archive_name": "13 Cabra Road — house (NIAH 50060220)",
+      "registration_number": "50060220",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6463",
+      "archive_name": "Saint Anne's",
+      "registration_number": "60260113",
+      "status": "MATCHED",
+      "official_name": "Saint Anne's",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6464",
+      "archive_name": "3 Cabra Road — house (NIAH 50060226)",
+      "registration_number": "50060226",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6465",
+      "archive_name": "Shanganagh Park",
+      "registration_number": "60260121",
+      "status": "MATCHED",
+      "official_name": "Shanganagh Park",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6466",
+      "archive_name": "Martin's Row — telephone box (NIAH 50060235)",
+      "registration_number": "50060235",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6467",
+      "archive_name": "Thomond",
+      "registration_number": "60260130",
+      "status": "MATCHED",
+      "official_name": "Thomond",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6468",
+      "archive_name": "Seán O’Casey House",
+      "registration_number": "50060280",
+      "status": "MATCHED",
+      "official_name": "Se�n O�Casey House",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6469",
+      "archive_name": "Clontra",
+      "registration_number": "60260139",
+      "status": "MATCHED",
+      "official_name": "Clontra",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6470",
+      "archive_name": "Saint Laurence's Church",
+      "registration_number": "50060307",
+      "status": "MATCHED",
+      "official_name": "Saint Laurence's Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6471",
+      "archive_name": "Corke Lodge",
+      "registration_number": "60260155",
+      "status": "MATCHED",
+      "official_name": "Corke Lodge",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6472",
+      "archive_name": "30 Main Street — house (NIAH 50060313)",
+      "registration_number": "50060313",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0155",
+      "archive_name": "Woodbrook",
+      "registration_number": "60260158",
+      "status": "MATCHED",
+      "official_name": "Woodbrook",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0156",
+      "archive_name": "Parkgate Street — gates/railings/walls (NIAH 50060346)",
+      "registration_number": "50060346",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6473",
+      "archive_name": "The Aske",
+      "registration_number": "60260166",
+      "status": "MATCHED",
+      "official_name": "The Aske",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0459",
+      "archive_name": "O'Connell School Hall",
+      "registration_number": "50060404",
+      "status": "MATCHED",
+      "official_name": "O'Connell School Hall",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6474",
+      "archive_name": "Craigholm",
+      "registration_number": "60260177",
+      "status": "MATCHED",
+      "official_name": "Craigholm",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6475",
+      "archive_name": "Monastery of Our Lady of Charity of the Refuge",
+      "registration_number": "50060466",
+      "status": "MATCHED",
+      "official_name": "Monastery of Our Lady of Charity of the Refuge",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6476",
+      "archive_name": "Ard-na-Chree",
+      "registration_number": "60260194",
+      "status": "MATCHED",
+      "official_name": "Ard-na-Chree",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-INF-0460",
+      "archive_name": "Clarke’s Bridge",
+      "registration_number": "50060476",
+      "status": "MATCHED",
+      "official_name": "Clarke�s Bridge",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6477",
+      "archive_name": "Brennanstown House",
+      "registration_number": "60260213",
+      "status": "MATCHED",
+      "official_name": "Brennanstown House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6478",
+      "archive_name": "220 Parnell Street — house (NIAH 50060493)",
+      "registration_number": "50060493",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6479",
+      "archive_name": "Tullybeg",
+      "registration_number": "60260231",
+      "status": "MATCHED",
+      "official_name": "Tullybeg",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6480",
+      "archive_name": "Comfort Keepers",
+      "registration_number": "50060557",
+      "status": "MATCHED",
+      "official_name": "Comfort Keepers",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6481",
+      "archive_name": "Cabinteely House",
+      "registration_number": "60260237",
+      "status": "MATCHED",
+      "official_name": "Cabinteely House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6482",
+      "archive_name": "Dublin Bus",
+      "registration_number": "50060601",
+      "status": "MATCHED",
+      "official_name": "Dublin Bus",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6483",
+      "archive_name": "Saint Brigid's Catholic Church",
+      "registration_number": "60260243",
+      "status": "MATCHED",
+      "official_name": "Saint Brigid's Catholic Church",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6484",
+      "archive_name": "Church of the Holy Family",
+      "registration_number": "50070048",
+      "status": "MATCHED",
+      "official_name": "Church of the Holy Family",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6485",
+      "archive_name": "Corrig More",
+      "registration_number": "60260249",
+      "status": "MATCHED",
+      "official_name": "Corrig More",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6486",
+      "archive_name": "Tír na nÓg",
+      "registration_number": "50070084",
+      "status": "MATCHED",
+      "official_name": "T�r na n�g",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6487",
+      "archive_name": "Woodfield",
+      "registration_number": "60260254",
+      "status": "MATCHED",
+      "official_name": "Woodfield",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6488",
+      "archive_name": "Arbour House",
+      "registration_number": "50070096",
+      "status": "MATCHED",
+      "official_name": "Arbour House",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6489",
+      "archive_name": "Thornhill",
+      "registration_number": "60280001",
+      "status": "MATCHED",
+      "official_name": "Thornhill",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6490",
+      "archive_name": "Military Heritage of Ireland Trust",
+      "registration_number": "50070103",
+      "status": "MATCHED",
+      "official_name": "Military Heritage of Ireland Trust",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6491",
+      "archive_name": "Glenfield",
+      "registration_number": "60280003",
+      "status": "MATCHED",
+      "official_name": "Glenfield",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6492",
+      "archive_name": "Arbour Hill Prison",
+      "registration_number": "50070105",
+      "status": "MATCHED",
+      "official_name": "Arbour Hill Prison",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6493",
+      "archive_name": "Vallombrosa",
+      "registration_number": "60280004",
+      "status": "MATCHED",
+      "official_name": "Vallombrosa",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6494",
+      "archive_name": "Saint Bricin's Military Hospital — stables",
+      "registration_number": "50070106",
+      "status": "MATCHED",
+      "official_name": "Saint Bricin's Military Hospital",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6495",
+      "archive_name": "Saint Bricin's Military Hospital — prison/jail",
+      "registration_number": "50070108",
+      "status": "MATCHED",
+      "official_name": "Saint Bricin's Military Hospital",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6496",
+      "archive_name": "Saint Bricin's Military Hospital — hospital/infirmary (NIAH 50070109)",
+      "registration_number": "50070109",
+      "status": "MATCHED",
+      "official_name": "Saint Bricin's Military Hospital",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6497",
+      "archive_name": "Saint Bricin's Military Hospital — hospital/infirmary (NIAH 50070110)",
+      "registration_number": "50070110",
+      "status": "MATCHED",
+      "official_name": "Saint Bricin's Military Hospital",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6498",
+      "archive_name": "Collins Barracks",
+      "registration_number": "50070165",
+      "status": "MATCHED",
+      "official_name": "Collins Barracks",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6499",
+      "archive_name": "The Glimmerman",
+      "registration_number": "50070187",
+      "status": "MATCHED",
+      "official_name": "The Glimmerman",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6500",
+      "archive_name": "Rhiannon",
+      "registration_number": "50070194",
+      "status": "MATCHED",
+      "official_name": "Rhiannon",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6501",
+      "archive_name": "115B North King Street — house (NIAH 50070195)",
+      "registration_number": "50070195",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6502",
+      "archive_name": "Focus Ireland",
+      "registration_number": "50070205",
+      "status": "MATCHED",
+      "official_name": "Focus Ireland",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6503",
+      "archive_name": "President's Hall, Law Society of Ireland",
+      "registration_number": "50070212",
+      "status": "MATCHED",
+      "official_name": "President's Hall, Law Society of Ireland",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6504",
+      "archive_name": "25 Benburb Street — house (NIAH 50070222)",
+      "registration_number": "50070222",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6505",
+      "archive_name": "Kelly Plastics",
+      "registration_number": "50070223",
+      "status": "MATCHED",
+      "official_name": "Kelly Plastics",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6506",
+      "archive_name": "Bargaintown — house (NIAH 50070236)",
+      "registration_number": "50070236",
+      "status": "MATCHED",
+      "official_name": "Bargaintown",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6507",
+      "archive_name": "Bargaintown — house (NIAH 50070237)",
+      "registration_number": "50070237",
+      "status": "MATCHED",
+      "official_name": "Bargaintown",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6508",
+      "archive_name": "3 Ellis Quay — house (NIAH 50070239)",
+      "registration_number": "50070239",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6509",
+      "archive_name": "4 Ellis Quay — house (NIAH 50070240)",
+      "registration_number": "50070240",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6510",
+      "archive_name": "Velo Sports",
+      "registration_number": "50070241",
+      "status": "MATCHED",
+      "official_name": "Velo Sports",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6511",
+      "archive_name": "Lalloo & Co. Solicitors",
+      "registration_number": "50070242",
+      "status": "MATCHED",
+      "official_name": "Lalloo & Co. Solicitors",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6512",
+      "archive_name": "6 Queen Street — house (NIAH 50070243)",
+      "registration_number": "50070243",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6513",
+      "archive_name": "Bargaintown — house (NIAH 50070245)",
+      "registration_number": "50070245",
+      "status": "MATCHED",
+      "official_name": "Bargaintown",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6514",
+      "archive_name": "Bargaintown — house (NIAH 50070247)",
+      "registration_number": "50070247",
+      "status": "MATCHED",
+      "official_name": "Bargaintown",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6515",
+      "archive_name": "Bargaintown — house (NIAH 50070248)",
+      "registration_number": "50070248",
+      "status": "MATCHED",
+      "official_name": "Bargaintown",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6516",
+      "archive_name": "Slovakpoint",
+      "registration_number": "50070249",
+      "status": "MATCHED",
+      "official_name": "Slovakpoint",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6517",
+      "archive_name": "41 Arran Quay — house (NIAH 50070250)",
+      "registration_number": "50070250",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6518",
+      "archive_name": "40 Arran Quay — house (NIAH 50070251)",
+      "registration_number": "50070251",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6519",
+      "archive_name": "Voodoo Card Club",
+      "registration_number": "50070252",
+      "status": "MATCHED",
+      "official_name": "Voodoo Card Club",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6520",
+      "archive_name": "The Waterfront",
+      "registration_number": "50070253",
+      "status": "MATCHED",
+      "official_name": "The Waterfront",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6521",
+      "archive_name": "Mr Tubs",
+      "registration_number": "50070254",
+      "status": "MATCHED",
+      "official_name": "Mr Tubs",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6522",
+      "archive_name": "Bank of Ireland",
+      "registration_number": "50070256",
+      "status": "MATCHED",
+      "official_name": "Bank of Ireland",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6523",
+      "archive_name": "Arran Chambers",
+      "registration_number": "50070264",
+      "status": "MATCHED",
+      "official_name": "Arran Chambers",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6524",
+      "archive_name": "Chancery House",
+      "registration_number": "50070270",
+      "status": "MATCHED",
+      "official_name": "Chancery House",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6525",
+      "archive_name": "Sin É",
+      "registration_number": "50070286",
+      "status": "MATCHED",
+      "official_name": "Sin �",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6526",
+      "archive_name": "Green Street — prison/jail (NIAH 50070301)",
+      "registration_number": "50070301",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6527",
+      "archive_name": "Saint Michan's Presbytery",
+      "registration_number": "50070303",
+      "status": "MATCHED",
+      "official_name": "Saint Michan's Presbytery",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6528",
+      "archive_name": "Saint Michan's Roman Catholic Church",
+      "registration_number": "50070304",
+      "status": "MATCHED",
+      "official_name": "Saint Michan's Roman Catholic Church",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6529",
+      "archive_name": "Saint Brendan's Hospital",
+      "registration_number": "50070338",
+      "status": "MATCHED",
+      "official_name": "Saint Brendan's Hospital",
+      "official_local_authority": "Dublin City Council",
       "official_county": "DUBLIN",
       "source_match_count": 1
     }

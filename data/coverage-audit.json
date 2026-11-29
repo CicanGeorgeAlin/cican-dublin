@@ -2,7 +2,7 @@
   "version": "1.0",
   "audited_on": "2026-11-29",
   "scope": "Dublin City and County Dublin",
-  "catalogue_total": 7400,
+  "catalogue_total": 7500,
   "administrative_assignment_status": "NOT_SPATIALLY_VERIFIED",
   "administrative_assignment_note": "No local-authority record counts are published in this audit. Postal-district labels cannot be substituted for point-in-polygon checks. The official 2026 polygon dataset has been identified; geometry import and spatial assignment await reuse-licence confirmation and a coordinate-precision review.",
   "local_authorities": [
@@ -108,7 +108,7 @@
     },
     {
       "name": "ASKE, County Dublin",
-      "record_count": 3,
+      "record_count": 4,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -264,7 +264,7 @@
     },
     {
       "name": "BALLYCORUS, County Dublin",
-      "record_count": 5,
+      "record_count": 6,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -432,7 +432,7 @@
     },
     {
       "name": "BRENANSTOWN, County Dublin",
-      "record_count": 7,
+      "record_count": 9,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -480,7 +480,7 @@
     },
     {
       "name": "Cabinteely, County Dublin",
-      "record_count": 11,
+      "record_count": 12,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -738,7 +738,7 @@
     },
     {
       "name": "CORK GREAT, County Dublin",
-      "record_count": 3,
+      "record_count": 4,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -846,7 +846,7 @@
     },
     {
       "name": "DEANSGRANGE, County Dublin",
-      "record_count": 11,
+      "record_count": 12,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -900,7 +900,7 @@
     },
     {
       "name": "Dublin 10",
-      "record_count": 18,
+      "record_count": 19,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -923,6 +923,12 @@
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
     {
+      "name": "Dublin 15",
+      "record_count": 1,
+      "status": "RESEARCH_IN_PROGRESS",
+      "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
+    },
+    {
       "name": "Dublin 17",
       "record_count": 8,
       "status": "RESEARCH_IN_PROGRESS",
@@ -930,7 +936,7 @@
     },
     {
       "name": "Dublin 2",
-      "record_count": 1936,
+      "record_count": 1969,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "Count reconciled from data/objects.json; includes Batch 139 parent buildings and individually catalogued micro-details. Coverage remains a sample, not exhaustive. Updated after NIAH Hybrid Batch 052; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 053; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 054; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 056; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 057; reconciled from data/objects.json. Count reconciled against complete master catalogue after Batch 130. Count reconciled against complete master catalogue after Batch 131."
     },
@@ -954,7 +960,7 @@
     },
     {
       "name": "Dublin 3",
-      "record_count": 273,
+      "record_count": 275,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "Count reconciled from data/objects.json; includes Batch 140 additions. Coverage remains a sample, not exhaustive. Updated after NIAH Hybrid Batch 052; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 053; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 054; reconciled from data/objects.json. Count reconciled against complete master catalogue after Batch 130. Count reconciled against complete master catalogue after Batch 131."
     },
@@ -972,7 +978,7 @@
     },
     {
       "name": "Dublin 6",
-      "record_count": 43,
+      "record_count": 44,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -984,7 +990,7 @@
     },
     {
       "name": "Dublin 8",
-      "record_count": 823,
+      "record_count": 860,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "Count reconciled from data/objects.json; sample only, not exhaustive. Updated after NIAH Hybrid Batch 052; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 053; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 054; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 055; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 056; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 057; reconciled from data/objects.json. Count reconciled against complete master catalogue after Batch 130. Count reconciled against complete master catalogue after Batch 131."
     },
@@ -996,7 +1002,7 @@
     },
     {
       "name": "Dublin 9",
-      "record_count": 234,
+      "record_count": 235,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "Count reconciled from data/objects.json after Discovery Batch 144; includes newly catalogued Botanic Gardens structures, a cemetery hydrant and John Kavanagh's. Coverage remains a sample, not exhaustive. Updated after NIAH Hybrid Batch 052; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 053; reconciled from data/objects.json. Updated after NIAH Hybrid Batch 054; reconciled from data/objects.json. Count reconciled against complete master catalogue after Batch 130. Count reconciled against complete master catalogue after Batch 131."
     },
@@ -1092,7 +1098,7 @@
     },
     {
       "name": "FOXROCK, County Dublin",
-      "record_count": 16,
+      "record_count": 17,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1110,7 +1116,7 @@
     },
     {
       "name": "GALLOPING GREEN SOUTH, County Dublin",
-      "record_count": 21,
+      "record_count": 23,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1326,13 +1332,13 @@
     },
     {
       "name": "KERRYMOUNT, County Dublin",
-      "record_count": 9,
+      "record_count": 11,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
     {
       "name": "KILBOGGET, County Dublin",
-      "record_count": 3,
+      "record_count": 4,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1356,7 +1362,7 @@
     },
     {
       "name": "KILGOBBIN, County Dublin",
-      "record_count": 7,
+      "record_count": 8,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1428,7 +1434,7 @@
     },
     {
       "name": "Kiltiernan latterly Kilternan, County Dublin",
-      "record_count": 21,
+      "record_count": 22,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1518,7 +1524,7 @@
     },
     {
       "name": "LOUGHLINSTOWN, County Dublin",
-      "record_count": 2,
+      "record_count": 3,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1680,7 +1686,7 @@
     },
     {
       "name": "Old Connaught, County Dublin",
-      "record_count": 16,
+      "record_count": 18,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1692,7 +1698,7 @@
     },
     {
       "name": "OLDCONNAUGHT, County Dublin",
-      "record_count": 6,
+      "record_count": 7,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -1944,13 +1950,13 @@
     },
     {
       "name": "Shankill, County Dublin",
-      "record_count": 22,
+      "record_count": 26,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
     {
       "name": "SHANKILL, County Dublin",
-      "record_count": 11,
+      "record_count": 12,
       "status": "RESEARCH_IN_PROGRESS",
       "coverage_note": "NIAH settlement or townland work-zone label; not a postal district or verified local-authority assignment. Count reconciled from data/objects.json."
     },
@@ -2186,7 +2192,7 @@
     "Dublin 24"
   ],
   "totals": {
-    "postal_districts_with_records": 355,
+    "postal_districts_with_records": 356,
     "local_authorities_with_verified_spatial_assignment": 0,
     "records_with_verified_local_authority_assignment": 0
   },
@@ -2266,6 +2272,7 @@
     "Batch 192 adds 100 source-derived NIAH Building Survey records. District labels are derived from official NIAH town or townland fields; they do not establish spatial local-authority assignment.",
     "Batch 193 adds 100 source-derived NIAH Building Survey records. District labels are derived from official NIAH town or townland fields; they do not establish spatial local-authority assignment.",
     "Batch 194 adds 100 source-derived NIAH Building Survey records. District labels are derived from official NIAH town or townland fields; they do not establish spatial local-authority assignment.",
-    "Batch 195 adds 100 source-derived NIAH Building Survey records. District labels are derived from official NIAH town or townland fields; they do not establish spatial local-authority assignment."
+    "Batch 195 adds 100 source-derived NIAH Building Survey records. District labels are derived from official NIAH town or townland fields; they do not establish spatial local-authority assignment.",
+    "Batch 196 adds 100 source-derived NIAH Building Survey records. District labels are derived from official NIAH town or townland fields; they do not establish spatial local-authority assignment."
   ]
 }

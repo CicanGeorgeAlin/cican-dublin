@@ -62,12 +62,15 @@ test("CICAN map opens the requested archive record and starts native pedestrian 
   assert.ok(app.includes('VALHALLA_ROUTE_ENDPOINT="https://valhalla1.openstreetmap.de/route"'));
   assert.ok(app.includes('addSource("cican-navigation-route"'));
   assert.ok(app.includes("navigation-steps"));
-  assert.ok(!app.includes("google.com/maps/dir/"));
+  assert.ok(app.includes("google.com/maps/dir/"), "the map detail must offer a separate Google Maps fallback");
+  assert.ok(app.includes("OPEN ARCHIVE COORDINATE IN GOOGLE MAPS"));
+  assert.ok(app.includes("OPEN REFERENCE POINT IN GOOGLE MAPS"));
+  assert.ok(app.includes("encodeURIComponent(Number(r.latitude)+\",\"+Number(r.longitude))"));
 });
 
 test("navigation release cache versions are present", () => {
   const sw = read("preview/service-worker.js");
   const rootSw = read("service-worker.js");
   assert.ok(sw.includes("cican-dublin-app-v72"));
-  assert.ok(rootSw.includes("cican-dublin-root-v31"));
+  assert.ok(rootSw.includes("cican-dublin-root-v32"));
 });

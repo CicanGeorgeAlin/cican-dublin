@@ -144,7 +144,7 @@ test("one-tap WALK THERE immediately switches to full-map navigation without a m
   assert.match(app,/discovery\.hidden=true/);
   assert.match(app,/if\(nav\)nav\.hidden=false/);
   assert.match(app,/if\(reopen\)reopen\.hidden=true/);
-  assert.match(app,/maximumAge:5000,timeout:12000/);
+  assert.match(app,/maximumAge:15000,timeout:60000/);
 });
 
 test("walking navigation uses shorter camera transitions for faster perceived response",()=>{

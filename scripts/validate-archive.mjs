@@ -104,7 +104,10 @@ assert.ok(rootServiceWorker.includes('"./index.html"')&&rootServiceWorker.includ
 assert.ok(rootServiceWorker.includes("const ARCHIVE_DATA_PATHS=new Set")&&rootServiceWorker.includes("const isArchiveData=ARCHIVE_DATA_PATHS.has(url.pathname)"),"Root service worker must correctly identify the explicit JSON archive paths.");
 assert.ok(mapApp.includes("const walk=isValidPoint(r)?")&&mapApp.includes("LOCATION NOT MAPPED"),"Unmapped records must never receive broken walking directions.");
 assert.ok(mapApp.includes('const DATA_URL="../data/niah-registered-objects.json"'),"Map must load the NIAH-only Stage 1 catalogue.");
-assert.ok(mapApp.includes("Promise.all([fetch(DATA_URL")&&mapApp.includes("fetch(SOURCES_URL")&&mapApp.includes("fetch(VISUALS_URL"),"Archive datasets must load concurrently to reduce initial wait time.");
+const archiveStartupStart=mapApp.indexOf("const archivePromise=Promise.all([");
+const archiveStartupEnd=archiveStartupStart<0?-1:mapApp.indexOf("]);",archiveStartupStart);
+const archiveStartup=archiveStartupStart<0||archiveStartupEnd<0?"":mapApp.slice(archiveStartupStart,archiveStartupEnd);
+assert.ok(archiveStartup.includes("fetch(DATA_URL")&&archiveStartup.includes("fetch(SOURCES_URL")&&archiveStartup.includes("fetch(VISUALS_URL"),"Archive datasets must load concurrently to reduce initial wait time.");
 assert.ok(mapApp.includes("editorial-photo-note")&&mapApp.includes("photo.licence"),"Photo details must display creator attribution and reuse licence.");
 assert.ok(mapApp.includes("const coordinateText=isValidPoint(r)?")&&mapApp.includes("NOT MAPPED · FIELD LOCATION NEEDED"),"Unmapped records must show a clear coordinate status instead of NaN.");
 assert.ok(mapApp.includes('mode==="field"?"Fieldwork planner."'),"The FIELD navigation mode must have its own clear heading.");

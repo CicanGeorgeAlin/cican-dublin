@@ -90,7 +90,7 @@ for(const photo of founderPhotos.photos){
  assert.ok(objectIds.has(photo.object_id),"Founder photo references missing archive object: "+photo.object_id);
  assert.equal(photo.mime_type,"image/webp","Founder photo must be WebP.");
  assert.equal(photo.exif_removed,true,"Public founder photo must have EXIF metadata removed.");
- assert.ok(photo.size_bytes<=92160,"Founder photo exceeds the 90 KB publication limit.");
+ assert.ok(photo.size_bytes<=81920,"Founder photo exceeds the 80 KB publication limit.");
  assert.equal(new URL(photo.image_url).protocol,"https:","Founder photo URL must use HTTPS.");
 }
 assert.equal(objectIds.size,visualIds.size,"Catalogue and visual inventory ID counts must match.");

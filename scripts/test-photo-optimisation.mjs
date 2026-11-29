@@ -21,7 +21,7 @@ test("photograph uploads directly to the repository after capture",()=>{
  assert.match(app,/login\/device\/code/);
  assert.match(app,/repository_id:REPOSITORY_ID/);
  assert.match(app,/assets\/founder-photos/);
- assert.match(app,/data\/founder-photos\.json/);
+ assert.match(app,/data\/founder-photos\.json/);\n assert.match(app,/base+"\\.webp"/);\n assert.doesNotMatch(app,/thumbnail_url|detail_url|thumbnail_size_bytes|detail_size_bytes/);
  assert.match(app,/FOUNDER_CREATED_PERMISSION_CONFIRMED/);
 });
 test("public archive displays uploaded founder photos against their selected record",()=>{

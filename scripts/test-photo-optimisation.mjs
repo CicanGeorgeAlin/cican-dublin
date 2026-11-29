@@ -39,7 +39,7 @@ test("uploads use per-location photo indexes and the existing GitHub Device Flow
 test("V1 enforces one primary founder photograph per archive record",()=>{
   assert.match(app,/one primary founder photograph/);
   assert.equal(indexSchema.properties.photos.maxItems,1);
-  assert.equal(photoSchema.properties.size_bytes.maximum,90*1024);
+  assert.equal(photoSchema.properties.size_bytes.maximum,80*1024);
 });
 
 test("archive fetches photo metadata only after a record is opened",()=>{

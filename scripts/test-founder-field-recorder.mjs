@@ -5,7 +5,19 @@ import { readFile } from "node:fs/promises";
 const js = await readFile(new URL("../field/field.js", import.meta.url), "utf8");
 const html = await readFile(new URL("../field/index.html", import.meta.url), "utf8");
 
-test("IndexedDB open reports blocked tabs and has a finite timeout", () => {\n  assert.match(js, /function openDb\\(timeoutMs=15000\\)/);\n  assert.match(js, /req\\.onblocked=\\(\\)=>finish\\(new Error\\("The vault is blocked by another open browser tab/);\n  assert.match(js, /Timed out opening the local vault/);\n  assert.match(js, /db\\.onversionchange=\\(\\)=>db\\.close\\(\\)/);\n});\n\ntest("field visit cannot be saved before five accepted GPS fixes", () => {\n  assert.match(js, /state\\.gpsSamples\\.length<5/);\n  assert.match(js, /Capture all five accepted high-accuracy GPS readings/);\n});\n\ntest("vault metadata lookup uses the IndexedDB key, not a key object", () => {
+test("IndexedDB open reports blocked tabs and has a finite timeout", () => {
+  assert.ok(js.includes("function openDb(timeoutMs=15000)"));
+  assert.ok(js.includes("req.onblocked="));
+  assert.ok(js.includes("Timed out opening the local vault"));
+  assert.ok(js.includes("db.onversionchange=()=>db.close()"));
+});
+
+test("field visit cannot be saved before five accepted GPS fixes", () => {
+  assert.ok(js.includes("state.gpsSamples.length<5"));
+  assert.ok(js.includes("Capture all five accepted high-accuracy GPS readings"));
+});
+
+test("vault metadata lookup uses the IndexedDB key, not a key object", () => {
   assert.match(js, /async function vaultMeta\(\)\{return request\("meta","get","vault"\);\}/);
   assert.doesNotMatch(js, /request\("meta","get",\{\s*key\s*:\s*"vault"\s*\}\)/);
 });

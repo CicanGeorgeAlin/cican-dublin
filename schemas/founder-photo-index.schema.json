@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cicangeorgealin.github.io/cican-dublin/schemas/founder-photo-index.schema.json",
+  "title": "CICAN Founder Photo Index",
+  "description": "A small per-location index fetched only when its matching archive record is opened.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "object_id", "photos"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "object_id": {"type": "string", "pattern": "^DUB-[A-Z]{3}-[0-9]{4,}$"},
+    "photos": {
+      "type": "array",
+      "maxItems": 1,
+      "items": {"$ref": "./founder-photo.schema.json"}
+    }
+  }
+}

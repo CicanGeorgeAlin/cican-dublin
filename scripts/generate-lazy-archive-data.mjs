@@ -62,6 +62,7 @@ const compactRecord = record => {
     verification_status: record.verification_status || "",
     photography_status: record.photography_status || "",
     historical_period: record.historical_period || "",
+    summary: (() => { const value = String(record.historical_description || "Historical research is in progress.").replace(/\\s+/g, " ").trim(); return value.length > 230 ? value.slice(0, 227).replace(/\\s+\\S*$/, "") + "…" : value; })(),
     national_inventory_reference: record.national_inventory_reference || "",
     national_grid_reference: record.national_grid_reference || "",
     feature_type: record.feature_type || "",

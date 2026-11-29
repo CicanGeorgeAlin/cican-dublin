@@ -83,7 +83,7 @@ test("lazy search index retains the searchable content and source metadata", () 
     assert.ok(text.includes(String(record.name || "").replace(/\s+/g, " ").trim().toLocaleLowerCase()), "search text includes record name: " + record.id);
     for (const id of record.sources || []) {
       const source = sourceById.get(id);
-      if (source?.name) assert.ok(text.includes(String(source.name).replace(/\\s+/g, " ").trim().toLocaleLowerCase()), "search text includes source title: " + record.id);
+      if (source?.name) assert.ok(text.includes(String(source.name).replace(/\s+/g, " ").trim().toLocaleLowerCase()), "search text includes source title: " + record.id);
     }
   }
 });

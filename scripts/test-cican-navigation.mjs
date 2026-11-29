@@ -304,3 +304,13 @@ test("walking route origin requires a fresh GPS fix with reported accuracy of 35
   assert.match(app, /gpsRouteOriginStatus\(origin\)/);
   assert.match(app, /state\.navigationPendingId&&gpsRouteOriginStatus\(state\.locationLastFix\)===null/);
 });
+
+test("live route progress pauses rather than advancing on GPS fixes worse than 35 metres", () => {
+  const start = app.indexOf("function updateNavigationProgress");
+  const end = app.indexOf("\\nfunction normalizeCompassHeading", start);
+  assert.ok(start >= 0 && end > start, "route progress handler must be present");
+  const handler = app.slice(start, end);
+  assert.ok(handler.indexOf("if(accuracy>35)") >= 0, "poor GPS accuracy must be gated");
+  assert.ok(handler.indexOf("if(accuracy>35)") < handler.indexOf("nearestRouteProgress("), "accuracy gate must run before route matching");
+  assert.match(handler, /WAITING FOR A MORE ACCURATE FIX/);
+});

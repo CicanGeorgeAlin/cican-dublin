@@ -1,0 +1,168 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-011",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five additional outside-footprint review-queue records examined against NIAH individual pages, official local-authority/planning material, historic mapping commentary and the current official footprint-audit output.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "NIAH page coordinate CRS is not explicitly stated on the individual pages reviewed. EPSG:29903 transformations are provisional. Footprint proximity is corroborative context only. A point just outside a polygon is not automatically wrong, especially for porches, wall-mounted or freestanding objects."
+  },
+  "records": [
+    {
+      "registration_number": "11204001",
+      "archive_id": "DUB-BLD-0469",
+      "archive_title": "Westonpark House, Celbridge Road, Backwestonpark",
+      "asset_form": "Detached three-bay two-storey c.1825 house on an L-plan, with canted bay windows, rear wing/veranda and separate estate buildings",
+      "current_catalogue_point_wgs84": {"latitude": 53.348959, "longitude": -6.494534},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11204001",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11204001/westonpark-house-celbridge-road-backwestonpark-co-dublin",
+        "source_detail": "NIAH describes the c.1825 detached house, its L-plan, canted bays, rear wing/veranda, rubble wall and gate piers. Published coordinate pair is 300409,234341; the individual page does not state its CRS.",
+        "raw_coordinates": {"easting": 300409, "northing": 234341, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.349997, "longitude": -6.492941, "distance_to_catalogue_point_m": 156.6}
+      },
+      "independent_historic_context": {
+        "source": "Ask About Ireland, Pre-1850 Houses in South Dublin — Aderrig / Westonpark House",
+        "source_url": "https://www.askaboutireland.ie/reading-room/history-heritage/architecture/pre-1850-houses-in-south-/aderrig/",
+        "source_detail": "The historical account says the house footprint is labelled 'House' on Duncan's 1821 map in Back Westown Demesne and is clearly labelled Westonpark House on Griffith's 1852 map. This supports the historic house identity and demesne context but does not independently establish a modern GPS coordinate."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 4,
+        "matched_footprints": [
+          {"object_id": 56197, "name": "Westonpark House", "boundary_distance_m": 153.9, "centroid_distance_m": 182.3},
+          {"object_id": 56198, "name": "Westonpark House", "boundary_distance_m": 150.3, "centroid_distance_m": 129.8},
+          {"object_id": 56200, "name": "Westonpark House", "boundary_distance_m": 44.3, "centroid_distance_m": 79.7},
+          {"object_id": 56202, "name": "Westonpark House", "boundary_distance_m": 0.2, "centroid_distance_m": 8.3, "centroid_wgs84": {"latitude": 53.3489323888, "longitude": -6.4946512708}}
+        ],
+        "point_polygon_relation": "OUTSIDE_ALL_POLYGONS_BY_MINIMUM_0.2M",
+        "note": "The current point is only 0.2 m from the boundary of one of four named Westonpark House polygons and 8.3 m from that polygon's centroid. The provisional NIAH page transform is 156.6 m from the current point and about 35.6 m from the nearest matched footprint centroid. Four estate polygons make it important to distinguish principal house, extensions and ancillary buildings."
+      },
+      "assessment": "SOURCE_COORDINATE_CONFLICT; CURRENT_POINT_STRONGLY_NEAR_ONE_NAMED_FOOTPRINT; MULTI_BUILDING_ESTATE_AND_CRS_REQUIRES_RECONCILIATION",
+      "recommended_action": "Do not move the current point. Compare all four polygons with the historic house footprint on Duncan's 1821 and Griffith's 1852 mapping, current aerial imagery and the NIAH map viewer. Confirm the page CRS and identify the principal c.1825 house separately from later/ancillary structures. Field-check the principal entrance or agreed building reference.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11208001",
+      "archive_id": "DUB-STR-0219",
+      "archive_title": "Newcastle North — cast-iron fountain / water pump",
+      "asset_form": "Freestanding cast-iron fountain or water pump, c.1880, with nozzle, side button, fluted shaft and acorn finial; painted green",
+      "current_catalogue_point_wgs84": {"latitude": 53.317034, "longitude": -6.494607},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11208001",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11208001/newcastle-north-newcastle-co-dublin",
+        "source_detail": "NIAH identifies the original and current use as a water pump and publishes 300373,230668. The page does not state its CRS. Provisional EPSG:29903 transform gives 53.317014,-6.494644, about 3.3 m from the current archive point.",
+        "raw_coordinates": {"easting": 300373, "northing": 230668, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.317014, "longitude": -6.494644, "distance_to_catalogue_point_m": 3.3}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56381,
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 1.3,
+        "nearest_centroid_distance_m_review_only": 54.2,
+        "note": "The matched footprint is not named for the pump and a building polygon is not the appropriate geometry for this freestanding micro-feature."
+      },
+      "assessment": "CURRENT_POINT_AND_PROVISIONAL_NIAH_POINT_AGREE_WITHIN_3.3M; BUILDING_FOOTPRINT_NOT_APPLICABLE_TO_PUMP",
+      "recommended_action": "Retain the current point provisionally. Field-check the actual pump base and maker's nameplate/inscription, confirm the pump survives, and record a GPS point at the pump itself. Do not use the unrelated building footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11361016",
+      "archive_id": "DUB-BLD-1041",
+      "archive_title": "Oatlands House — Gate Lodge No. 2, Luttrellstown Road",
+      "asset_form": "Detached two-bay single-storey c.1930 gate lodge with timber entrance porch, two-storey rear elevation and L-shaped roof",
+      "current_catalogue_point_wgs84": {"latitude": 53.365982, "longitude": -6.3788},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11361016",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11361016/oatlands-house-luttrellstown-road-diswellstown-co-dublin",
+        "source_detail": "NIAH identifies the original use as gate lodge, dates it c.1930 and publishes 307965,236283. The page does not state its CRS. Provisional EPSG:29903 transform gives 53.365952,-6.378862, about 5.3 m from the current point.",
+        "raw_coordinates": {"easting": 307965, "northing": 236283, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.365952, "longitude": -6.378862, "distance_to_catalogue_point_m": 5.3}
+      },
+      "independent_authority_evidence": {
+        "source": "Fingal County Council / ACSU Winterwood Archaeological and Cultural Heritage Impact Assessment, 2025",
+        "source_url": "https://planningapplicationie.s3.eu-west-1.amazonaws.com/projects/1132/documents/PM-SF-113%20CHIA%2024196%20Winterwood%20Report%20V3.pdf",
+        "source_detail": "The assessment separately lists NIAH 11361016 as Oatlands House Gate Lodge No.2 and reproduces its architectural description. Fingal's protected-structure schedule identifies Oatlands (RPS 737) on Luttrellstown Road, Diswellstown, with house, lodge, out-offices and gates."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60517,
+        "matched_footprint_name": "Oatlands",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 1.3,
+        "nearest_centroid_distance_m_review_only": 5.7,
+        "footprint_centroid_wgs84_review_only": {"latitude": 53.3659497116, "longitude": -6.3788670823},
+        "note": "The current point is approximately 1.3 m outside the footprint boundary and 5.7 m from its centroid. The provisional NIAH page transform is about 0.5 m from the footprint centroid."
+      },
+      "assessment": "CURRENT_AND_NIAH_PAGE_POINTS_WITHIN_APPROX_5M; NAMED_FOOTPRINT_AND_LOCAL_AUTHORITY_IDENTITY_CORROBORATE",
+      "recommended_action": "Retain the current point provisionally; the evidence is already tightly aligned. Field-check the lodge's entrance porch and footprint, and define whether the archive point denotes building centre or entrance. Do not shift the point simply to place it inside the polygon.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11359013",
+      "archive_id": "DUB-BLD-3078",
+      "archive_title": "19–20 Abbey Street, Howth",
+      "asset_form": "Pair of terraced double-pile three-bay two-storey houses, c.1820, with rear returns and later recessed garage extension to end house",
+      "current_catalogue_point_wgs84": {"latitude": 53.386729, "longitude": -6.065388},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11359013",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11359013/19-20-abbey-street-howth-howth-co-dublin",
+        "source_detail": "NIAH confirms the pair of c.1820 terraced houses and publishes 328770,239109. The page does not state its CRS. Provisional EPSG:29903 transform gives 53.386676,-6.065353, about 6.3 m from the current archive point.",
+        "raw_coordinates": {"easting": 328770, "northing": 239109, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.386676, "longitude": -6.065353, "distance_to_catalogue_point_m": 6.3}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60309,
+        "matched_footprint_address": "19 and 20, Abbey Street, Howth",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 0.2,
+        "nearest_centroid_distance_m_review_only": 4.1,
+        "footprint_centroid_wgs84_review_only": {"latitude": 53.3866943610, "longitude": -6.0653686782},
+        "note": "The single footprint represents a paired registration of two adjoining houses. It cannot establish which individual doorway or frontage should represent the combined NIAH record."
+      },
+      "assessment": "CURRENT_POINT_AND_PROVISIONAL_NIAH_PAGE_POINT_WITHIN_APPROX_6M; PAIRED_HOUSES_SHARE_ONE_ARCHIVE_REGISTRATION",
+      "recommended_action": "Retain the current point provisionally. Confirm the pair's combined footprint and determine a consistent reference (pair midpoint, shared frontage or one defined principal entrance). Preserve both house numbers and the single NIAH registration; do not split the record without a clear archive policy.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11305010",
+      "archive_id": "DUB-BLD-5988",
+      "archive_title": "Former Balbriggan Lifeboat Station, Bath Road, Tankardstown",
+      "asset_form": "Detached four-bay single-storey stone former lifeboat station, built 1889, with separate three-bay boathouse to east",
+      "current_catalogue_point_wgs84": {"latitude": 53.616124, "longitude": -6.183653},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11305010",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11305010/bath-road-tankardstown-balbriggan-dublin",
+        "source_detail": "NIAH describes the 1889 former lifeboat station and a separate smaller boathouse to the east. It publishes 320246,264439; CRS is not stated. Provisional EPSG:29903 transform gives 53.616153,-6.183693, about 4.2 m from the current archive point.",
+        "raw_coordinates": {"easting": 320246, "northing": 264439, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.616153, "longitude": -6.183693, "distance_to_catalogue_point_m": 4.2}
+      },
+      "independent_authority_evidence": {
+        "source": "Fingal Coastal Architecture Study and Fingal Way Constraints Study",
+        "source_urls": [
+          "https://www.fingal.ie/sites/default/files/2019-04/Fingal%20Coastal%20Architecture%20Study.pdf",
+          "https://www.fingal.ie/sites/default/files/2021-04/fcw-constraints-study.pdf"
+        ],
+        "source_detail": "Fingal's coastal study identifies the former Balbriggan lifeboat station as NIAH 11305010 and says it survives in derelict condition beside the Martello tower. The constraints study lists 11305010 in Tankardstown with type 'Lifeboat station' and ITM 720171,764458. That ITM coordinate is not directly interchangeable with the older NIAH page coordinate and should be transformed/compared under its confirmed CRS before use."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59595,
+        "matched_footprint_name": "Balbriggan Lifeboat Station (former)",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 0.4,
+        "nearest_centroid_distance_m_review_only": 2.7,
+        "footprint_centroid_wgs84_review_only": {"latitude": 53.6161296128, "longitude": -6.1836922489},
+        "note": "The current point is approximately 0.4 m outside the named footprint and 2.7 m from its centroid. The NIAH description includes a separate boathouse to the east, so the intended reference must be the main former station unless archive policy says otherwise."
+      },
+      "assessment": "CURRENT_AND_PROVISIONAL_NIAH_PAGE_POINTS_WITHIN_APPROX_4M; NAMED_FOOTPRINT_AND_FINGAL_HERITAGE_SOURCE_CORROBORATE; ADJACENT_BOATHOUSE_MUST_BE_DISTINGUISHED",
+      "recommended_action": "Retain the current point provisionally. Field-check the main station separately from the eastern boathouse and Martello tower; record which structure is represented by the registration. Do not force the point onto the footprint polygon edge.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Four records (11208001, 11361016, 11359013 and 11305010) show close agreement between the current archive point and provisional NIAH page coordinates, within approximately 3–6 m. Their near-boundary audit flags are likely geometry/asset-reference effects and are not evidence of substantial misplacement. Westonpark House (11204001) is a real source conflict: the current point is 0.2 m from one of four named estate footprints, while the provisional NIAH page coordinate is about 157 m away; the historic house and ancillary buildings must be distinguished before any change. No production coordinates or map pins were changed."
+}

@@ -120,6 +120,15 @@ test("the browser detail loader resolves full records, source references and vis
 });
 
 
+test("the standalone archive page inline application script parses", () => {
+  const archivePage = fs.readFileSync("archive.html", "utf8");
+  const scriptStart = archivePage.lastIndexOf("<script>");
+  const scriptEnd = archivePage.indexOf("</script>", scriptStart);
+  assert.ok(scriptStart >= 0 && scriptEnd > scriptStart, "archive application script must be present");
+  const script = archivePage.slice(scriptStart + "<script>".length, scriptEnd);
+  assert.doesNotThrow(() => new vm.Script(script, { filename: "archive.html inline application" }));
+});
+
 test("the separate archive catalogue resolves full records and linked evidence from the same shards", async () => {
   const archivePage = fs.readFileSync("archive.html", "utf8");
   const helperStart = archivePage.indexOf("const SHARD_COUNT=64;");

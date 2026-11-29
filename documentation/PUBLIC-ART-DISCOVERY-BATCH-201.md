@@ -16,9 +16,8 @@ The four-authority NIAH Building Survey reconciliation is complete, but it does 
 - Fields advertised by the source: object ID, name, title, description, location, year, latitude, longitude, ITM X and ITM Y.
 - Licence: Creative Commons Attribution 4.0 (CC BY 4.0).
 - CSV resource: https://data.smartdublin.ie/dataset/f8c55b67-ceba-4840-8df1-dd049ae91938/resource/6adbea73-c3c5-4bec-a614-61808738b8a6/download/sculpturetrail_dlr.csv
-- GeoJSON resource: https://data.smartdublin.ie/dataset/f8c55b67-ceba-4840-8df1-dd049ae91938/resource/8c72c7f7-3a4d-42c6-9c6a-c3b6d5f4bca3/download/sculpturetrail_dlr.geojson
 - Metadata page: https://data.gov.ie/en_GB/dataset/sculpture-trail-dlr/resource/6adbea73-c3c5-4bec-a614-61808738b8a6
-- Import rule: use the CSV/GeoJSON values as source-derived data, retain original coordinates and CRS metadata, preserve artist/title/description/year, deduplicate against the current master catalogue, and do not reuse any linked photographs without separate rights review.
+- Import rule: use the CSV values as source-derived data, retain original coordinates and CRS metadata, preserve artist/title/description/year, deduplicate against the current master catalogue, and do not reuse any linked photographs without separate rights review.
 
 The source metadata page explicitly states the 39-piece count, fields and CC BY 4.0 licence. Its data last-updated date is 8 October 2021; metadata was updated 19 June 2025. Do not describe the underlying 2021 records as newly surveyed in 2025.
 

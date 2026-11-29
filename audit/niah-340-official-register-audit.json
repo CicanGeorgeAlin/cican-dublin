@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-29T00:58:14.884Z",
+  "audited_at": "2026-11-29T00:59:40.161Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 7480,
-  "unique_archive_reference_count": 7480,
+  "archive_record_count": 7502,
+  "unique_archive_reference_count": 7502,
   "counts": {
-    "MATCHED": 7480
+    "MATCHED": 7502
   },
   "all_records_matched": true,
   "results": [
@@ -74811,6 +74811,226 @@
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6806",
+      "archive_name": "Irish Museum of Modern Art",
+      "registration_number": "50080074",
+      "status": "MATCHED",
+      "official_name": "Irish Museum of Modern Art",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6807",
+      "archive_name": "Torquay Road — post box (NIAH 60230027)",
+      "registration_number": "60230027",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6808",
+      "archive_name": "Church of Mary Immaculate",
+      "registration_number": "50080394",
+      "status": "MATCHED",
+      "official_name": "Church of Mary Immaculate",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6809",
+      "archive_name": "Primrose Cottage",
+      "registration_number": "60230052",
+      "status": "MATCHED",
+      "official_name": "Primrose Cottage",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-MON-0097",
+      "archive_name": "O'Donovan Rossa Memorial",
+      "registration_number": "50100312",
+      "status": "MATCHED",
+      "official_name": "O'Donovan Rossa Memorial",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6810",
+      "archive_name": "Deans Grange Cemetery",
+      "registration_number": "60230113",
+      "status": "MATCHED",
+      "official_name": "Deans Grange Cemetery",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6811",
+      "archive_name": "Catholic University School — house",
+      "registration_number": "50930307",
+      "status": "MATCHED",
+      "official_name": "Catholic University School",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6812",
+      "archive_name": "Woodford",
+      "registration_number": "60260067",
+      "status": "MATCHED",
+      "official_name": "Woodford",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6813",
+      "archive_name": "Department of Transport, Tourism and Sport — house (NIAH 50930313)",
+      "registration_number": "50930313",
+      "status": "MATCHED",
+      "official_name": "Department of Transport, Tourism and Sport",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6814",
+      "archive_name": "Beechlands",
+      "registration_number": "60260125",
+      "status": "MATCHED",
+      "official_name": "Beechlands",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6815",
+      "archive_name": "Department of Transport, Tourism and Sport — house (NIAH 50930314)",
+      "registration_number": "50930314",
+      "status": "MATCHED",
+      "official_name": "Department of Transport, Tourism and Sport",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6816",
+      "archive_name": "Shanganagh Castle",
+      "registration_number": "60260146",
+      "status": "MATCHED",
+      "official_name": "Shanganagh Castle",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6817",
+      "archive_name": "Department of Transport, Tourism and Sport — house (NIAH 50930315)",
+      "registration_number": "50930315",
+      "status": "MATCHED",
+      "official_name": "Department of Transport, Tourism and Sport",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6818",
+      "archive_name": "Woodbrook",
+      "registration_number": "60260162",
+      "status": "MATCHED",
+      "official_name": "Woodbrook",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6819",
+      "archive_name": "Catholic University School — church/chapel",
+      "registration_number": "50930318",
+      "status": "MATCHED",
+      "official_name": "Catholic University School",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6820",
+      "archive_name": "Askefield House",
+      "registration_number": "60260170",
+      "status": "MATCHED",
+      "official_name": "Askefield House",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6821",
+      "archive_name": "Leeson Lane — nurses' home (NIAH 50930319)",
+      "registration_number": "50930319",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6822",
+      "archive_name": "Tullow Church (Tullow)",
+      "registration_number": "60260182",
+      "status": "MATCHED",
+      "official_name": "Tullow Church (Tullow)",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6823",
+      "archive_name": "Sandwith Street Upper — garage (NIAH 50930340)",
+      "registration_number": "50930340",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6824",
+      "archive_name": "Verona",
+      "registration_number": "60260204",
+      "status": "MATCHED",
+      "official_name": "Verona",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-LND-0168",
+      "archive_name": "Glendruid",
+      "registration_number": "60260217",
+      "status": "MATCHED",
+      "official_name": "Glendruid",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-6825",
+      "archive_name": "Kylemore",
+      "registration_number": "60260257",
+      "status": "MATCHED",
+      "official_name": "Kylemore",
+      "official_local_authority": "Dun Laoghaire-Rathdown County Council",
       "official_county": "DUBLIN",
       "source_match_count": 1
     }

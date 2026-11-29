@@ -1,0 +1,38 @@
+{
+  "batch": "198",
+  "imported_at": "2026-11-29T00:59:28.576Z",
+  "registrations": [
+    "50080074",
+    "60230027",
+    "50080394",
+    "60230052",
+    "50100312",
+    "60230113",
+    "50930307",
+    "60260067",
+    "50930313",
+    "60260125",
+    "50930314",
+    "60260146",
+    "50930315",
+    "60260162",
+    "50930318",
+    "60260170",
+    "50930319",
+    "60260182",
+    "50930340",
+    "60260204",
+    "60260217",
+    "60260257"
+  ],
+  "authority_counts": {
+    "Dublin City Council": 10,
+    "Fingal County Council": 0,
+    "South Dublin County Council": 0,
+    "Dún Laoghaire-Rathdown County Council": 12
+  },
+  "master_count": 7622,
+  "public_niah_count": 7502,
+  "source_count": 7741,
+  "visual_count": 7622
+}

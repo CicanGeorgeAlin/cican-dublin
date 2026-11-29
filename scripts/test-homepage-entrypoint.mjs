@@ -30,4 +30,10 @@ test("standalone preview remains noindex to avoid duplicate public landing pages
   assert.match(previewPage, /<meta name="robots" content="noindex,follow">/);
 });
 
-test("public app and standalone map start without render-blocking MapLibre CDN tags", () => {\n  assert.doesNotMatch(home, /<script[^>]+src="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.doesNotMatch(home, /<link[^>]+href="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.doesNotMatch(previewPage, /<script[^>]+src="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.doesNotMatch(previewPage, /<link[^>]+href="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.match(previewPage, /app\\/app\\.js\\?v=gps-live-network-20261129/);\n});\n
+test("public app and standalone map start without render-blocking MapLibre CDN tags", () => {
+  assert.doesNotMatch(home, /<script[^>]+src="https:\/\/unpkg\.com\/maplibre-gl/);
+  assert.doesNotMatch(home, /<link[^>]+href="https:\/\/unpkg\.com\/maplibre-gl/);
+  assert.doesNotMatch(previewPage, /<script[^>]+src="https:\/\/unpkg\.com\/maplibre-gl/);
+  assert.doesNotMatch(previewPage, /<link[^>]+href="https:\/\/unpkg\.com\/maplibre-gl/);
+  assert.match(previewPage, /app\/app\.js\?v=gps-live-network-20261129/);
+});

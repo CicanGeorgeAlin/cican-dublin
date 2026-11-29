@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { gunzipSync } from "node:zlib";
+import vm from "node:vm";
 
 const root = process.cwd();
 const read = file => JSON.parse(gunzipSync(fs.readFileSync(path.join(root, file))).toString("utf8"));
@@ -89,6 +90,32 @@ test("lazy search index retains the searchable content and source metadata", () 
       if (source?.name) assert.ok(text.includes(String(source.name).replace(/\s+/g, " ").trim().toLocaleLowerCase()), "search text includes source title: " + record.id);
     }
   }
+});
+
+
+test("the browser detail loader resolves full records, source references and visual evidence from their shards", async () => {
+  const app = fs.readFileSync("preview/app/app.js", "utf8");
+  const helperStart = app.indexOf("function archiveShardFor(");
+  const fetchStart = app.indexOf("async function fetchGzipJson(", helperStart);
+  const loaderStart = app.indexOf("function loadArchiveShardNumber(", fetchStart);
+  const helperEnd = app.indexOf("function loadSearchIndex()", loaderStart);
+  assert.ok(helperStart >= 0 && fetchStart > helperStart && loaderStart > fetchStart && helperEnd > loaderStart);
+  const helperCode = app.slice(helperStart, fetchStart) + app.slice(loaderStart, helperEnd);
+  const sandbox = {
+    SHARD_COUNT: 64,
+    state: { shardCache: new Map(), detailCache: new Map() },
+    fetchGzipJson: async url => read("preview/data/" + url.replace("./data/", ""))
+  };
+  vm.runInNewContext(helperCode + "\nglobalThis.testLoadFullRecord=loadFullRecord;", sandbox);
+  const record = niah.find(item => Array.isArray(item.sources) && item.sources.length);
+  const bundle = await sandbox.testLoadFullRecord(record.id);
+  assert.equal(JSON.stringify(bundle.record), JSON.stringify(record));
+  const sourceById = new Map(sources.map(source => [source.id, source]));
+  const expectedSources = (record.sources || []).map(id => sourceById.get(id)).filter(Boolean);
+  assert.equal(JSON.stringify(bundle.sources), JSON.stringify(expectedSources));
+  const visualIds = [record.id, record.parent_id].filter(Boolean);
+  const expectedVisuals = Object.fromEntries(visuals.records.filter(item => visualIds.includes(item.record_id)).map(item => [item.record_id, item]));
+  assert.equal(JSON.stringify(bundle.visuals), JSON.stringify(expectedVisuals));
 });
 
 test("first-visit payload is only the compact map index, not the canonical 56 MB datasets", () => {

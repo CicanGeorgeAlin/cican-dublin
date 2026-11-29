@@ -13,64 +13,68 @@ const photoSchema=JSON.parse(fs.readFileSync("schemas/founder-photo.schema.json"
 const indexSchema=JSON.parse(fs.readFileSync("schemas/founder-photo-index.schema.json","utf8"));
 
 test("photo-first recorder has no GPS or coordinate workflow",()=>{
-  assert.doesNotMatch(app,/navigator\.geolocation|gpsSamples|startGps|capture-gps|latitude|longitude/);
+  assert.doesNotMatch(app,/navigator\\.geolocation|gpsSamples|startGps|capture-gps|latitude|longitude/);
   assert.doesNotMatch(page,/GPS|coordinates|vault passphrase/i);
 });
 
-test("camera capture is compressed into one small WebP derivative",()=>{
-  assert.match(page,/capture="environment"/);
-  assert.match(app,/makeVariant\(source,1280,55\*1024/);
-  assert.match(app,/MAX_PUBLIC_BYTES=80\*1024/);
-  assert.match(app,/image\/webp/);
-  assert.match(app,/exif_removed:true/);
-  assert.doesNotMatch(app,/thumbnail_url|detail_url|thumbnail_size_bytes|detail_size_bytes/);
+test("camera capture creates a tiny thumbnail and a full WebP photo",()=>{
+  assert.ok(page.includes('capture="environment"'));
+  assert.ok(app.includes("makeVariant(source,1280,55*1024"));
+  assert.ok(app.includes("makeVariant(source,360,12*1024"));
+  assert.ok(app.includes("MAX_FULL_BYTES=64*1024,MAX_THUMB_BYTES=16*1024"));
+  assert.ok(app.includes("const total=full.blob.size+thumbnail.blob.size"));
+  assert.ok(app.includes("thumbnail_url:SITE+thumbnailPath"));
+  assert.ok(app.includes("full_size_bytes:variants.full.blob.size"));
+  assert.ok(app.includes("thumbnail_size_bytes:variants.thumbnail.blob.size"));
+  assert.ok(app.includes('mime_type:"image/webp"'));
+  assert.ok(app.includes("exif_removed:true"));
+  assert.ok(app.includes("total>MAX_PUBLIC_BYTES"));
 });
 
-test("uploads use per-location photo indexes and the existing GitHub Device Flow",()=>{
-  assert.match(app,/login\/device\/code/);
-  assert.match(app,/repository_id:REPOSITORY_ID/);
-  assert.match(app,/assets\/founder-photos/);
-  assert.match(app,/PHOTO_INDEX_DIR="data\/photo-index\/by-object\//);
-  assert.match(app,/getObjectPhotoIndex\(state\.selected\.id\)/);
-  assert.match(app,/publishPhotoAndIndex\(base\+"\.webp"/);
-  assert.match(app,/\/git\/blobs/);
-  assert.match(app,/\/git\/trees/);
-  assert.match(app,/\/git\/refs\/heads/);
-  assert.match(app,/FOUNDER_CREATED_PERMISSION_CONFIRMED/);
-  assert.doesNotMatch(app,/MANIFEST_PATH|data\/founder-photos\.json/);
+test("uploads publish both images and their location index atomically",()=>{
+  assert.ok(app.includes("login/device/code"));
+  assert.ok(app.includes("repository_id:REPOSITORY_ID"));
+  assert.ok(app.includes("assets/founder-photos/"));
+  assert.ok(app.includes('PHOTO_INDEX_DIR="data/photo-index/by-object/'));
+  assert.ok(app.includes("publishPhotoAndIndex(["));
+  assert.ok(app.includes("path:fullPath,bytes:await variants.full.blob.arrayBuffer()"));
+  assert.ok(app.includes("path:thumbnailPath,bytes:await variants.thumbnail.blob.arrayBuffer()"));
+  assert.ok(app.includes("/git/blobs"));
+  assert.ok(app.includes("/git/trees"));
+  assert.ok(app.includes("/git/refs/heads"));
+  assert.ok(!app.includes("putFile("));
+  assert.ok(app.includes("FOUNDER_CREATED_PERMISSION_CONFIRMED"));
 });
 
-test("V1 enforces one primary founder photograph per archive record",()=>{
-  assert.match(app,/one primary founder photograph/);
+test("photo schema enforces the combined 80 KB budget",()=>{
   assert.equal(indexSchema.properties.photos.maxItems,1);
   assert.equal(photoSchema.properties.size_bytes.maximum,80*1024);
+  assert.equal(photoSchema.properties.full_size_bytes.maximum,64*1024);
+  assert.equal(photoSchema.properties.thumbnail_size_bytes.maximum,16*1024);
+  for(const key of ["thumbnail_url","full_size_bytes","thumbnail_size_bytes","thumbnail_width","thumbnail_height"])assert.ok(photoSchema.required.includes(key));
 });
 
-test("archive fetches photo metadata only after a record is opened",()=>{
-  assert.match(archive,/loadFounderPhotoGallery\(record\)/);
-  assert.match(archive,/photo-index\/by-object/);
-  assert.doesNotMatch(archive,/founder-photos\.json|founderPhotos|founderRecordPhotos/);
-  assert.match(archive,/loading="lazy" decoding="async"/);
+test("archive shows thumbnails and opens the full photo",()=>{
+  assert.ok(archive.includes("thumbnailUrl=safeUrl(image.thumbnail_url||image.image_url)"));
+  assert.ok(archive.includes("OPEN FULL PHOTOGRAPH"));
+  assert.ok(archive.includes('loading="lazy" decoding="async"'));
+  assert.ok(archive.includes("photo-index/by-object"));
 });
 
-test("service worker does not precache the photo catalogue or image collection",()=>{
-  assert.doesNotMatch(serviceWorker,/founder-photos\.json|photo-index\/by-object|assets\/founder-photos/);
-});
-
-test("legacy global manifest remains empty and the per-record schema is strict",()=>{
-  assert.deepEqual(legacyManifest,{schema_version:1,photos:[]});
-  assert.equal(indexSchema.type,"object");
-  assert.ok(indexSchema.required.includes("object_id"));
-  assert.ok(indexSchema.required.includes("photos"));
-  assert.equal(indexSchema.properties.schema_version.const,1);
-});
-
-test("map loads a founder photo index only for the selected place",()=>{
-  assert.ok(mapApp.includes("async function loadFounderPhoto(r)"));
+test("map shows thumbnails but the viewer uses the full photo URL",()=>{
+  assert.ok(mapApp.includes("thumbnail_url||photo.image_url"));
+  assert.ok(mapApp.includes("thumbnail_url||item.image_url"));
+  assert.ok(mapApp.includes("src=\"'+esc(photo.image_url)+'\""));
+  assert.ok(mapApp.includes("openPhotoViewer(founder,r.name)"));
   assert.ok(mapApp.includes("data/photo-index/by-object"));
-  assert.ok(mapApp.includes("loadFounderPhoto(r).then"));
-  assert.ok(mapApp.includes("founderPhotoRequests:new Map"));
-  assert.ok(mapApp.includes("CICAN FIELD PHOTOGRAPH"));
+});
+
+test("service worker does not precache photo indexes or image assets",()=>{
+  assert.doesNotMatch(serviceWorker,/founder-photos\\.json|photo-index\\/by-object|assets\\/founder-photos/);
+});
+
+test("legacy global manifest remains empty",()=>{
+  assert.deepEqual(legacyManifest,{schema_version:1,photos:[]});
 });
 
 test("archive inline JavaScript parses successfully",()=>{

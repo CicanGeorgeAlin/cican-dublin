@@ -31,8 +31,8 @@ jobs:
           node --check field/field.js
           node --check preview/service-worker.js
           node --check service-worker.js
-      - name: Test founder field recorder vault startup and caching
-        run: node --test scripts/test-founder-field-recorder.mjs
+      - name: Test photo-first automatic publishing and no-GPS workflow
+        run: node --test scripts/test-photo-optimisation.mjs
       - name: Test CICAN walking navigation UI and routing integration
         run: node --test scripts/test-cican-navigation.mjs
       - name: Test Stage 2 route progress, maneuver distance and ETA calculations

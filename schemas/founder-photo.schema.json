@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cicangeorgealin.github.io/cican-dublin/schemas/founder-photo.schema.json",
+  "title": "CICAN Founder Photograph",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "object_id",
+    "object_name",
+    "photographer",
+    "captured_at",
+    "mime_type",
+    "rights_status",
+    "exif_removed",
+    "image_url",
+    "size_bytes",
+    "width",
+    "height",
+    "target_met"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "object_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "object_name": {
+      "type": "string"
+    },
+    "photographer": {
+      "type": "string",
+      "const": "CICAN GEORGE ALIN"
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "caption": {
+      "type": "string",
+      "maxLength": 180
+    },
+    "mime_type": {
+      "type": "string",
+      "const": "image/webp"
+    },
+    "rights_status": {
+      "type": "string",
+      "const": "FOUNDER_CREATED_PERMISSION_CONFIRMED"
+    },
+    "exif_removed": {
+      "type": "boolean",
+      "const": true
+    },
+    "image_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://cicangeorgealin\\.github\\.io/cican-dublin/assets/founder-photos/"
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 225280
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "target_met": {
+      "type": "boolean"
+    }
+  }
+}

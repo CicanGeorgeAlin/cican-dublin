@@ -1,53 +1,157 @@
 (() => {
 "use strict";
-const $ = id => document.getElementById(id);
-const DB_NAME = "cican-founder-field-vault-v1";
-const DB_VERSION = 1;
-const CATALOGUE_URL = "../data/objects.json";
-const FOUNDER = "CICAN GEORGE ALIN";
-const MAX_PHOTOS = 6;
-const MAX_PHOTO_BYTES = 15 * 1024 * 1024;
-const state = { db:null, key:null, records:[], selected:null, gpsWatch:null, gpsSamples:[], photos:[], unlocked:false };
-const AUTHORITIES = ["Dublin City Council","Fingal County Council","South Dublin County Council","Dún Laoghaire-Rathdown County Council"];
-const text = (value) => String(value ?? "");
-const escapeHtml = value => text(value).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const median = values => { const a=values.filter(Number.isFinite).sort((x,y)=>x-y); if(!a.length)return null; const m=Math.floor(a.length/2); return a.length%2?a[m]:(a[m-1]+a[m])/2; };
-const uuid = () => crypto.randomUUID ? crypto.randomUUID() : Date.now().toString(36)+"-"+Math.random().toString(36).slice(2);
-const b64 = bytes => { let s=""; new Uint8Array(bytes).forEach(b=>s+=String.fromCharCode(b)); return btoa(s); };
-const unb64 = value => Uint8Array.from(atob(value),c=>c.charCodeAt(0));
-function status(message, kind="info"){ $("status").textContent=message; $("status").dataset.kind=kind; }
-function openDb(){ return new Promise((resolve,reject)=>{ const req=indexedDB.open(DB_NAME,DB_VERSION); req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains("meta"))db.createObjectStore("meta",{keyPath:"key"});if(!db.objectStoreNames.contains("records"))db.createObjectStore("records",{keyPath:"id"});if(!db.objectStoreNames.contains("photos"))db.createObjectStore("photos",{keyPath:"id"});};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error); }); }
-function request(store,operation="getAll",value){return new Promise((resolve,reject)=>{if(operation!=="get"&&operation!=="getAll"){reject(new Error("Unsupported IndexedDB read operation: "+operation));return;}let tx;try{tx=state.db.transaction(store,"readonly");const objectStore=tx.objectStore(store);const req=operation==="get"?objectStore.get(value):objectStore.getAll();req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);tx.onabort=()=>reject(tx.error||new Error("IndexedDB read transaction aborted"));}catch(error){reject(error);}});}
-function put(store,value){return new Promise((resolve,reject)=>{const tx=state.db.transaction(store,"readwrite");tx.objectStore(store).put(value);tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error);});}
-function clearStore(store){return new Promise((resolve,reject)=>{const tx=state.db.transaction(store,"readwrite");tx.objectStore(store).clear();tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});}
-async function deriveKey(passphrase,salt){const material=await crypto.subtle.importKey("raw",new TextEncoder().encode(passphrase),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:310000,hash:"SHA-256"},material,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);}
-async function encryptBytes(bytes){const iv=crypto.getRandomValues(new Uint8Array(12));const cipher=await crypto.subtle.encrypt({name:"AES-GCM",iv},state.key,bytes);return{iv:b64(iv),cipher:b64(cipher)};}
-async function decryptBytes(item){return crypto.subtle.decrypt({name:"AES-GCM",iv:unb64(item.iv)},state.key,unb64(item.cipher));}
-async function vaultMeta(){return request("meta","get","vault");}
-async function createVault(passphrase){const salt=crypto.getRandomValues(new Uint8Array(16));state.key=await deriveKey(passphrase,salt);const encrypted=await encryptBytes(new TextEncoder().encode("CICAN_FIELD_VAULT_OK"));await put("meta",{key:"vault",salt:b64(salt),iv:encrypted.iv,cipher:encrypted.cipher,created_at:new Date().toISOString(),version:1});}
-async function unlockVault(passphrase,meta){state.key=await deriveKey(passphrase,unb64(meta.salt));const plain=await decryptBytes({iv:meta.iv,cipher:meta.cipher});if(new TextDecoder().decode(plain)!=="CICAN_FIELD_VAULT_OK")throw Error("Vault verification failed");}
-async function encryptJson(value){return encryptBytes(new TextEncoder().encode(JSON.stringify(value)));}
-async function decryptJson(value){return JSON.parse(new TextDecoder().decode(await decryptBytes(value)));}
-async function unlockUi(){state.unlocked=true;$("lock-screen").hidden=true;$("recorder").hidden=false;$("vault-state").textContent="ENCRYPTED LOCAL VAULT UNLOCKED";await loadCatalogue();await loadSavedRecords();}
-async function loadCatalogue(){status("Loading official NIAH archive catalogue…");try{const response=await fetch(CATALOGUE_URL,{cache:"no-cache"});if(!response.ok)throw Error("Catalogue returned "+response.status);const data=await response.json();if(!Array.isArray(data))throw Error("Unexpected catalogue format");state.records=data;$("catalogue-count").textContent=data.length.toLocaleString()+" archive objects connected";status("Archive connected. Search for the object you have reached.","success");}catch(error){status("Could not load catalogue. Check mobile data and refresh. "+error.message,"error");}}
-async function loadSavedRecords(){const rows=await request("records");const decoded=[];for(const row of rows){try{decoded.push(await decryptJson(row));}catch(e){console.warn("A saved field record could not be decrypted",row.id);}}$("saved-count").textContent=decoded.length+" saved field visits";$("saved-list").innerHTML=decoded.sort((a,b)=>b.observed_at.localeCompare(a.observed_at)).map(r=>'<button class="saved-row" data-id="'+escapeHtml(r.id)+'"><b>'+escapeHtml(r.object_name||r.object_id)+'</b><small>'+escapeHtml(r.object_id)+' · '+new Date(r.observed_at).toLocaleString()+'</small><span>'+escapeHtml(r.condition_status||"Condition not assessed")+' · '+(r.gps_samples||[]).length+' GPS fixes · '+(r.photos||[]).length+' photos</span></button>').join("")||'<p class="muted">No field visits saved on this device yet.</p>';document.querySelectorAll(".saved-row").forEach(button=>button.addEventListener("click",()=>exportOne(button.dataset.id)));}
-function searchable(record){return [record.id,record.name,record.address,record.district,record.national_inventory_reference,record.local_authority,record.county,record.townland].map(text).join(" ").toLowerCase();}
-function searchCatalogue(){const q=$("object-search").value.trim().toLowerCase();const found=state.records.filter(r=>!q||searchable(r).includes(q)).slice(0,40);$("object-results").innerHTML=found.map(r=>'<button class="object-row" data-id="'+escapeHtml(r.id)+'"><b>'+escapeHtml(r.name||"Unnamed archive object")+'</b><small>'+escapeHtml(r.id)+' · NIAH '+escapeHtml(r.national_inventory_reference||"reference unavailable")+'</small><span>'+escapeHtml(r.address||r.district||"Address not recorded")+'</span></button>').join("")||'<p class="muted">No matching archive object. Try its NIAH registration number, name or address.</p>';document.querySelectorAll(".object-row").forEach(button=>button.addEventListener("click",()=>selectObject(button.dataset.id)));}
-function selectObject(id){const record=state.records.find(r=>r.id===id);if(!record)return;if(state.selected&&state.selected.id!==id){const dirty=state.gpsSamples.length||state.photos.length||$("notes").value.trim()||$("condition-notes").value.trim()||$("condition").value!=="NOT_ASSESSED"||$("access").value!=="NOT_ASSESSED";if(dirty&&!confirm("Discard unsaved fieldwork for the previously selected object?"))return;stopGps();state.gpsSamples=[];state.photos=[];renderPhotos();$("gps-result").innerHTML='<span class="muted">No GPS capture yet.</span>';$("gps-sample-count").textContent="0 / 5 accepted readings";$("notes").value="";$("condition-notes").value="";$("condition").value="NOT_ASSESSED";$("access").value="NOT_ASSESSED";$("point-represents").value="PHYSICAL_OBJECT_POINT";$("authority").value="NOT_SURE";}state.selected=record;$("selected-object").hidden=false;$("selected-name").textContent=record.name||"Unnamed archive object";$("selected-meta").textContent=[record.id,record.national_inventory_reference?"NIAH "+record.national_inventory_reference:null,record.address,record.district].filter(Boolean).join(" · ");$("selected-original-coords").textContent=record.latitude!==null&&record.latitude!==undefined&&record.longitude!==null&&record.longitude!==undefined&&Number.isFinite(Number(record.latitude))&&Number.isFinite(Number(record.longitude))?Number(record.latitude).toFixed(6)+", "+Number(record.longitude).toFixed(6):"No source coordinate recorded";$("field-form").hidden=false;$("object-results").innerHTML="";$("object-search").value=record.name||record.id;window.scrollTo({top:$("field-form").offsetTop-12,behavior:"smooth"});}
-function stopGps(){if(state.gpsWatch!==null){navigator.geolocation.clearWatch(state.gpsWatch);state.gpsWatch=null;}$("capture-gps").textContent="CAPTURE GPS READINGS";$("capture-gps").dataset.active="false";}
-function gpsFix(position){const c=position.coords;const sample={latitude:Number(c.latitude),longitude:Number(c.longitude),accuracy_m:Number(c.accuracy),timestamp:new Date(position.timestamp||Date.now()).toISOString(),altitude_m:Number.isFinite(c.altitude)?c.altitude:null,altitude_accuracy_m:Number.isFinite(c.altitudeAccuracy)?c.altitudeAccuracy:null};if(!Number.isFinite(sample.latitude)||!Number.isFinite(sample.longitude)||!Number.isFinite(sample.accuracy_m)||sample.accuracy_m<=0||Math.abs(sample.latitude)>90||Math.abs(sample.longitude)>180){status("GPS returned an invalid reading. Waiting for another fix.","error");return;}if(sample.accuracy_m>100){status("GPS accuracy is currently ±"+Math.round(sample.accuracy_m)+" m. Move to a clearer outdoor position and wait.","warning");return;}if(state.gpsSamples.some(s=>s.timestamp===sample.timestamp))return;state.gpsSamples.push(sample);const lat=median(state.gpsSamples.map(s=>s.latitude)),lon=median(state.gpsSamples.map(s=>s.longitude)),acc=median(state.gpsSamples.map(s=>s.accuracy_m));$("gps-result").innerHTML="<b>"+lat.toFixed(7)+", "+lon.toFixed(7)+"</b><span>Median of "+state.gpsSamples.length+" accepted fixes · median device-reported accuracy ±"+acc.toFixed(1)+" m</span><small>Latest fix: "+new Date(sample.timestamp).toLocaleTimeString()+"</small>";$("gps-sample-count").textContent=state.gpsSamples.length+" / 5 accepted readings";status("GPS fix "+state.gpsSamples.length+" of 5 captured.","success");if(state.gpsSamples.length>=5)stopGps();}
-function startGps(){if(!state.selected){status("Select an archive object first.","warning");return;}if(!navigator.geolocation){status("This browser does not provide geolocation.","error");return;}if(!isSecureContext){status("GPS capture requires the secure HTTPS website.","error");return;}state.gpsSamples=[];$("gps-result").innerHTML='<span class="muted">Waiting for an accurate position…</span>';$("gps-sample-count").textContent="0 / 5 accepted readings";$("capture-gps").textContent="STOP GPS CAPTURE";$("capture-gps").dataset.active="true";status("Requesting high-accuracy GPS. Stand safely near the object and wait for five readings…");try{state.gpsWatch=navigator.geolocation.watchPosition(gpsFix,error=>{if(error.code===1){stopGps();status("Location permission denied. Allow location access for this website in Android and Chrome settings.","error");}else status(error.code===3?"GPS timed out; still waiting. Keep the page open.":"GPS position unavailable. Move outdoors and try again.","warning");},{enableHighAccuracy:true,maximumAge:0,timeout:60000});}catch(error){stopGps();status("GPS could not start: "+error.message,"error");}}
-function fileToArrayBuffer(file){return file.arrayBuffer();}
-async function handlePhotos(files){const selected=[...files];if(state.photos.length+selected.length>MAX_PHOTOS){status("Maximum "+MAX_PHOTOS+" original photographs per field visit.","warning");return;}for(const file of selected){if(!file.type.startsWith("image/"))continue;if(file.size>MAX_PHOTO_BYTES){status(file.name+" exceeds 15 MB. Keep the original and choose a smaller export for this field visit.","warning");continue;}state.photos.push({id:uuid(),name:file.name,type:file.type,size:file.size,last_modified:file.lastModified,bytes:await fileToArrayBuffer(file)});}renderPhotos();$("photo-input").value="";}
-function renderPhotos(){$("photo-list").innerHTML=state.photos.map(p=>'<div class="photo-chip"><span>PHOTO</span><b>'+escapeHtml(p.name)+'</b><small>'+(p.size/1024/1024).toFixed(1)+' MB · original file</small><button type="button" data-remove-photo="'+p.id+'" aria-label="Remove '+escapeHtml(p.name)+'">REMOVE</button></div>').join("")||'<p class="muted">No photographs selected yet.</p>';document.querySelectorAll("[data-remove-photo]").forEach(b=>b.addEventListener("click",()=>{state.photos=state.photos.filter(p=>p.id!==b.dataset.removePhoto);renderPhotos();}));}
-async function saveVisit(){if(!state.selected){status("Select an archive object first.","warning");return;}if(!state.gpsSamples.length){status("Capture at least one GPS reading before saving this field visit.","warning");return;}const now=new Date().toISOString(),id="OBS-"+now.slice(0,10).replaceAll("-","")+"-"+uuid().slice(0,8).toUpperCase();const gpsLat=median(state.gpsSamples.map(s=>s.latitude)),gpsLon=median(state.gpsSamples.map(s=>s.longitude)),gpsAccuracy=median(state.gpsSamples.map(s=>s.accuracy_m));const photoMeta=[];for(const photo of state.photos){const encrypted=await encryptBytes(photo.bytes);await put("photos",{id:photo.id,iv:encrypted.iv,cipher:encrypted.cipher,name:photo.name,type:photo.type,size:photo.size});photoMeta.push({id:photo.id,name:photo.name,mime_type:photo.type,size_bytes:photo.size,role:"FOUNDER_ORIGINAL",rights_status:"FOUNDER_CREATED"});}
-const record={id,object_id:state.selected.id,object_name:state.selected.name||"",national_inventory_reference:state.selected.national_inventory_reference==null?null:String(state.selected.national_inventory_reference),observed_at:now,observer:FOUNDER,observation_method:"FOUNDER_FIELD_VISIT",observation_type:"COORDINATE",observation_types:["COORDINATE","CONDITION","ACCESS","PHOTOGRAPHY"],notes:$("notes").value.trim()||"Founder field visit recorded; see structured observations.",status:"RECORDED",latitude:gpsLat,longitude:gpsLon,coordinate_accuracy_m:gpsAccuracy,coordinate_method:"DEVICE_GPS",coordinate_samples:state.gpsSamples,point_represents:$("point-represents").value,condition_status:$("condition").value,condition_notes:$("condition-notes").value.trim(),access_status:$("access").value,observed_local_authority:$("authority").value,authority_assignment_status:"PENDING_OFFICIAL_BOUNDARY_CHECK",source_coordinate:{latitude:state.selected.latitude==null?null:Number(state.selected.latitude),longitude:state.selected.longitude==null?null:Number(state.selected.longitude),coordinate_status:state.selected.coordinate_status||"SOURCE_STATUS_NOT_READ"},gps_samples:state.gpsSamples,photos:photoMeta,review_status:"PENDING_FOUNDER_REVIEW",publicly_published:false};const encrypted=await encryptJson(record);await put("records",{id,object_id:record.object_id,observed_at:now,iv:encrypted.iv,cipher:encrypted.cipher});state.gpsSamples=[];state.photos=[];$("gps-result").innerHTML='<span class="muted">No GPS capture yet.</span>';$("gps-sample-count").textContent="0 / 5 accepted readings";$("notes").value="";$("condition-notes").value="";$("photo-list").innerHTML="";$("condition").value="NOT_ASSESSED";$("access").value="NOT_ASSESSED";$("point-represents").value="PHYSICAL_OBJECT_POINT";$("authority").value="NOT_SURE";status("Saved encrypted field visit "+id+". Original archive coordinates remain unchanged.","success");await loadSavedRecords();}
-async function exportOne(id){const row=await request("records","get",id);if(!row)return;const record=await decryptJson(row);const photos=[];for(const meta of record.photos||[]){const item=await request("photos","get",meta.id);if(item){const plain=await decryptBytes(item);photos.push({name:item.name,type:item.type,data_base64:b64(plain)});}}const bundle={format:"CICAN_FOUNDER_FIELD_HANDOFF_V1",exported_at:new Date().toISOString(),record,photos,warning:"This handoff file contains unencrypted personal field data and original photographs. Keep it private. It is for founder-controlled archive review and must not be published without review."};downloadJson(bundle,"cican-field-handoff-"+record.id+".json");status("Exported review handoff for "+record.object_id+". Keep the file private.","success");}
-function downloadJson(value,name){const blob=new Blob([JSON.stringify(value,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
-async function exportBackup(){const meta=await vaultMeta();const records=await request("records"),photos=await request("photos");const bundle={format:"CICAN_ENCRYPTED_FOUNDER_VAULT_V1",created_at:new Date().toISOString(),meta,records,photos};downloadJson(bundle,"cican-founder-vault-encrypted-backup.json");status("Encrypted vault backup downloaded. Store it somewhere safe.","success");}
-async function importBackup(file){const bundle=JSON.parse(await file.text());if(bundle.format!=="CICAN_ENCRYPTED_FOUNDER_VAULT_V1"||!bundle.meta||!Array.isArray(bundle.records)||!Array.isArray(bundle.photos))throw Error("This is not a CICAN encrypted vault backup.");if(await vaultMeta()){if(!confirm("Restore this backup and replace the encrypted vault currently stored in this browser?"))return;}await put("meta",bundle.meta);await clearStore("records");await clearStore("photos");for(const r of bundle.records)await put("records",r);for(const p of bundle.photos)await put("photos",p);status("Encrypted backup restored. Unlock using its original passphrase.","success");location.reload();}
-async function lockVault(){stopGps();state.key=null;state.unlocked=false;state.selected=null;state.photos=[];$("recorder").hidden=true;$("lock-screen").hidden=false;$("passphrase").value="";status("Vault locked on this device.");}
-function bind(){ $("object-search").addEventListener("input",searchCatalogue);$("capture-gps").addEventListener("click",()=>state.gpsWatch===null?startGps():stopGps());$("photo-input").addEventListener("change",e=>handlePhotos(e.target.files).catch(err=>status("Photo read failed: "+err.message,"error")));$("save-visit").addEventListener("click",()=>saveVisit().catch(err=>status("Could not save field visit: "+err.message,"error")));$("export-backup").addEventListener("click",()=>exportBackup().catch(err=>status("Backup failed: "+err.message,"error")));$("lock-button").addEventListener("click",lockVault);$("passphrase-form").addEventListener("submit",async e=>{e.preventDefault();const p=$("passphrase").value;if(p.length<12){status("Use at least 12 characters for your vault passphrase.","warning");return;}const button=$("create-or-unlock");button.disabled=true;button.textContent="OPENING VAULT…";try{const meta=await vaultMeta();if(!meta){await createVault(p);status("Encrypted founder vault created on this device.","success");}else await unlockVault(p,meta);await unlockUi();}catch(error){state.key=null;button.disabled=false;button.textContent="TRY AGAIN";status("Vault could not be opened: "+error.message+". Check the passphrase. Your encrypted records have not been changed.","error");console.error("CICAN vault unlock failed",error);}});$("backup-import").addEventListener("change",e=>{const f=e.target.files[0];if(f)importBackup(f).catch(err=>status("Backup restore failed: "+err.message,"error"));});$("export-all-handoffs").addEventListener("click",async()=>{const rows=await request("records");status("Export each visit from its saved-record entry. This avoids creating one enormous unencrypted file.","warning");if(rows.length===1)await exportOne(rows[0].id);});}
-async function init(){const button=$("create-or-unlock");button.disabled=true;button.textContent="CHECKING DEVICE…";if(!isSecureContext||!crypto.subtle||!indexedDB){$("vault-mode").textContent="This browser does not support secure local storage.";button.textContent="OPEN IN CHROME";status("This recorder requires HTTPS, Web Crypto and IndexedDB. Open the GitHub Pages address in Chrome.","error");return;}try{state.db=await openDb();const meta=await vaultMeta();$("vault-mode").textContent=meta?"Existing encrypted vault on this device":"No vault exists on this device yet";button.textContent=meta?"UNLOCK FOUNDER VAULT":"CREATE FOUNDER VAULT";bind();button.disabled=false;status("Secure local vault is ready on this device.","success");}catch(error){$("vault-mode").textContent="Secure local vault could not initialise.";button.textContent="RELOAD AFTER FIX";status("Vault initialisation failed: "+error.message+". Your existing encrypted records have not been changed.","error");console.error("CICAN field recorder initialisation failed",error);}}
-document.addEventListener("DOMContentLoaded",()=>init().catch(error=>status("Field recorder could not initialise: "+error.message,"error")));
+const $=id=>document.getElementById(id);
+const OWNER="CicanGeorgeAlin",REPO="cican-dublin",REPOSITORY_ID="1432305209",BRANCH="main";
+const SITE="https://cicangeorgealin.github.io/cican-dublin/";
+const CATALOGUE_URL="../data/niah-registered-objects.json";
+const MANIFEST_PATH="data/founder-photos.json";
+const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=220*1024;
+const state={records:[],selected:null,token:null,photos:[],deviceCode:null,pollTimer:null};
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cleanId=value=>String(value||"").replace(/[^A-Za-z0-9_-]/g,"-").slice(0,100);
+function status(message,kind="info"){$("status").textContent=message;$("status").dataset.kind=kind;}
+function authHeaders(){if(!state.token)throw Error("Connect GitHub before uploading.");return{"Authorization":"Bearer "+state.token,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"};}
+async function github(path,options={}){const response=await fetch("https://api.github.com"+path,{...options,headers:{...authHeaders(),...(options.headers||{})}});const data=await response.json().catch(()=>({}));if(!response.ok)throw Error(data.message||("GitHub API returned "+response.status));return data;}
+function bytesToBase64(buffer){const bytes=new Uint8Array(buffer);let binary="";const chunk=0x8000;for(let i=0;i<bytes.length;i+=chunk)binary+=String.fromCharCode(...bytes.subarray(i,Math.min(i+chunk,bytes.length)));return btoa(binary);}
+function textToBase64(value){return bytesToBase64(new TextEncoder().encode(value).buffer);}
+function base64ToText(value){const binary=atob(String(value||"").replace(/\s/g,""));const bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));return new TextDecoder().decode(bytes);}
+async function connect(){
+ const clientId=$("client-id").value.trim();if(!clientId){status("Enter the GitHub App Client ID first.","warning");$("client-id").focus();return;}
+ localStorage.setItem("cican-photo-client-id",clientId);
+ $("connect-github").disabled=true;$("connect-github").textContent="CONNECTING…";
+ try{
+  status("Requesting a secure one-time GitHub authorisation…");
+  const response=await fetch("https://github.com/login/device/code",{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({client_id:clientId,scope:"offline_access"})});
+  const device=await response.json();if(!response.ok||!device.device_code)throw Error(device.error_description||device.error||"GitHub device authorisation could not start.");
+  state.deviceCode=device.device_code;$("device-auth").hidden=false;$("user-code").textContent=device.user_code;$("verify-link").href=device.verification_uri||"https://github.com/login/device";$("auth-message").textContent="Code expires in about "+Math.round(device.expires_in/60)+" minutes. Approve the app, then leave this page open.";
+  status("Open GitHub, enter the displayed code and approve CICAN Dublin photo publishing.","warning");
+  pollToken(clientId,device.device_code,Math.max(5,device.interval||5),Date.now()+device.expires_in*1000);
+ }catch(error){$("connect-github").disabled=false;$("connect-github").textContent="CONNECT GITHUB";status("Connection could not start: "+error.message,"error");}
+}
+function pollToken(clientId,deviceCode,interval,expiresAt){
+ clearTimeout(state.pollTimer);
+ state.pollTimer=setTimeout(async()=>{
+  if(Date.now()>expiresAt){$("connect-github").disabled=false;$("connect-github").textContent="CONNECT GITHUB";$("auth-message").textContent="The code expired. Connect again to get a new code.";return;}
+  try{
+   const response=await fetch("https://github.com/login/oauth/access_token",{method:"POST",headers:{"Accept":"application/json","Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams({client_id:clientId,device_code:deviceCode,grant_type:"urn:ietf:params:oauth:grant-type:device_code",repository_id:REPOSITORY_ID})});
+   const data=await response.json();
+   if(data.access_token){state.token=data.access_token;clearTimeout(state.pollTimer);await verifyRepository();$("device-auth").hidden=true;$("connection-state").textContent="CONNECTED";$("connection-state").dataset.state="connected";$("connect-github").textContent="CONNECTED";$("connect-github").disabled=true;updateTakeButton();status("GitHub connected. Select a building and take your photograph.","success");return;}
+   if(data.error==="authorization_pending"){ $("auth-message").textContent="Waiting for your approval…";pollToken(clientId,deviceCode,interval,expiresAt);return;}
+   if(data.error==="slow_down"){pollToken(clientId,deviceCode,interval+5,expiresAt);return;}
+   if(data.error)throw Error(data.error_description||data.error);
+   pollToken(clientId,deviceCode,interval,expiresAt);
+  }catch(error){$("connect-github").disabled=false;$("connect-github").textContent="TRY CONNECTING AGAIN";status("GitHub authorisation failed: "+error.message,"error");}
+ },interval*1000);
+}
+async function verifyRepository(){
+ const data=await github("/repos/"+OWNER+"/"+REPO);
+ if(data.full_name!==OWNER+"/"+REPO)throw Error("The connected GitHub account cannot access the CICAN Dublin repository.");
+ if(data.permissions&&data.permissions.push===false)throw Error("The GitHub App needs Contents: Read and write permission on this repository.");
+}
+function searchable(r){return[r.id,r.name,r.address,r.district,r.national_inventory_reference,r.townland].map(x=>String(x??"")).join(" ").toLowerCase();}
+function renderSearch(){
+ const q=$("object-search").value.trim().toLowerCase();
+ const found=state.records.filter(r=>!q||searchable(r).includes(q)).slice(0,35);
+ $("object-results").innerHTML=found.map(r=>'<button class="object-row" type="button" data-id="'+esc(r.id)+'"><b>'+esc(r.name||"Unnamed archive entry")+'</b><small>'+esc(r.id)+' · '+(r.national_inventory_reference?"NIAH "+esc(r.national_inventory_reference):"Archive record")+'</small><span>'+esc([r.address,r.district].filter(Boolean).join(" · "))+'</span></button>').join("")||'<p class="muted">No matching archive entry. Try a street name or NIAH number.</p>';
+ document.querySelectorAll("[data-id]").forEach(button=>button.addEventListener("click",()=>selectObject(button.dataset.id)));
+}
+function selectObject(id){
+ const record=state.records.find(r=>r.id===id);if(!record)return;
+ state.selected=record;$("selected-object").hidden=false;$("selected-name").textContent=record.name||"Unnamed archive entry";$("selected-meta").textContent=[record.id,record.national_inventory_reference?"NIAH "+record.national_inventory_reference:null,record.address,record.district].filter(Boolean).join(" · ");
+ $("object-results").innerHTML="";$("object-search").value=record.name||record.id;$("photo-preview").hidden=true;$("photo-preview").innerHTML="";updateTakeButton();$("selected-object").scrollIntoView({behavior:"smooth",block:"center"});
+}
+function updateTakeButton(){$("take-photo").disabled=!(state.selected&&state.token&&$("rights-confirm").checked);$("take-photo").textContent=state.token?"TAKE PHOTOGRAPH":"CONNECT GITHUB TO UPLOAD";}
+function canvasBlob(canvas,quality){if(typeof canvas.convertToBlob==="function")return canvas.convertToBlob({type:"image/webp",quality});return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(Error("WebP encoding failed.")),"image/webp",quality));}
+async function decode(file){if(typeof createImageBitmap==="function")return createImageBitmap(file,{imageOrientation:"from-image"});const url=URL.createObjectURL(file);try{return await new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(Error("Could not read this photograph."));img.src=url;});}finally{URL.revokeObjectURL(url);}}
+async function makeVariant(source,maxEdge,targetBytes,initialQuality){
+ const sw=source.width||source.naturalWidth,sh=source.height||source.naturalHeight;if(!sw||!sh)throw Error("Photograph has invalid dimensions.");
+ let scale=Math.min(1,maxEdge/Math.max(sw,sh)),quality=initialQuality,last;
+ for(let attempt=0;attempt<14;attempt++){
+  const width=Math.max(1,Math.round(sw*scale)),height=Math.max(1,Math.round(sh*scale));
+  const canvas=typeof OffscreenCanvas==="function"?new OffscreenCanvas(width,height):document.createElement("canvas");canvas.width=width;canvas.height=height;
+  const ctx=canvas.getContext("2d",{alpha:false});if(!ctx)throw Error("Image compression is unavailable.");
+  ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality="high";ctx.drawImage(source,0,0,width,height);
+  const blob=await canvasBlob(canvas,quality);if(blob.type!=="image/webp")throw Error("This browser cannot create WebP files.");
+  last={blob,width,height,target_met:blob.size<=targetBytes};
+  if(blob.size<=targetBytes)return last;
+  if(quality>0.4)quality=Math.max(.4,quality-.08);else{scale*=.82;quality=initialQuality;}
+ }
+ if(last.blob.size>300*1024)throw Error("This image could not be reduced below 300 KB. Please retake it with less digital zoom.");
+ return last;
+}
+async function optimise(file){
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type))throw Error("Use a JPEG, PNG or WebP photograph.");
+ if(file.size>MAX_SOURCE_BYTES)throw Error("The original photo is over 15 MB. Reduce it on the phone and try again.");
+ const source=await decode(file);
+ try{
+  const image=await makeVariant(source,1280,55*1024,.70);
+  if(image.blob.size>MAX_PUBLIC_BYTES)throw Error("This photograph could not be reduced below 220 KB. Please retake it with less digital zoom.");
+  return{image};
+ }finally{if(typeof source.close==="function")source.close();}
+}
+async function getManifest(){
+ try{
+  const data=await github("/repos/"+OWNER+"/"+REPO+"/contents/"+MANIFEST_PATH+"?ref="+BRANCH);
+  if(data.encoding!=="base64"||!data.content)throw Error("The photo manifest is not readable.");
+  return{manifest:JSON.parse(base64ToText(data.content)),sha:data.sha};
+ }catch(error){if(String(error.message).includes("Not Found"))return{manifest:{schema_version:1,photos:[]},sha:null};throw error;}
+}
+async function putFile(path,bytesOrText,isText,message,sha){
+ const content=isText?textToBase64(bytesOrText):bytesToBase64(bytesOrText);
+ const body={message,content,branch:BRANCH};if(sha)body.sha=sha;
+ return github("/repos/"+OWNER+"/"+REPO+"/contents/"+path,{method:"PUT",body:JSON.stringify(body)});
+}
+async function uploadPhoto(file){
+ if(!state.selected)throw Error("Choose an archive entry first.");
+ if(!state.token)throw Error("Connect GitHub before uploading.");
+ if(!$("rights-confirm").checked)throw Error("Confirm that you took this photograph and have permission to publish it.");
+ $("take-photo").disabled=true;
+ try{
+  status("Compressing photograph into small WebP files…");
+  const variants=await optimise(file);
+  const id=new Date().toISOString().replace(/[-:.TZ]/g,"").slice(0,14)+"-"+crypto.randomUUID().slice(0,8);
+  const objectPath=cleanId(state.selected.id);
+  const base="assets/founder-photos/"+objectPath+"/"+id;
+  status("Uploading one compressed WebP photograph ("+Math.round(variants.image.blob.size/1024)+" KB)…");
+  await putFile(base+".webp",await variants.image.blob.arrayBuffer(),false,"Add founder photo for "+state.selected.id);
+  const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",image_url:SITE+base+".webp",size_bytes:variants.image.blob.size,width:variants.image.width,height:variants.image.height,target_met:variants.image.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
+  let saved=false,lastError;
+  for(let attempt=0;attempt<3&&!saved;attempt++){
+   const current=await getManifest();current.manifest.photos.unshift(photo);
+   try{await putFile(MANIFEST_PATH,JSON.stringify(current.manifest,null,2),true,"Publish founder photograph for "+state.selected.id,current.sha);saved=true;}
+   catch(error){lastError=error;if(!String(error.message).includes("sha")&&!String(error.message).includes("409"))throw error;}
+  }
+  if(!saved)throw lastError||Error("Photo files uploaded, but the public photo index could not be updated. Retry the upload index step.");
+  state.photos.unshift(photo);renderUploads();
+  $("photo-preview").hidden=false;$("photo-preview").innerHTML='<img src="'+esc(photo.image_url)+'" alt="Published photograph"><p>Published · '+Math.round(photo.size_bytes/1024)+' KB WebP</p>';
+  $("caption").value="";$("photo-input").value="";
+  status("Photograph published successfully. It will appear on the archive entry after GitHub Pages deploys.","success");
+ }finally{updateTakeButton();}
+}
+function renderUploads(){
+ $("upload-count").textContent=state.photos.length+" UPLOADED";
+ $("upload-list").innerHTML=state.photos.map(p=>'<a class="upload-row" href="'+esc(p.image_url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(p.image_url)+'" alt=""><span><b>'+esc(p.object_name||p.object_id)+'</b><small>'+new Date(p.captured_at).toLocaleString()+" · "+Math.round(p.size_bytes/1024)+" KB"+'</small></span><strong>OPEN ↗</strong></a>').join("")||'<p class="muted">Your successful uploads will appear here.</p>';
+}
+async function loadPublishedPhotos(){
+ try{const response=await fetch("../data/founder-photos.json",{cache:"no-cache"});if(!response.ok)throw Error("Photo index HTTP "+response.status);const data=await response.json();state.photos=Array.isArray(data.photos)?data.photos.slice(0,30):[];renderUploads();}
+ catch(error){console.warn("Published photo history could not be loaded",error);}
+}
+async function loadCatalogue(){
+ try{const response=await fetch(CATALOGUE_URL,{cache:"no-cache"});if(!response.ok)throw Error("Catalogue HTTP "+response.status);state.records=await response.json();$("catalogue-count").textContent=state.records.length.toLocaleString()+" ENTRIES";renderSearch();
+  const preselected=new URLSearchParams(location.search).get("object");if(preselected&&state.records.some(r=>r.id===preselected))selectObject(preselected);
+ }catch(error){status("The archive catalogue could not load: "+error.message,"error");}
+}
+function bind(){
+ $("save-client").addEventListener("click",()=>{const value=$("client-id").value.trim();if(!value){status("Paste the GitHub App Client ID first.","warning");return;}localStorage.setItem("cican-photo-client-id",value);status("Client ID saved on this device.","success");});
+ $("connect-github").addEventListener("click",connect);
+ $("object-search").addEventListener("input",renderSearch);
+ $("rights-confirm").addEventListener("change",updateTakeButton);
+ $("take-photo").addEventListener("click",()=>{if(!state.token){status("Connect GitHub first.","warning");return;}if(!state.selected){status("Choose a building first.","warning");return;}if(!$("rights-confirm").checked){status("Confirm the photo permission first.","warning");return;}$("photo-input").click();});
+ $("photo-input").addEventListener("change",async event=>{const file=event.target.files&&event.target.files[0];if(!file)return;try{await uploadPhoto(file);}catch(error){status("Upload failed: "+error.message,"error");}finally{$("photo-input").value="";updateTakeButton();}});
+}
+function init(){
+ $("client-id").value=localStorage.getItem("cican-photo-client-id")||"";
+ bind();loadCatalogue();loadPublishedPhotos();
+}
+init();
 })();

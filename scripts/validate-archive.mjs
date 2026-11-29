@@ -6,10 +6,12 @@ const root=process.cwd();
 const read=file=>fs.readFileSync(path.join(root,file),"utf8");
 const json=file=>JSON.parse(read(file));
 const cleanRef=value=>String(value??"").trim();
-const objects=json("data/objects.json"),pageObjects=json("data/niah-registered-objects.json"),sources=json("data/sources.json"),visual=json("data/visual-assets.json"),research=json("data/research.json"),investigation=json("data/investigation.json"),sourceSchema=json("schemas/source.schema.json"),evidenceClaims=json("data/evidence-claims.json"),fieldObservations=json("data/field-observations.json"),evidenceSchema=json("schemas/evidence-claim.schema.json"),observationSchema=json("schemas/field-observation.schema.json"),objectSchema=json("schemas/archive-object.schema.json"),taxonomy=json("data/taxonomy.json"),categories=json("data/categories.json"),taxonomySchema=json("schemas/taxonomy.schema.json"),categoriesSchema=json("schemas/categories.schema.json"),coverageZones=json("data/coverage-zones.json"),coverageAudit=json("data/coverage-audit.json"),coverageZonesSchema=json("schemas/coverage-zones.schema.json"),coverageAuditSchema=json("schemas/coverage-audit.schema.json");
+const objects=json("data/objects.json"),pageObjects=json("data/niah-registered-objects.json"),sources=json("data/sources.json"),visual=json("data/visual-assets.json"),founderPhotos=json("data/founder-photos.json"),founderPhotoSchema=json("schemas/founder-photo.schema.json"),research=json("data/research.json"),investigation=json("data/investigation.json"),sourceSchema=json("schemas/source.schema.json"),evidenceClaims=json("data/evidence-claims.json"),fieldObservations=json("data/field-observations.json"),evidenceSchema=json("schemas/evidence-claim.schema.json"),observationSchema=json("schemas/field-observation.schema.json"),objectSchema=json("schemas/archive-object.schema.json"),taxonomy=json("data/taxonomy.json"),categories=json("data/categories.json"),taxonomySchema=json("schemas/taxonomy.schema.json"),categoriesSchema=json("schemas/categories.schema.json"),coverageZones=json("data/coverage-zones.json"),coverageAudit=json("data/coverage-audit.json"),coverageZonesSchema=json("schemas/coverage-zones.schema.json"),coverageAuditSchema=json("schemas/coverage-audit.schema.json");
 assert.ok(Array.isArray(objects)&&objects.length>0,"Object catalogue must be a non-empty array.");
 assert.ok(Array.isArray(sources)&&sources.length>0,"Source catalogue must be a non-empty array.");
 assert.ok(Array.isArray(visual.records),"Visual inventory must contain a records array.");
+assert.ok(Array.isArray(founderPhotos.photos),"Founder photo manifest must contain a photos array.");
+assert.equal(founderPhotos.schema_version,1,"Founder photo manifest schema version must be 1.");
 function unique(values,label){const seen=new Set();for(const value of values){assert.ok(value,label+" contains an empty identifier.");assert.ok(!seen.has(value),label+" contains duplicate: "+value);seen.add(value);}return seen;}
 const objectIds=unique(objects.map(x=>x.id),"Object IDs"),sourceIds=unique(sources.map(x=>x.id),"Source IDs"),visualIds=unique(visual.records.map(x=>x.record_id),"Visual record IDs"),researchIds=unique(research.map(x=>x.id),"Research IDs");
 assert.ok(Array.isArray(taxonomy.category_codes)&&taxonomy.category_codes.length>0,"Taxonomy must define category codes.");
@@ -80,6 +82,15 @@ for(const item of research){
  for(const id of item.source_ids)assert.ok(sourceIds.has(id),"Research item "+item.id+" references missing source "+id+".");
 }
 assert.equal(objects.length,visual.records.length,"Every catalogue record must have exactly one visual inventory entry.");
+assert.equal(founderPhotoSchema.type,"object","Founder photo schema must be an object schema.");
+for(const photo of founderPhotos.photos){
+ for(const key of founderPhotoSchema.required)assert.ok(photo[key]!==undefined&&photo[key]!==null,"Founder photo "+photo.id+" is missing "+key+".");
+ assert.ok(objectIds.has(photo.object_id),"Founder photo references missing archive object: "+photo.object_id);
+ assert.equal(photo.mime_type,"image/webp","Founder photo must be WebP.");
+ assert.equal(photo.exif_removed,true,"Public founder photo must have EXIF metadata removed.");
+ assert.ok(photo.size_bytes<=225280,"Founder photo exceeds the 220 KB publication limit.");
+ assert.equal(new URL(photo.image_url).protocol,"https:","Founder photo URL must use HTTPS.");
+}
 assert.equal(objectIds.size,visualIds.size,"Catalogue and visual inventory ID counts must match.");
 for(const id of objectIds)assert.ok(visualIds.has(id),"Catalogue record has no visual inventory entry: "+id);
 assert.equal(visual.record_count,objects.length,"Visual inventory record_count must match the master catalogue.");
@@ -100,7 +111,7 @@ for(const stale of ["preview/data/objects.json","preview/data/sources.json","pre
 for(const [label,url] of [["object catalogue",'const DATA_URL="../data/niah-registered-objects.json";'],["source registry",'const SOURCES_URL="../data/sources.json";'],["visual inventory",'const VISUALS_URL="../data/visual-assets.json";']])assert.ok(mapApp.includes(url),"Map application must use the canonical root "+label+".");
 assert.ok(serviceWorker.includes('"../data/niah-registered-objects.json"')&&serviceWorker.includes('"../data/sources.json"')&&serviceWorker.includes('"../data/visual-assets.json"'),"App service worker must cache the canonical root data files.");
 assert.ok(mapApp.includes('navigator.serviceWorker.register("../service-worker.js",{scope:"../"})'),"Map app must register the root-scoped service worker so the public homepage is controlled.");
-assert.ok(rootServiceWorker.includes('"./index.html"')&&rootServiceWorker.includes('"./data/niah-registered-objects.json"')&&rootServiceWorker.includes('"./data/sources.json"')&&rootServiceWorker.includes('"./data/visual-assets.json"'),"Root service worker must cache the public homepage and canonical archive data.");
+assert.ok(rootServiceWorker.includes('"./index.html"')&&rootServiceWorker.includes('"./data/niah-registered-objects.json"')&&rootServiceWorker.includes('"./data/sources.json"')&&rootServiceWorker.includes('"./data/visual-assets.json"')&&rootServiceWorker.includes('"./data/founder-photos.json"'),"Root service worker must cache the public homepage and canonical archive data, including founder photos.");
 assert.ok(/isArchiveData=\/\\.json\$\/i/.test(rootServiceWorker),"Root service worker must correctly detect JSON archive requests.");
 assert.ok(mapApp.includes("const walk=isValidPoint(r)?")&&mapApp.includes("LOCATION NOT MAPPED"),"Unmapped records must never receive broken walking directions.");
 assert.ok(mapApp.includes('const DATA_URL="../data/niah-registered-objects.json"'),"Map must load the NIAH-only Stage 1 catalogue.");
@@ -161,7 +172,7 @@ if(mapFirstHome){
 }
 const archive=read("archive.html");
 for(const id of ["gallery","detail","detailBody","search","districtFilter","categoryFilter","pageSize","pagination"])assert.ok(archive.includes('id="'+id+'"'),"Archive page missing #"+id);
-assert.ok(archive.includes('Promise.all(["niah-registered-objects","sources","visual-assets","research"]'),"Archive must load the NIAH-only Stage 1 catalogue, sources, visuals and research.");
+assert.ok(archive.includes('Promise.all(["niah-registered-objects","sources","visual-assets","research","founder-photos"]'),"Archive must load the NIAH-only catalogue, sources, visuals, research and founder photos.");
 assert.ok(archive.includes("function renderResearch()"),"Archive must render the evidence-graded research feed.");
 assert.ok(archive.includes('id="research-feed"'),"Archive must expose the research feed.");
 assert.ok(archive.includes("visualAssets=visualData"),"Archive must assign visual inventory.");

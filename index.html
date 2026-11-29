@@ -3,22 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<base href="./preview/">
 <meta name="theme-color" content="#050505">
-<meta name="description" content="Explore Dublin’s historic places, architecture, monuments, streets and overlooked heritage details through the CICAN Dublin evidence-led visual archive.">
-<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://cicangeorgealin.github.io/cican-dublin/">
+<meta name="description" content="CICAN — A DUBLIN EXPERIENCE. Explore Dublin through an evidence-led heritage map, historic places, architecture and overlooked details.">
+<meta name="author" content="CICAN GEORGE ALIN">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CICAN DUBLIN — A Dublin Experience">
-<meta property="og:description" content="An evidence-led visual archive and interactive map of Dublin’s heritage.">
-<meta http-equiv="refresh" content="0;url=./preview/app.html">
-<title>CICAN DUBLIN — A Dublin Experience</title>
-<script>window.location.replace("./preview/app.html");</script>
+<meta property="og:site_name" content="CICAN — A DUBLIN EXPERIENCE">
+<meta property="og:url" content="https://cicangeorgealin.github.io/cican-dublin/">
+<meta property="og:image" content="https://cicangeorgealin.github.io/cican-dublin/assets/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CICAN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CICAN — A DUBLIN EXPERIENCE">
+<meta name="twitter:description" content="Discover Dublin’s historic places, architecture, streets and overlooked details through CICAN’s living heritage map and visual archive.">
+<meta name="twitter:image" content="https://cicangeorgealin.github.io/cican-dublin/assets/social-preview.png">
+<meta property="og:title" content="CICAN — A DUBLIN EXPERIENCE">
+<meta property="og:description" content="Discover Dublin’s historic places, architecture, streets and overlooked details through CICAN’s living heritage map and visual archive.">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.12.0/dist/maplibre-gl.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.12.0/dist/maplibre-gl.css"></noscript>
+<link rel="stylesheet" href="./app/app.css">
+<title>CICAN — A DUBLIN EXPERIENCE | Heritage Map &amp; Archive</title>
+<style>
+/* Minimal CICAN wordmark; keep the map and interactions as the focus. */
+.topbar{position:absolute;top:0;left:0;right:0;height:104px;min-height:104px;align-items:center;padding:0 24px;gap:8px;background:linear-gradient(180deg,#05050550 0%,#0505051c 58%,transparent 100%);border:0;backdrop-filter:blur(1.5px)}
+.brand{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-width:0;max-width:360px;text-decoration:none}
+.brand-emblem{display:block;width:38px;height:38px;flex:0 0 38px;filter:drop-shadow(0 0 10px #c8b58e22)}
+.brand-lockup{display:flex;flex-direction:column;gap:5px;min-width:0}
+.brand-wordmark{display:block;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px!important;font-weight:800!important;letter-spacing:.24em!important;line-height:1;color:#f5f5f5!important;text-shadow:0 0 12px #ffffff25!important}
+.brand-tagline{display:block;font-size:7px;font-weight:600;letter-spacing:.13em;line-height:1;color:#c8b58e;white-space:nowrap}
+.topbar-center{color:#e0e0e0;text-shadow:0 1px 5px #000}
+.brand-mark{box-shadow:0 0 24px #fff2}
+@media(max-width:850px){
+ .topbar{height:100px;min-height:100px;padding:0 14px;gap:8px}
+ .brand{max-width:calc(100vw - 112px)}
+ .brand-emblem{width:32px;height:32px;flex-basis:32px}
+ .brand-wordmark{font-size:12px!important;letter-spacing:.22em!important}
+ .brand-tagline{font-size:6px;letter-spacing:.1em}
+ .topbar-center{font-size:6px;letter-spacing:.04em}
+}
+@media(max-width:520px){.topbar-center{display:none}.brand{max-width:calc(100vw - 108px)}}
+@media(max-width:360px){
+ .topbar{padding:0 10px}
+ .brand{max-width:calc(100vw - 96px)}
+}
+/* The public homepage opens directly into the living map. */
+.atlas-intro{display:none!important}
+.icon-button{box-shadow:0 8px 28px #0008}
+@media(max-width:850px){.discovery-panel{bottom:54px!important}.discovery-panel.detail-open{display:flex!important;bottom:54px!important;width:100%;height:calc(100% - 112px);max-height:none;border-radius:16px 16px 0 0}}
+ .panel-seo-links{font-size:11px;line-height:1.6;margin:9px 0 0;color:#8d8d8d}.panel-seo-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}.panel-seo-links a:hover{color:#fff}
+
+/* CICAN is a text-only wordmark. The tagline shares its typeface and white colour. */
+.brand{display:flex!important;align-items:flex-start!important;justify-content:flex-start!important;gap:0!important;text-decoration:none!important}
+.brand-emblem,.cican-emblem,.atlas-brand-mark{display:none!important}
+.brand-lockup{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:5px!important;min-width:0}
+.brand-wordmark{display:block!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:13px!important;font-weight:800!important;letter-spacing:.24em!important;line-height:1!important;color:#fff!important;text-shadow:0 0 12px #ffffff25!important}
+.brand-tagline{display:block!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:8px!important;font-weight:800!important;letter-spacing:.16em!important;line-height:1.2!important;color:#fff!important;white-space:nowrap}
+.brand-lockup small{display:block!important;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:8px!important;font-weight:800!important;letter-spacing:.16em!important;line-height:1.2!important;color:#fff!important;white-space:nowrap}
+.atlas-intro-brand{display:flex;align-items:center;gap:0}
+.atlas-intro-brand>span:last-child{display:flex;flex-direction:column;gap:5px}
+.atlas-intro-brand b{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:800;letter-spacing:.24em;color:#fff}
+.atlas-intro-brand small{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:8px;font-weight:800;letter-spacing:.16em;color:#fff}
+@media(max-width:850px){.brand-wordmark{font-size:12px!important}.brand-tagline,.brand-lockup small{font-size:7px!important}}
+
+
+/* CICAN text-only identity: stronger all-caps tagline, no emblem. */
+.brand{display:flex!important;align-items:flex-start!important;gap:0!important;text-decoration:none!important}
+.brand-emblem,.cican-emblem,.atlas-brand-mark{display:none!important}
+.brand-lockup{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:6px!important}
+.brand-wordmark{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:14px!important;font-weight:850!important;letter-spacing:.24em!important;line-height:1!important;color:#fff!important;text-shadow:0 0 16px #ffffff45!important}
+.brand-tagline{display:block!important;font-family:"Arial Narrow","Helvetica Neue",Arial,sans-serif!important;font-size:10px!important;font-weight:900!important;letter-spacing:.19em!important;line-height:1.2!important;color:#fff!important;text-shadow:0 0 13px #ffffff55,0 1px 8px #000!important;white-space:nowrap}
+.atlas-intro-brand{display:flex;align-items:center;gap:0}
+.atlas-intro-brand>span:last-child{display:flex;flex-direction:column;gap:6px}
+.atlas-intro-brand b{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:850;letter-spacing:.24em;color:#fff}
+.atlas-intro-brand small{font-family:"Arial Narrow","Helvetica Neue",Arial,sans-serif;font-size:10px;font-weight:900;letter-spacing:.19em;color:#fff;text-shadow:0 0 13px #ffffff55}
+@media(max-width:850px){.brand-wordmark{font-size:13px!important}.brand-tagline{font-size:9px!important}.atlas-intro-brand small{font-size:9px!important}}
+
+</style>
 </head>
-<body style="margin:0;background:#050505;color:#fff;font-family:system-ui,sans-serif;min-height:100vh;display:grid;place-items:center">
-<main style="padding:2rem;text-align:center">
-<p style="letter-spacing:.24em;font-weight:800">CICAN</p>
-<p>Opening the Dublin heritage atlas…</p>
-<p><a style="color:#fff" href="./preview/app.html">Open the CICAN Dublin map</a></p>
+<body>
+<div class="app-shell">
+<section class="atlas-intro" id="atlas-intro" aria-labelledby="atlas-title">
+ <div class="atlas-intro-grid" aria-hidden="true"></div>
+ <div class="atlas-intro-content">
+  <div class="atlas-intro-brand"><span><b>CICAN</b><small>A DUBLIN EXPERIENCE</small></span></div>
+  <p class="atlas-kicker"><span></span> A CITY OF STORIES, DETAIL BY DETAIL</p>
+  <h1 id="atlas-title">CICAN<br><em>A DUBLIN EXPERIENCE</em></h1>
+  <p class="atlas-intro-copy">Every street holds a story. Every stone has a past. Open the map and discover the details that make this city extraordinary.</p>
+  <div class="atlas-intro-bottom">
+   <button class="atlas-enter" id="enter-atlas" type="button"><span>OPEN THE ATLAS</span><b>↗</b></button>
+   <div class="atlas-intro-meta"><span id="intro-record-count">A GROWING CITY DISCOVERY PROJECT</span><span>53°20′N&nbsp; 6°15′W</span></div>
+  </div>
+ </div>
+ <div class="atlas-intro-caption"><span>THE CITY, REMEMBERED</span><span>CREATED BY CICAN GEORGE ALIN</span></div>
+</section>
+
+<header class="topbar">
+ <a class="brand" href="https://cicangeorgealin.github.io/cican-dublin/" aria-label="CICAN — A DUBLIN EXPERIENCE"><span class="brand-lockup"><span class="brand-wordmark">CICAN</span><span class="brand-tagline">A DUBLIN EXPERIENCE</span></span></a>
+ <div class="topbar-center"><span class="live-dot"></span><span id="catalogue-status">CONNECTING TO CICAN</span></div>
+ <button class="icon-button desktop-mode-button" id="saved-mode-toggle" type="button" title="Open saved places" aria-label="Open saved places" aria-pressed="false">♡</button><button class="icon-button" id="locate-button" type="button" title="Centre map on my location" aria-label="Centre map on my location">⌖</button>
+</header>
+<main class="workspace">
+ <section class="map-stage" aria-label="Interactive heritage map">
+  <div id="map" role="application" aria-label="Map of Dublin heritage locations"></div>
+  <section id="location-peek" class="location-peek" hidden aria-live="polite"></section>
+  <div class="map-overlay top-left">
+   <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Find a place, street or detail…" autocomplete="off"><kbd>/</kbd></label>
+   <div class="filter-row">
+    <select id="category-filter" aria-label="Filter by category"><option value="">All discoveries</option></select>
+    <select id="district-filter" aria-label="Filter by district"><option value="">All districts</option></select>
+   </div>
+  </div>
+  <div class="map-overlay map-legend"><span><i class="dot verified"></i> DOCUMENTED</span><span><i class="dot partial"></i> IN REVIEW</span></div>
+  
+ </section>
+ <aside class="discovery-panel" id="discovery-panel">
+  <button class="panel-grip" id="panel-grip" type="button" aria-label="Expand discovery panel" aria-expanded="false"><span></span></button>
+  <div class="panel-head"><div><p class="eyebrow">THE CITY, DETAIL BY DETAIL</p><h2 id="panel-title">CICAN — A DUBLIN EXPERIENCE</h2><p class="panel-intro" id="panel-intro">Explore Dublin’s historic buildings, streets, monuments and overlooked details through an independent, evidence-led visual heritage archive created by CICAN GEORGE ALIN. Browse researched places, source references, mapped locations and fieldwork notes.</p><p class="panel-seo-links"><a href="https://cicangeorgealin.github.io/cican-dublin/archive.html">Browse the Dublin heritage archive</a><span aria-hidden="true"> · </span><a href="https://cicangeorgealin.github.io/cican-dublin/about.html">About CICAN DUBLIN</a></p><div class="archive-stats" id="archive-stats" aria-live="polite"><span><b>—</b><small>CATALOGUE RECORDS</small></span><i></i><span><b>—</b><small>DOCUMENTED</small></span><i></i><span><b>—</b><small>IN REVIEW</small></span></div></div><button class="panel-close" id="close-detail" type="button" aria-label="Close detail" hidden>×</button></div>
+  <div class="panel-toolbar" id="panel-toolbar"><span id="result-count">LOADING ARCHIVE</span><div class="toolbar-actions"><button id="nearby-button" class="text-button" type="button">⌖ NEAR ME</button><button id="saved-toggle" class="text-button" type="button">♡ SAVED</button></div></div>
+  <div id="results" class="results" aria-live="polite"><div class="loading">Loading Dublin discoveries…</div></div>
+  <section id="detail-view" class="detail-view" hidden></section>
+  <div class="panel-footer"><span>CREATED BY <b>CICAN GEORGE ALIN</b></span><span>LEAVE NO DETAIL UNNOTICED</span></div>
+ </aside>
 </main>
+<nav class="bottom-nav" aria-label="Main navigation">
+ <button class="nav-item active" data-mode="map" type="button"><span>⌖</span>MAP</button>
+ 
+ <button class="nav-item" data-mode="saved" type="button"><span>♡</span>SAVED</button>
+ <button class="nav-item" data-mode="field" type="button"><span>✎</span>FIELD</button>
+ <a class="nav-item" href="https://cicangeorgealin.github.io/cican-dublin/archive.html#research"><span>↗</span>RESEARCH</a>
+</nav>
+<a class="sr-only" href="https://cicangeorgealin.github.io/cican-dublin/my-dublin.html">My Dublin notebook</a>
+</div>
+<script src="https://unpkg.com/maplibre-gl@5.12.0/dist/maplibre-gl.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "CICAN DUBLIN",
+  "url": "https://cicangeorgealin.github.io/cican-dublin/",
+  "description": "An independent, evidence-led visual archive documenting Dublin’s historic places, architecture, monuments, streets and overlooked heritage details through research, mapped locations and field photography.",
+  "publisher": { "@type": "Person", "name": "CICAN GEORGE ALIN" }
+}
+</script>
+<script src="./app/app.js" defer></script>
 </body>
 </html>

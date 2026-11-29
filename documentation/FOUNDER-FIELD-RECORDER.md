@@ -12,7 +12,7 @@ The page is intentionally unlinked from the public map and declares `noindex,nof
 
 GitHub Pages is static hosting and does not provide private server-side sessions, a database write API or protected file uploads. This first release therefore uses a **device-local encrypted vault**, not a cloud account.
 
-- The founder creates a strong passphrase on the Pixel 6. The recorder loads a generated compact search index covering every object in the complete master catalogue, not only the 7,535-record NIAH subset. The index contains archive IDs, names, locality/search fields and source-coordinate provenance; it omits long descriptions and source text that the recorder does not need.
+- The founder creates a strong passphrase on the Pixel 6. The recorder loads a generated compact search index covering every object in the complete master catalogue, not only the 7,535-record NIAH subset. The index contains archive IDs, names, locality/search fields and source-coordinate provenance; it omits long descriptions and source text that the recorder does not need. The current generated index contains 7,655 records and is 3,197,801 bytes (about 3.2 MB), compared with the 35,964,567-byte master catalogue—approximately 91% smaller.
 - A key is derived locally with PBKDF2-SHA-256 (310,000 iterations) and used with AES-256-GCM.
 - The passphrase and derived key are never sent to the website.
 - Field records and original photograph bytes are encrypted before being written to IndexedDB.

@@ -177,13 +177,14 @@ function footprintSummary(features, record) {
   const checks = features.map(feature => {
     const centroid = geometryCentroid(feature.geometry);
     const relation = point ? pointInGeometry(point, feature.geometry) : null;
+    const boundaryDistance = point ? geometryBoundaryDistanceMeters(point, feature.geometry) : null;
     return {
       object_id: feature.properties?.OBJECTID ?? null,
       name: feature.properties?.NAME ?? null,
       address: [feature.properties?.NUMBER_, feature.properties?.STREET1, feature.properties?.STREET2, feature.properties?.TOWN].filter(Boolean).join(", "),
       county_attribute: feature.properties?.County ?? null,
       point_polygon_relation: relation,
-      point_to_polygon_boundary_distance_m_review_only: point ? Math.round(geometryBoundaryDistanceMeters(point, feature.geometry) * 10) / 10 : null,
+      point_to_polygon_boundary_distance_m_review_only: boundaryDistance !== null ? Math.round(boundaryDistance * 10) / 10 : null,
       centroid_distance_m_review_only: point && centroid ? Math.round(haversine(point, centroid) * 10) / 10 : null,
       centroid_wgs84_review_only: centroid ? { latitude: centroid[1], longitude: centroid[0] } : null
     };

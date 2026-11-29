@@ -5,7 +5,7 @@ const OWNER="CicanGeorgeAlin",REPO="cican-dublin",REPOSITORY_ID="1432305209",BRA
 const SITE="https://cicangeorgealin.github.io/cican-dublin/";
 const CATALOGUE_URL="../data/niah-registered-objects.json";
 const PHOTO_INDEX_DIR="data/photo-index/by-object/";
-const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=80*1024;
+const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=80*1024,MAX_FULL_BYTES=64*1024,MAX_THUMB_BYTES=16*1024;
 const state={records:[],selected:null,token:null,photos:[],deviceCode:null,pollTimer:null};
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cleanId=value=>String(value||"").replace(/[^A-Za-z0-9_-]/g,"-").slice(0,100);
@@ -84,9 +84,13 @@ async function optimise(file){
  if(file.size>MAX_SOURCE_BYTES)throw Error("The original photo is over 15 MB. Reduce it on the phone and try again.");
  const source=await decode(file);
  try{
-  const image=await makeVariant(source,1280,55*1024,.70);
-  if(image.blob.size>MAX_PUBLIC_BYTES)throw Error("This photograph could not be reduced below 80 KB. Please retake it with less digital zoom.");
-  return{image};
+  const full=await makeVariant(source,1280,55*1024,.68);
+  const thumbnail=await makeVariant(source,360,12*1024,.62);
+  const total=full.blob.size+thumbnail.blob.size;
+  if(full.blob.size>MAX_FULL_BYTES||thumbnail.blob.size>MAX_THUMB_BYTES||total>MAX_PUBLIC_BYTES){
+   throw Error("The full photo and thumbnail must fit within 80 KB together. Please retake the photograph in good light and avoid digital zoom.");
+  }
+  return{full,thumbnail,total};
  }finally{if(typeof source.close==="function")source.close();}
 }
 async function getObjectPhotoIndex(objectId){
@@ -103,15 +107,15 @@ async function getObjectPhotoIndex(objectId){
   throw error;
  }
 }
-async function publishPhotoAndIndex(imagePath,imageBytes,indexPath,indexText,message){
- const imageBlob=await github("/repos/"+OWNER+"/"+REPO+"/git/blobs",{method:"POST",body:JSON.stringify({content:bytesToBase64(imageBytes),encoding:"base64"})});
+async function publishPhotoAndIndex(assets,indexPath,indexText,message){
+ const assetBlobs=await Promise.all(assets.map(async asset=>({path:asset.path,sha:(await github("/repos/"+OWNER+"/"+REPO+"/git/blobs",{method:"POST",body:JSON.stringify({content:bytesToBase64(asset.bytes),encoding:"base64"})})).sha})));
  const indexBlob=await github("/repos/"+OWNER+"/"+REPO+"/git/blobs",{method:"POST",body:JSON.stringify({content:textToBase64(indexText),encoding:"base64"})});
  for(let attempt=0;attempt<3;attempt++){
   const ref=await github("/repos/"+OWNER+"/"+REPO+"/git/ref/heads/"+BRANCH);
   const parentSha=ref.object.sha;
   const parent=await github("/repos/"+OWNER+"/"+REPO+"/git/commits/"+parentSha);
   const tree=await github("/repos/"+OWNER+"/"+REPO+"/git/trees",{method:"POST",body:JSON.stringify({base_tree:parent.tree.sha,tree:[
-   {path:imagePath,mode:"100644",type:"blob",sha:imageBlob.sha},
+   ...assetBlobs.map(asset=>({path:asset.path,mode:"100644",type:"blob",sha:asset.sha})),
    {path:indexPath,mode:"100644",type:"blob",sha:indexBlob.sha}
   ]})});
   const commit=await github("/repos/"+OWNER+"/"+REPO+"/git/commits",{method:"POST",body:JSON.stringify({message,tree:tree.sha,parents:[parentSha]})});
@@ -137,23 +141,26 @@ async function uploadPhoto(file){
   const id=new Date().toISOString().replace(/[-:.TZ]/g,"").slice(0,14)+"-"+crypto.randomUUID().slice(0,8);
   const objectPath=cleanId(state.selected.id);
   const base="assets/founder-photos/"+objectPath+"/"+id;
-  status("Uploading one compressed WebP photograph ("+Math.round(variants.image.blob.size/1024)+" KB)…");
-  await putFile(base+".webp",await variants.image.blob.arrayBuffer(),false,"Add founder photo for "+state.selected.id);
-  const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",image_url:SITE+base+".webp",size_bytes:variants.image.blob.size,width:variants.image.width,height:variants.image.height,target_met:variants.image.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
+  const fullPath=base+"-full.webp",thumbnailPath=base+"-thumb.webp";
+  status("Preparing thumbnail ("+Math.round(variants.thumbnail.blob.size/1024)+" KB) and full photo ("+Math.round(variants.full.blob.size/1024)+" KB)…");
+  const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",image_url:SITE+fullPath,thumbnail_url:SITE+thumbnailPath,size_bytes:variants.total,full_size_bytes:variants.full.blob.size,thumbnail_size_bytes:variants.thumbnail.blob.size,width:variants.full.width,height:variants.full.height,thumbnail_width:variants.thumbnail.width,thumbnail_height:variants.thumbnail.height,target_met:variants.full.target_met&&variants.thumbnail.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
   const current=await getObjectPhotoIndex(state.selected.id);
   if(current.index.photos.some(item=>item.id!==photo.id))throw Error("A founder photograph has already been published for this archive entry.");
   current.index.photos.unshift(photo);
   status("Publishing the photograph and its location index in one repository commit…");
-  await publishPhotoAndIndex(base+".webp",await variants.image.blob.arrayBuffer(),current.path,JSON.stringify(current.index,null,2),"Publish founder photograph for "+state.selected.id);
+  await publishPhotoAndIndex([
+   {path:fullPath,bytes:await variants.full.blob.arrayBuffer()},
+   {path:thumbnailPath,bytes:await variants.thumbnail.blob.arrayBuffer()}
+  ],current.path,JSON.stringify(current.index,null,2),"Publish founder photo, thumbnail and index for "+state.selected.id);
   state.photos.unshift(photo);renderUploads();
-  $("photo-preview").hidden=false;$("photo-preview").innerHTML='<img src="'+esc(photo.image_url)+'" alt="Published photograph"><p>Published · '+Math.round(photo.size_bytes/1024)+' KB WebP</p>';
+  $("photo-preview").hidden=false;$("photo-preview").innerHTML='<a href="'+esc(photo.image_url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(photo.thumbnail_url)+'" alt="Published thumbnail"></a><p>Published · thumbnail + full photo · '+Math.round(photo.size_bytes/1024)+' KB total</p>';
   $("caption").value="";$("photo-input").value="";
   status("Photograph published successfully. It will appear on the archive entry after GitHub Pages deploys.","success");
  }finally{updateTakeButton();}
 }
 function renderUploads(){
  $("upload-count").textContent=state.photos.length+" UPLOADED";
- $("upload-list").innerHTML=state.photos.map(p=>'<a class="upload-row" href="'+esc(p.image_url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(p.image_url)+'" alt=""><span><b>'+esc(p.object_name||p.object_id)+'</b><small>'+new Date(p.captured_at).toLocaleString()+" · "+Math.round(p.size_bytes/1024)+" KB"+'</small></span><strong>OPEN ↗</strong></a>').join("")||'<p class="muted">Your successful uploads will appear here.</p>';
+ $("upload-list").innerHTML=state.photos.map(p=>'<a class="upload-row" href="'+esc(p.image_url)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(p.thumbnail_url||p.image_url)+'" alt=""><span><b>'+esc(p.object_name||p.object_id)+'</b><small>'+new Date(p.captured_at).toLocaleString()+" · "+Math.round(p.size_bytes/1024)+" KB"+'</small></span><strong>OPEN ↗</strong></a>').join("")||'<p class="muted">Your successful uploads will appear here.</p>';
 }
 async function loadPublishedPhotos(objectId){
  if(!objectId){state.photos=[];renderUploads();return;}

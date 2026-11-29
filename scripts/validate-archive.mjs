@@ -165,7 +165,8 @@ if(mapFirstHome){
 }
 const archive=read("archive.html");
 for(const id of ["gallery","detail","detailBody","search","districtFilter","categoryFilter","pageSize","pagination"])assert.ok(archive.includes('id="'+id+'"'),"Archive page missing #"+id);
-assert.ok(archive.includes('Promise.all(["niah-registered-objects","sources","visual-assets","research"]'),"Archive must load the NIAH-only Stage 1 catalogue, sources, visuals and research.");
+assert.ok(archive.includes('fetchGzipJson("./preview/data/map-index.json.gz")')&&archive.includes('fetch("./data/research.json")')&&archive.includes("loadFullRecord(id)")&&archive.includes("loadSearchIndex()"),"Archive catalogue must use the compact map index, retain research notes, and lazy-load full evidence/search data.");
+assert.doesNotMatch(archive.slice(archive.indexOf('Promise.all([\\n fetchGzipJson("./preview/data/map-index.json.gz")'),archive.indexOf("render();syncFromUrl();")),/niah-registered-objects\\.json|sources\\.json|visual-assets\\.json/,"Archive catalogue startup must not fetch the full canonical datasets.");
 assert.ok(archive.includes("function renderResearch()"),"Archive must render the evidence-graded research feed.");
 assert.ok(archive.includes('id="research-feed"'),"Archive must expose the research feed.");
 assert.ok(archive.includes("visualAssets=visualData"),"Archive must assign visual inventory.");

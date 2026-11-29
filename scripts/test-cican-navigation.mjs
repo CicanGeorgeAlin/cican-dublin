@@ -285,3 +285,22 @@ test("live GPS marker no longer extrapolates noisy fixes ahead of the measured p
   assert.match(app,/gpsShouldHoldPosition\(/);
   assert.match(app,/state\.userMarker\.setLngLat\(point\)/);
 });
+
+test("walking route origin requires a fresh GPS fix with reported accuracy of 35 metres or better", () => {
+  const start = app.indexOf("function gpsRouteOriginStatus");
+  const end = app.indexOf("\\n", start);
+  assert.ok(start >= 0 && end > start, "GPS route-origin quality gate must be present");
+  const context = {};
+  vm.createContext(context);
+  vm.runInContext(app.slice(start, end), context);
+  const check = (fix, now = 100000) => context.gpsRouteOriginStatus(fix, now);
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 8, timestamp: 99000 }), null);
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 35, timestamp: 99000 }), null);
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 36, timestamp: 99000 }), "GPS_ACCURACY_TOO_LOW");
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 8, timestamp: 80000 }), "GPS_FIX_STALE");
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 8, timestamp: 106000 }), "GPS_FIX_STALE");
+  assert.equal(check({ latitude: 53.35, longitude: -6.26, accuracy: 0, timestamp: 99000 }), "GPS_ACCURACY_TOO_LOW");
+  assert.equal(check({ latitude: 93, longitude: -6.26, accuracy: 8, timestamp: 99000 }), "NO_VALID_GPS_FIX");
+  assert.match(app, /gpsRouteOriginStatus\(origin\)/);
+  assert.match(app, /state\.navigationPendingId&&gpsRouteOriginStatus\(state\.locationLastFix\)===null/);
+});

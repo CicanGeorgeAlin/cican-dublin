@@ -198,6 +198,6 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   assert.ok(Math.max(...recordShardSizes) < 512 * 1024, "each full-record shard must stay below 512 KB");
   assert.ok(Math.max(...sourceShardSizes) < 256 * 1024, "each source shard must stay below 256 KB");
   assert.ok(Math.max(...visualShardSizes) < 256 * 1024, "each visual shard must stay below 256 KB");
-  console.log("Map first-visit data: " + bytes + " bytes; archive landing data including research: " + (bytes + researchBytes) + " bytes; former initial archive datasets: " + canonicalBytes + " bytes; reduction: " + (100 - bytes / canonicalBytes * 100).toFixed(2) + "%.");
+  console.log("Map first-visit data: " + bytes + " bytes; archive landing data including research and referenced sources: " + (bytes + researchBytes + researchSourceBytes) + " bytes; former initial archive datasets: " + canonicalBytes + " bytes; map data reduction: " + (100 - bytes / canonicalBytes * 100).toFixed(2) + "%.");
   console.log("Lazy shard maxima: record " + Math.max(...recordShardSizes) + " bytes; source " + Math.max(...sourceShardSizes) + " bytes; visual " + Math.max(...visualShardSizes) + " bytes; search index " + fs.statSync("preview/data/search-index.json.gz").size + " bytes (loaded only when searching).");
 });

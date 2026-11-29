@@ -16,7 +16,7 @@ test("Field Recorder preserves the untouched original and creates WebP derivativ
 });
 test("original photographs and WebP variants are encrypted in the local vault", () => {
   assert.match(app, /const encrypted=await encryptBytes\(photo\.bytes\)/);
-  assert.match(app, /const encoded=await encryptBytes\(item\.bytes\)/);
+  assert.match(app, /encoded=await encryptBytes\(item\.bytes\)/);
   assert.match(app, /EXPORT ENCRYPTED BACKUP/);
   assert.match(app, /async function exportBackup\(\)/);
 });

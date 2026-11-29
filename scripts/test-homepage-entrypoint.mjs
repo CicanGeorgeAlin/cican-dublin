@@ -37,3 +37,19 @@ test("public app and standalone map start without render-blocking MapLibre CDN t
   assert.doesNotMatch(previewPage, /<link[^>]+href="https:\/\/unpkg\.com\/maplibre-gl/);
   assert.match(previewPage, /app\/app\.js\?v=gps-live-network-20261129/);
 });
+
+test("archive data and map dependencies begin loading concurrently", () => {
+  const start = app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"'));
+  assert.ok(start.indexOf("const archivePromise=Promise.all") < start.indexOf("const mapPromise="), "archive fetch must start before awaiting map startup");
+  assert.match(start, /Promise\.all\(\[archivePromise,mapPromise\]\)/);
+});
+
+test("service worker does not pre-cache the full NIAH catalogue during installation", () => {
+  const worker = fs.readFileSync("service-worker.js", "utf8");
+  const shell = worker.slice(worker.indexOf("const SHELL=["), worker.indexOf("];", worker.indexOf("const SHELL=[")));
+  assert.doesNotMatch(shell, /niah-registered-objects\.json/);
+  assert.match(worker, /ARCHIVE_DATA_PATHS/);
+  assert.match(worker, /event\.waitUntil\(fetch\(request,\{cache:"no-cache"\}\)/);
+  assert.match(worker, /return cached;/);
+  assert.match(worker, /cican-dublin-root-v36/);
+});

@@ -6,7 +6,8 @@ import vm from "node:vm";
 const app=fs.readFileSync("field/field.js","utf8");
 const page=fs.readFileSync("field/index.html","utf8");
 const archive=fs.readFileSync("archive.html","utf8");
-const serviceWorker=fs.readFileSync("service-worker.js","utf8");\nconst mapApp=fs.readFileSync("preview/app/app.js","utf8");
+const serviceWorker=fs.readFileSync("service-worker.js","utf8");
+const mapApp=fs.readFileSync("preview/app/app.js","utf8");
 const legacyManifest=JSON.parse(fs.readFileSync("data/founder-photos.json","utf8"));
 const photoSchema=JSON.parse(fs.readFileSync("schemas/founder-photo.schema.json","utf8"));
 const indexSchema=JSON.parse(fs.readFileSync("schemas/founder-photo-index.schema.json","utf8"));
@@ -65,11 +66,11 @@ test("legacy global manifest remains empty and the per-record schema is strict",
 });
 
 test("map loads a founder photo index only for the selected place",()=>{
-  assert.match(mapApp,/async function loadFounderPhoto\\(r\\)/);
-  assert.match(mapApp,/data\\/photo-index\\/by-object/);
-  assert.match(mapApp,/loadFounderPhoto\\(r\\)\\.then/);
-  assert.match(mapApp,/founderPhotoRequests:new Map/);
-  assert.match(mapApp,/CICAN FIELD PHOTOGRAPH/);
+  assert.ok(mapApp.includes("async function loadFounderPhoto(r)"));
+  assert.ok(mapApp.includes("data/photo-index/by-object"));
+  assert.ok(mapApp.includes("loadFounderPhoto(r).then"));
+  assert.ok(mapApp.includes("founderPhotoRequests:new Map"));
+  assert.ok(mapApp.includes("CICAN FIELD PHOTOGRAPH"));
 });
 
 test("archive inline JavaScript parses successfully",()=>{

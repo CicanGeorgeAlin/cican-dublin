@@ -3,7 +3,7 @@
   "project": "CICAN DUBLIN",
   "policy": "MIXED_REFERENCE_AND_FOUNDER_ORIGINAL",
   "generated_from": "data/objects.json",
-  "record_count": 7650,
+  "record_count": 7655,
   "rules": [
     "Online reference photographs may be displayed only when their source, creator, date where known, reuse licence and attribution are recorded.",
     "Clearly distinguish street-context/reference images from photographs verified as depicting the exact catalogue object.",
@@ -239376,6 +239376,161 @@
       "category": "ARCHITECTURE",
       "district": "KILBOGGET, County Dublin",
       "address": "Church Road, KILBOGGET, County Dublin, Ireland",
+      "visual_priority": "STANDARD",
+      "planned_shots": [
+        "Overall view of the registered feature from a lawful public vantage point",
+        "Structural and architectural details described in the NIAH record",
+        "Materials, workmanship and setting where visible and accessible",
+        "Current condition and any conservation interpretation visible from public access"
+      ],
+      "photo_status": "AWAITING_FOUNDER_PHOTOGRAPH",
+      "original_photo": null,
+      "photo_credit": null,
+      "capture_date": null,
+      "capture_location_verification": "NOT_FIELD_VERIFIED",
+      "line_art_status": "WAITING_FOR_ORIGINAL_PHOTO",
+      "line_art_file": null,
+      "line_art_spec": {
+        "paper": "A4",
+        "orientation": "Choose to suit original composition",
+        "resolution_dpi": 300,
+        "pixel_size_portrait": "2480x3508",
+        "style": "Faithful black outlines on clean white background; no invented details, labels, shading or added objects",
+        "source_requirement": "Corresponding founder-captured original photograph"
+      },
+      "gallery_status": "NOT_YET_PUBLISHED",
+      "reference_images": []
+    },
+    {
+      "record_id": "DUB-BLD-6850",
+      "name": "Dame Cafe / The Company Shop",
+      "category": "ARCHITECTURE",
+      "district": "Dublin 2",
+      "address": "57 Dame Street, Dublin 2, County Dublin, Ireland",
+      "visual_priority": "STANDARD",
+      "planned_shots": [
+        "Overall view of the registered feature from a lawful public vantage point",
+        "Structural and architectural details described in the NIAH record",
+        "Materials, workmanship and setting where visible and accessible",
+        "Current condition and any conservation interpretation visible from public access"
+      ],
+      "photo_status": "AWAITING_FOUNDER_PHOTOGRAPH",
+      "original_photo": null,
+      "photo_credit": null,
+      "capture_date": null,
+      "capture_location_verification": "NOT_FIELD_VERIFIED",
+      "line_art_status": "WAITING_FOR_ORIGINAL_PHOTO",
+      "line_art_file": null,
+      "line_art_spec": {
+        "paper": "A4",
+        "orientation": "Choose to suit original composition",
+        "resolution_dpi": 300,
+        "pixel_size_portrait": "2480x3508",
+        "style": "Faithful black outlines on clean white background; no invented details, labels, shading or added objects",
+        "source_requirement": "Corresponding founder-captured original photograph"
+      },
+      "gallery_status": "NOT_YET_PUBLISHED",
+      "reference_images": []
+    },
+    {
+      "record_id": "DUB-BLD-6851",
+      "name": "Crown Alley Cocktail Club",
+      "category": "ARCHITECTURE",
+      "district": "Dublin 2",
+      "address": "15-16 Crown Alley, Dublin 2, County Dublin, Ireland",
+      "visual_priority": "STANDARD",
+      "planned_shots": [
+        "Overall view of the registered feature from a lawful public vantage point",
+        "Structural and architectural details described in the NIAH record",
+        "Materials, workmanship and setting where visible and accessible",
+        "Current condition and any conservation interpretation visible from public access"
+      ],
+      "photo_status": "AWAITING_FOUNDER_PHOTOGRAPH",
+      "original_photo": null,
+      "photo_credit": null,
+      "capture_date": null,
+      "capture_location_verification": "NOT_FIELD_VERIFIED",
+      "line_art_status": "WAITING_FOR_ORIGINAL_PHOTO",
+      "line_art_file": null,
+      "line_art_spec": {
+        "paper": "A4",
+        "orientation": "Choose to suit original composition",
+        "resolution_dpi": 300,
+        "pixel_size_portrait": "2480x3508",
+        "style": "Faithful black outlines on clean white background; no invented details, labels, shading or added objects",
+        "source_requirement": "Corresponding founder-captured original photograph"
+      },
+      "gallery_status": "NOT_YET_PUBLISHED",
+      "reference_images": []
+    },
+    {
+      "record_id": "DUB-BLD-6852",
+      "name": "The Wax Museum",
+      "category": "ARCHITECTURE",
+      "district": "Dublin 2",
+      "address": "Foster Place, Dublin 2, County Dublin, Ireland",
+      "visual_priority": "STANDARD",
+      "planned_shots": [
+        "Overall view of the registered feature from a lawful public vantage point",
+        "Structural and architectural details described in the NIAH record",
+        "Materials, workmanship and setting where visible and accessible",
+        "Current condition and any conservation interpretation visible from public access"
+      ],
+      "photo_status": "AWAITING_FOUNDER_PHOTOGRAPH",
+      "original_photo": null,
+      "photo_credit": null,
+      "capture_date": null,
+      "capture_location_verification": "NOT_FIELD_VERIFIED",
+      "line_art_status": "WAITING_FOR_ORIGINAL_PHOTO",
+      "line_art_file": null,
+      "line_art_spec": {
+        "paper": "A4",
+        "orientation": "Choose to suit original composition",
+        "resolution_dpi": 300,
+        "pixel_size_portrait": "2480x3508",
+        "style": "Faithful black outlines on clean white background; no invented details, labels, shading or added objects",
+        "source_requirement": "Corresponding founder-captured original photograph"
+      },
+      "gallery_status": "NOT_YET_PUBLISHED",
+      "reference_images": []
+    },
+    {
+      "record_id": "DUB-BLD-6853",
+      "name": "Drummond House",
+      "category": "ARCHITECTURE",
+      "district": "Dublin 20",
+      "address": "54-54A Martin's Row, Chapelizod, Dublin 20, County Dublin, Ireland",
+      "visual_priority": "STANDARD",
+      "planned_shots": [
+        "Overall view of the registered feature from a lawful public vantage point",
+        "Structural and architectural details described in the NIAH record",
+        "Materials, workmanship and setting where visible and accessible",
+        "Current condition and any conservation interpretation visible from public access"
+      ],
+      "photo_status": "AWAITING_FOUNDER_PHOTOGRAPH",
+      "original_photo": null,
+      "photo_credit": null,
+      "capture_date": null,
+      "capture_location_verification": "NOT_FIELD_VERIFIED",
+      "line_art_status": "WAITING_FOR_ORIGINAL_PHOTO",
+      "line_art_file": null,
+      "line_art_spec": {
+        "paper": "A4",
+        "orientation": "Choose to suit original composition",
+        "resolution_dpi": 300,
+        "pixel_size_portrait": "2480x3508",
+        "style": "Faithful black outlines on clean white background; no invented details, labels, shading or added objects",
+        "source_requirement": "Corresponding founder-captured original photograph"
+      },
+      "gallery_status": "NOT_YET_PUBLISHED",
+      "reference_images": []
+    },
+    {
+      "record_id": "DUB-BLD-6854",
+      "name": "Guinness Brewery",
+      "category": "ARCHITECTURE",
+      "district": "Dublin 8",
+      "address": "98 James's Street, Dublin 8, County Dublin, Ireland",
       "visual_priority": "STANDARD",
       "planned_shots": [
         "Overall view of the registered feature from a lawful public vantage point",

@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "scripts/diagnose-niah-remaining-eligibility.mjs"
+      - "audit/niah-dublin-missing-registrations.json"
+      - "audit/niah-dublin-coverage-audit.json"
       - ".github/workflows/diagnose-niah-remaining-eligibility.yml"
 
 permissions:

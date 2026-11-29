@@ -103,10 +103,26 @@ async function getObjectPhotoIndex(objectId){
   throw error;
  }
 }
-async function putFile(path,bytesOrText,isText,message,sha){
- const content=isText?textToBase64(bytesOrText):bytesToBase64(bytesOrText);
- const body={message,content,branch:BRANCH};if(sha)body.sha=sha;
- return github("/repos/"+OWNER+"/"+REPO+"/contents/"+path,{method:"PUT",body:JSON.stringify(body)});
+async function publishPhotoAndIndex(imagePath,imageBytes,indexPath,indexText,message){
+ const imageBlob=await github("/repos/"+OWNER+"/"+REPO+"/git/blobs",{method:"POST",body:JSON.stringify({content:bytesToBase64(imageBytes),encoding:"base64"})});
+ const indexBlob=await github("/repos/"+OWNER+"/"+REPO+"/git/blobs",{method:"POST",body:JSON.stringify({content:textToBase64(indexText),encoding:"base64"})});
+ for(let attempt=0;attempt<3;attempt++){
+  const ref=await github("/repos/"+OWNER+"/"+REPO+"/git/ref/heads/"+BRANCH);
+  const parentSha=ref.object.sha;
+  const parent=await github("/repos/"+OWNER+"/"+REPO+"/git/commits/"+parentSha);
+  const tree=await github("/repos/"+OWNER+"/"+REPO+"/git/trees",{method:"POST",body:JSON.stringify({base_tree:parent.tree.sha,tree:[
+   {path:imagePath,mode:"100644",type:"blob",sha:imageBlob.sha},
+   {path:indexPath,mode:"100644",type:"blob",sha:indexBlob.sha}
+  ]})});
+  const commit=await github("/repos/"+OWNER+"/"+REPO+"/git/commits",{method:"POST",body:JSON.stringify({message,tree:tree.sha,parents:[parentSha]})});
+  try{
+   await github("/repos/"+OWNER+"/"+REPO+"/git/refs/heads/"+BRANCH,{method:"PATCH",body:JSON.stringify({sha:commit.sha,force:false})});
+   return commit;
+  }catch(error){
+   if(attempt===2||!/(fast.forward|non-fast-forward|reference update failed|422)/i.test(String(error.message)))throw error;
+  }
+ }
+ throw Error("Could not publish the photo and its index after three branch update attempts.");
 }
 async function uploadPhoto(file){
  if(!state.selected)throw Error("Choose an archive entry first.");
@@ -124,15 +140,11 @@ async function uploadPhoto(file){
   status("Uploading one compressed WebP photograph ("+Math.round(variants.image.blob.size/1024)+" KB)…");
   await putFile(base+".webp",await variants.image.blob.arrayBuffer(),false,"Add founder photo for "+state.selected.id);
   const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",image_url:SITE+base+".webp",size_bytes:variants.image.blob.size,width:variants.image.width,height:variants.image.height,target_met:variants.image.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
-  let saved=false,lastError;
-  for(let attempt=0;attempt<3&&!saved;attempt++){
-   const current=await getObjectPhotoIndex(state.selected.id);
-   if(current.index.photos.some(item=>item.id!==photo.id))throw Error("A founder photograph has already been published for this archive entry.");
-   current.index.photos.unshift(photo);
-   try{await putFile(current.path,JSON.stringify(current.index,null,2),true,"Publish photo index for "+state.selected.id,current.sha);saved=true;}
-   catch(error){lastError=error;if(!String(error.message).includes("sha")&&!String(error.message).includes("409"))throw error;}
-  }
-  if(!saved)throw lastError||Error("Photo files uploaded, but the public photo index could not be updated. Retry the upload index step.");
+  const current=await getObjectPhotoIndex(state.selected.id);
+  if(current.index.photos.some(item=>item.id!==photo.id))throw Error("A founder photograph has already been published for this archive entry.");
+  current.index.photos.unshift(photo);
+  status("Publishing the photograph and its location index in one repository commit…");
+  await publishPhotoAndIndex(base+".webp",await variants.image.blob.arrayBuffer(),current.path,JSON.stringify(current.index,null,2),"Publish founder photograph for "+state.selected.id);
   state.photos.unshift(photo);renderUploads();
   $("photo-preview").hidden=false;$("photo-preview").innerHTML='<img src="'+esc(photo.image_url)+'" alt="Published photograph"><p>Published · '+Math.round(photo.size_bytes/1024)+' KB WebP</p>';
   $("caption").value="";$("photo-input").value="";

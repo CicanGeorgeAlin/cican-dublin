@@ -1,7 +1,8 @@
-const CACHE="cican-dublin-app-v77";
+const CACHE="cican-dublin-app-v78";
 const CACHE_PREFIX="cican-dublin-app-";
-const SHELL=["./app.html","./app/app.css","./app/app.js","./manifest.webmanifest","../data/niah-registered-objects.json","../data/sources.json","../data/visual-assets.json","./assets/favicon.svg"];
+const SHELL=["./app.html","./app/app.css","./app/app.js","./manifest.webmanifest","./data/map-index.json.gz","./assets/favicon.svg"];
 const SHELL_PATHS=new Set(SHELL.map(path=>new URL(path,self.registration.scope).pathname));
+const ARCHIVE_DATA_PREFIX=new URL("./data/",self.registration.scope).pathname;
 
 self.addEventListener("install",event=>{
   event.waitUntil(
@@ -25,21 +26,23 @@ self.addEventListener("activate",event=>{
 self.addEventListener("fetch",event=>{
   const request=event.request;
   const url=new URL(request.url);
-  if(request.method!=="GET"||url.origin!==self.location.origin||!SHELL_PATHS.has(url.pathname))return;
+  const isArchiveData=url.pathname.startsWith(ARCHIVE_DATA_PREFIX)&&/\.json\.gz$/i.test(url.pathname);
+  if(request.method!=="GET"||url.origin!==self.location.origin||(!SHELL_PATHS.has(url.pathname)&&!isArchiveData))return;
   event.respondWith(
     caches.open(CACHE).then(async cache=>{
-      const isArchiveData=/\.json$/i.test(url.pathname);
       if(isArchiveData){
+        const cached=await cache.match(request);
+        if(cached){
+          event.waitUntil(fetch(request,{cache:"no-cache"}).then(fresh=>{
+            if(fresh.ok)return cache.put(request,fresh.clone());
+          }).catch(()=>{}));
+          return cached;
+        }
         try{
           const fresh=await fetch(request,{cache:"no-cache"});
           if(fresh.ok)await cache.put(request,fresh.clone());
-          if(fresh.ok)return fresh;
-          const cached=await cache.match(request);
-          return cached||fresh;
-        }catch(error){
-          const cached=await cache.match(request);
-          return cached||Response.error();
-        }
+          return fresh;
+        }catch(error){return Response.error();}
       }
       const cached=await cache.match(request);
       if(cached)return cached;
@@ -47,9 +50,7 @@ self.addEventListener("fetch",event=>{
         const fresh=await fetch(request);
         if(fresh.ok)await cache.put(request,fresh.clone());
         return fresh;
-      }catch(error){
-        return Response.error();
-      }
+      }catch(error){return Response.error();}
     })
   );
 });

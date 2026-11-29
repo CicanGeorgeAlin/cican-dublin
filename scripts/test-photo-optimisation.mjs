@@ -13,8 +13,8 @@ const photoSchema=JSON.parse(fs.readFileSync("schemas/founder-photo.schema.json"
 const indexSchema=JSON.parse(fs.readFileSync("schemas/founder-photo-index.schema.json","utf8"));
 
 test("photo-first recorder has no GPS or coordinate workflow",()=>{
-  assert.doesNotMatch(app,/navigator\\.geolocation|gpsSamples|startGps|capture-gps|latitude|longitude/);
-  assert.doesNotMatch(page,/GPS|coordinates|vault passphrase/i);
+  for(const forbidden of ["navigator.geolocation","gpsSamples","startGps","capture-gps","latitude","longitude"])assert.ok(!app.includes(forbidden));
+  for(const forbidden of ["GPS","coordinates","vault passphrase"])assert.ok(!page.toLowerCase().includes(forbidden.toLowerCase()));
 });
 
 test("camera capture creates a tiny thumbnail and a full WebP photo",()=>{
@@ -70,7 +70,7 @@ test("map shows thumbnails but the viewer uses the full photo URL",()=>{
 });
 
 test("service worker does not precache photo indexes or image assets",()=>{
-  assert.doesNotMatch(serviceWorker,/founder-photos\\.json|photo-index\\/by-object|assets\\/founder-photos/);
+  for(const forbidden of ["founder-photos.json","photo-index/by-object","assets/founder-photos"])assert.ok(!serviceWorker.includes(forbidden));
 });
 
 test("legacy global manifest remains empty",()=>{

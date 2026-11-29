@@ -23,7 +23,7 @@ const validImage = image => image && typeof image.image_url === "string" &&
   /^https:\/\//i.test(image.source_url);
 const safePhotoPath = value => {
   if (typeof value !== "string") return null;
-  const clean = value.trim().replace(/^\.\/, "");
+  const clean = value.trim().replace(/^\.\//, "");
   return clean.startsWith("photos/") && !clean.split("/").some(part => !part || part === "." || part === "..")
     ? "./" + clean : null;
 };

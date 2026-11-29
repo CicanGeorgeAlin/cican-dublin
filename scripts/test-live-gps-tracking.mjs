@@ -105,7 +105,7 @@ test("live GPS starts high-accuracy watch, updates marker/readout, and stops cle
   assert.equal(h.state.locationTracking, true);
   assert.equal(h.state.locationWatchId, 17);
   assert.equal(h.calls.watchOptions.enableHighAccuracy, true);
-  assert.equal(h.calls.watchOptions.maximumAge, 5000);
+  assert.equal(h.calls.watchOptions.maximumAge, 15000);\n  assert.equal(h.calls.watchOptions.timeout, 60000);
   assert.equal(h.button.attrs["aria-pressed"], "true");
   assert.match(h.status.textContent, /WAITING FOR LIVE GPS FIX/);
 
@@ -186,6 +186,27 @@ test("GPS permission errors stop tracking and report the reason", () => {
   assert.equal(h.state.locationTracking, false);
   assert.deepEqual(h.calls.clearWatch, [17]);
   assert.match(h.status.textContent, /PERMISSION DENIED/);
+});
+
+test("temporary GPS timeouts and unavailable fixes keep the watch active", () => {
+  const h = makeHarness();
+  h.context.toggleLiveLocationTracking();
+  h.callbacks.error({ code: 3 });
+  assert.equal(h.state.locationTracking, true, "a timeout must not cancel the GPS watch");
+  assert.deepEqual(h.calls.clearWatch, [], "temporary timeout must not clear the watch");
+  assert.match(h.status.textContent, /STILL SEARCHING FOR A FIX/);
+
+  h.callbacks.error({ code: 2 });
+  assert.equal(h.state.locationTracking, true, "temporary position-unavailable errors must not cancel the GPS watch");
+  assert.deepEqual(h.calls.clearWatch, []);
+
+  const fix = { coords: { latitude: 53.123456, longitude: -6.123456, accuracy: 12, speed: null, heading: null }, timestamp: Date.now() };
+  h.callbacks.success(fix);
+  assert.equal(h.state.locationLastFix.latitude, 53.123456, "a later valid fix must still be accepted");
+  assert.match(h.status.textContent, /LIVE GPS/);
+  h.context.toggleLiveLocationTracking();
+  assert.equal(h.state.locationTracking, false, "the user can still stop the watch manually");
+  assert.deepEqual(h.calls.clearWatch, [17]);
 });
 
 test("secure context and geolocation support are required", () => {

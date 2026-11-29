@@ -25,6 +25,10 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
+      - name: Generate compact lazy archive index and detail shards
+        run: node scripts/generate-lazy-archive-data.mjs
+      - name: Test archive shard integrity, provenance and first-visit payload
+        run: node --test scripts/test-lazy-archive-data.mjs
       - name: Generate compact founder field search index
         run: node scripts/generate-field-search-index.mjs
       - name: Test compact founder field search index

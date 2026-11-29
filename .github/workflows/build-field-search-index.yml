@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet -- data/field-search-index.json; then
+          if [ -z "$(git status --porcelain -- data/field-search-index.json)" ]; then
             echo "Field search index is already current."
             exit 0
           fi

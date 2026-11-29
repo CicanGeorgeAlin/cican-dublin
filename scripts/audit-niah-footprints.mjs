@@ -205,7 +205,7 @@ if (process.argv.includes("--self-test")) {
   assert.equal(cleanRegistration("1234567"), "01234567");
   assert.equal(recordPoint({ latitude: null, longitude: 0 }), null);
   assert.deepEqual(recordPoint({ latitude: 53.35, longitude: -6.26 }), [-6.26, 53.35]);
-  assert.equal(pointInGeometry([1,1], square), "INSIDE");
+  assert.equal(pointInGeometry([1,0.5], square), "INSIDE");
   assert.equal(pointInGeometry([3,1], square), "OUTSIDE");
   assert.equal(pointInGeometry([0,1], square), "BOUNDARY");
   assert.equal(pointInGeometry([0.5,0.5], squareWithHole), "INSIDE");

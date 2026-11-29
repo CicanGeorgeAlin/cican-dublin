@@ -12,16 +12,16 @@ Prepare the existing archive to accept founder photographs without downloading t
 2. The existing archive catalogue remains the source of archive object IDs and provenance.
 3. Each published photograph is a compact WebP derivative stored under `assets/founder-photos/{object-id}/`.
 4. Each archive object has a small photo index at `data/photo-index/by-object/{object-id}.json`.
-5. The image and its per-location index are published together in one atomic Git tree commit.
+5. Both image variants and their per-location index are published together in one atomic Git tree commit.
 6. The archive detail and map preview fetch that index only when a visitor opens or selects the matching record.
-7. The image itself uses native lazy loading and asynchronous decoding.
+7. The thumbnail uses native lazy loading and asynchronous decoding. The full image is fetched only when a visitor taps the thumbnail.
 8. Original photographs remain separately preserved by the photographer; they are not replaced by compressed derivatives.
 
 ## Data flow
 
 ```text
 Phone camera
-  -> browser WebP compression (1280 px max, 55 KB target, 80 KB hard limit)
+  -> browser WebP compression into a 1,280 px full image (55 KB target, 64 KB maximum) and a 360 px thumbnail (12 KB target, 16 KB maximum), with 80 KB combined hard limit
   -> one atomic Git commit containing the image and its per-location JSON index
   -> visitor opens matching archive record
   -> fetch that one JSON index
@@ -31,7 +31,7 @@ Phone camera
 ## Directory contract
 
 ```text
-assets/founder-photos/{object-id}/{photo-id}.webp
+assets/founder-photos/{object-id}/{photo-id}-full.webp and {photo-id}-thumb.webp
 data/photo-index/by-object/{object-id}.json
 schemas/founder-photo.schema.json
 schemas/founder-photo-index.schema.json
@@ -40,14 +40,14 @@ photos/originals/                 # separately preserved originals; not public d
 
 ## Free capacity assumptions
 
-V1 is sized around the current 7,535-record photographic target and one primary founder image per archive object.
+V1 is sized around the current 7,535-record photographic target and one primary founder photograph per archive object, stored as a thumbnail and a full-size WebP pair.
 
 | Measure | Estimate |
 |---|---:|
 | Number of images | 7,535 |
-| Target average | 55 KB |
+| Combined target average | ~67 KB |
 | Target image storage | ~405 MiB (~425 MB) |
-| Hard maximum per image | 80 KB |
+| Combined hard maximum | 80 KB |
 | Worst-case image storage | ~589 MiB (~618 MB) |
 
 The current repository tree contains approximately 184 MiB of files outside `.github` (sum of tracked file sizes; this is a planning estimate, not the measured Pages artifact). At 7,535 images, the target image budget is approximately 405 MiB, producing an estimated total near 589 MiB. At the 80 KiB hard ceiling, the image budget is approximately 589 MiB, producing an estimated total near 773 MiB. These estimates exclude deployment overhead and any future site growth. Before bulk publication, measure the actual GitHub Pages artifact and preserve a substantial margin below the 1 GB published-site limit. Stop uploads if the measured site approaches the safety threshold.

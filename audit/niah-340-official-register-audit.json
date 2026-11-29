@@ -1,16 +1,16 @@
 {
   "audit_title": "CICAN Dublin — 340 NIAH registration-number audit",
-  "audited_at": "2026-11-28T23:59:40.211Z",
+  "audited_at": "2026-11-29T00:03:24.008Z",
   "source_url": "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data",
   "source_description": "National Inventory of Architectural Heritage national CSV bulk download, Department of Housing, Local Government and Heritage; data.gov.ie resource metadata last updated 10 November 2026.",
   "source_row_count": 48327,
   "source_registration_number_field": "REG_NO",
   "source_local_authority_field": "LOCAL_AUTHORITY�",
   "source_county_field": "COUNTY",
-  "archive_record_count": 5601,
-  "unique_archive_reference_count": 5601,
+  "archive_record_count": 5701,
+  "unique_archive_reference_count": 5701,
   "counts": {
-    "MATCHED": 5601
+    "MATCHED": 5701
   },
   "all_records_matched": true,
   "results": [
@@ -56018,6 +56018,1006 @@
       "archive_id": "DUB-BLD-5021",
       "archive_name": "74 Camden Street Lower — house (NIAH 50110305)",
       "registration_number": "50110305",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5022",
+      "archive_name": "South Circular Road — barracks (NIAH 50080024)",
+      "registration_number": "50080024",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5023",
+      "archive_name": "Saint Stephen's Green — post box (NIAH 50100340)",
+      "registration_number": "50100340",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5024",
+      "archive_name": "57-58 Camden Street Lower — house (NIAH 50110306)",
+      "registration_number": "50110306",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5025",
+      "archive_name": "01-Jun Camden Market — shop/retail outlet, apartment/flat (purpose-built) (NIAH 50110307)",
+      "registration_number": "50110307",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5026",
+      "archive_name": "2 Grantham Street — house (NIAH 50110309)",
+      "registration_number": "50110309",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5027",
+      "archive_name": "2A Grantham Street — almshouse (NIAH 50110310)",
+      "registration_number": "50110310",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5028",
+      "archive_name": "50 Synge Street — house (NIAH 50110311)",
+      "registration_number": "50110311",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5029",
+      "archive_name": "51 Synge Street — house (NIAH 50110312)",
+      "registration_number": "50110312",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5030",
+      "archive_name": "52 Synge Street — house (NIAH 50110313)",
+      "registration_number": "50110313",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5031",
+      "archive_name": "53 Synge Street — house (NIAH 50110314)",
+      "registration_number": "50110314",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5032",
+      "archive_name": "54 Synge Street — house (NIAH 50110315)",
+      "registration_number": "50110315",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5033",
+      "archive_name": "55 Synge Street — house (NIAH 50110316)",
+      "registration_number": "50110316",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5034",
+      "archive_name": "56 Synge Street — house (NIAH 50110317)",
+      "registration_number": "50110317",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5035",
+      "archive_name": "57 Synge Street — house (NIAH 50110318)",
+      "registration_number": "50110318",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5036",
+      "archive_name": "1 Synge Street — house (NIAH 50110322)",
+      "registration_number": "50110322",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5037",
+      "archive_name": "7 Synge Street — house (NIAH 50110328)",
+      "registration_number": "50110328",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5038",
+      "archive_name": "8 Synge Street — house (NIAH 50110329)",
+      "registration_number": "50110329",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5039",
+      "archive_name": "9 Synge Street — house (NIAH 50110330)",
+      "registration_number": "50110330",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5040",
+      "archive_name": "3 Grantham Street — house (NIAH 50110331)",
+      "registration_number": "50110331",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5041",
+      "archive_name": "4 Grantham Street — house (NIAH 50110332)",
+      "registration_number": "50110332",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5042",
+      "archive_name": "5 Grantham Street — house (NIAH 50110333)",
+      "registration_number": "50110333",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5043",
+      "archive_name": "7 Grantham Street — house (NIAH 50110335)",
+      "registration_number": "50110335",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5044",
+      "archive_name": "8 Grantham Street — house (NIAH 50110336)",
+      "registration_number": "50110336",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5045",
+      "archive_name": "9 Grantham Street — house (NIAH 50110337)",
+      "registration_number": "50110337",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5046",
+      "archive_name": "10 Grantham Street — house (NIAH 50110338)",
+      "registration_number": "50110338",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5047",
+      "archive_name": "11 Grantham Street — house (NIAH 50110339)",
+      "registration_number": "50110339",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5048",
+      "archive_name": "12 Grantham Street — house (NIAH 50110340)",
+      "registration_number": "50110340",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5049",
+      "archive_name": "13 Grantham Street — house (NIAH 50110341)",
+      "registration_number": "50110341",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5050",
+      "archive_name": "14 Grantham Street — house (NIAH 50110342)",
+      "registration_number": "50110342",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5051",
+      "archive_name": "73 Heytesbury Street — house (NIAH 50110343)",
+      "registration_number": "50110343",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5052",
+      "archive_name": "74 Heytesbury Street — house (NIAH 50110344)",
+      "registration_number": "50110344",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5053",
+      "archive_name": "75 Heytesbury Street — house (NIAH 50110345)",
+      "registration_number": "50110345",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5054",
+      "archive_name": "76 Heytesbury Street — house (NIAH 50110346)",
+      "registration_number": "50110346",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5055",
+      "archive_name": "78 Heytesbury Street — house (NIAH 50110348)",
+      "registration_number": "50110348",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5056",
+      "archive_name": "82 Heytesbury Street — house (NIAH 50110349)",
+      "registration_number": "50110349",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5057",
+      "archive_name": "20 Pleasants Street — house (NIAH 50110350)",
+      "registration_number": "50110350",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5058",
+      "archive_name": "21 Pleasants Street — house (NIAH 50110351)",
+      "registration_number": "50110351",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5059",
+      "archive_name": "22 Pleasants Street — house (NIAH 50110352)",
+      "registration_number": "50110352",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5060",
+      "archive_name": "23 Pleasants Street — house (NIAH 50110353)",
+      "registration_number": "50110353",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5061",
+      "archive_name": "24 Pleasants Street — house (NIAH 50110354)",
+      "registration_number": "50110354",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5062",
+      "archive_name": "26 Pleasants Street — house (NIAH 50110356)",
+      "registration_number": "50110356",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5063",
+      "archive_name": "27 Pleasants Street — house (NIAH 50110357)",
+      "registration_number": "50110357",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5064",
+      "archive_name": "28 Pleasants Street — house (NIAH 50110358)",
+      "registration_number": "50110358",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5065",
+      "archive_name": "29 Pleasants Street — house (NIAH 50110359)",
+      "registration_number": "50110359",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5066",
+      "archive_name": "30 Pleasants Street — house (NIAH 50110360)",
+      "registration_number": "50110360",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5067",
+      "archive_name": "31 Pleasants Street — house (NIAH 50110361)",
+      "registration_number": "50110361",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5068",
+      "archive_name": "32 Pleasants Street — house (NIAH 50110362)",
+      "registration_number": "50110362",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5069",
+      "archive_name": "33 Pleasants Street — house (NIAH 50110363)",
+      "registration_number": "50110363",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5070",
+      "archive_name": "34 Pleasants Street — house (NIAH 50110364)",
+      "registration_number": "50110364",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5071",
+      "archive_name": "72 Heytesbury Street — house (NIAH 50110365)",
+      "registration_number": "50110365",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5072",
+      "archive_name": "15 Grantham Street — house (NIAH 50110366)",
+      "registration_number": "50110366",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5073",
+      "archive_name": "16 Grantham Street — house (NIAH 50110367)",
+      "registration_number": "50110367",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5074",
+      "archive_name": "17 Grantham Street — house (NIAH 50110368)",
+      "registration_number": "50110368",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5075",
+      "archive_name": "18 Grantham Street — house (NIAH 50110369)",
+      "registration_number": "50110369",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5076",
+      "archive_name": "19 Grantham Street — house (NIAH 50110370)",
+      "registration_number": "50110370",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5077",
+      "archive_name": "20 Grantham Street — house (NIAH 50110371)",
+      "registration_number": "50110371",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5078",
+      "archive_name": "21 Grantham Street — house (NIAH 50110372)",
+      "registration_number": "50110372",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5079",
+      "archive_name": "22 Grantham Street — house (NIAH 50110373)",
+      "registration_number": "50110373",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5080",
+      "archive_name": "Harrington Street — post box (NIAH 50110374)",
+      "registration_number": "50110374",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5081",
+      "archive_name": "59 Heytesbury Street — house (NIAH 50110378)",
+      "registration_number": "50110378",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5082",
+      "archive_name": "60 Heytesbury Street — house (NIAH 50110379)",
+      "registration_number": "50110379",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5083",
+      "archive_name": "61 Heytesbury Street — house (NIAH 50110380)",
+      "registration_number": "50110380",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5084",
+      "archive_name": "62 Heytesbury Street — house (NIAH 50110381)",
+      "registration_number": "50110381",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5085",
+      "archive_name": "63 Heytesbury Street — house (NIAH 50110382)",
+      "registration_number": "50110382",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5086",
+      "archive_name": "64 Heytesbury Street — house (NIAH 50110383)",
+      "registration_number": "50110383",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5087",
+      "archive_name": "47 Synge Street — house (NIAH 50110384)",
+      "registration_number": "50110384",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5088",
+      "archive_name": "46 Synge Street — house (NIAH 50110385)",
+      "registration_number": "50110385",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5089",
+      "archive_name": "45 Synge Street — house (NIAH 50110386)",
+      "registration_number": "50110386",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5090",
+      "archive_name": "44 Synge Street — house (NIAH 50110387)",
+      "registration_number": "50110387",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5091",
+      "archive_name": "43 Synge Street — house (NIAH 50110388)",
+      "registration_number": "50110388",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5092",
+      "archive_name": "42 Synge Street — house (NIAH 50110389)",
+      "registration_number": "50110389",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5093",
+      "archive_name": "41 Synge Street — house (NIAH 50110390)",
+      "registration_number": "50110390",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5094",
+      "archive_name": "40 Synge Street — house (NIAH 50110391)",
+      "registration_number": "50110391",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5095",
+      "archive_name": "39 Synge Street — house (NIAH 50110392)",
+      "registration_number": "50110392",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5096",
+      "archive_name": "38 Synge Street — house (NIAH 50110393)",
+      "registration_number": "50110393",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5097",
+      "archive_name": "39 Harrington Street — house (NIAH 50110396)",
+      "registration_number": "50110396",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5098",
+      "archive_name": "40 Harrington Street — house (NIAH 50110397)",
+      "registration_number": "50110397",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5099",
+      "archive_name": "41 Harrington Street — house (NIAH 50110398)",
+      "registration_number": "50110398",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5100",
+      "archive_name": "42 Harrington Street — house (NIAH 50110399)",
+      "registration_number": "50110399",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5101",
+      "archive_name": "43 Harrington Street — house (NIAH 50110400)",
+      "registration_number": "50110400",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5102",
+      "archive_name": "44 Harrington Street — house (NIAH 50110401)",
+      "registration_number": "50110401",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5103",
+      "archive_name": "45 Harrington Street — house (NIAH 50110402)",
+      "registration_number": "50110402",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5104",
+      "archive_name": "47 Harrington Street — house (NIAH 50110404)",
+      "registration_number": "50110404",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5105",
+      "archive_name": "48 Harrington Street — house (NIAH 50110405)",
+      "registration_number": "50110405",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5106",
+      "archive_name": "12 Camden Street Upper — house (NIAH 50110406)",
+      "registration_number": "50110406",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5107",
+      "archive_name": "6 Camden Street Upper — house (NIAH 50110412)",
+      "registration_number": "50110412",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5108",
+      "archive_name": "5 Camden Street Upper — house (NIAH 50110413)",
+      "registration_number": "50110413",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5109",
+      "archive_name": "4 Camden Street Upper — house (NIAH 50110414)",
+      "registration_number": "50110414",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5110",
+      "archive_name": "3 Camden Street Upper — house (NIAH 50110415)",
+      "registration_number": "50110415",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5111",
+      "archive_name": "2 Camden Street Upper — house (NIAH 50110416)",
+      "registration_number": "50110416",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5112",
+      "archive_name": "50 Camden Street Lower — house (NIAH 50110418)",
+      "registration_number": "50110418",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5113",
+      "archive_name": "51 Camden Street Lower — house (NIAH 50110419)",
+      "registration_number": "50110419",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5114",
+      "archive_name": "52 Camden Street Lower — house (NIAH 50110420)",
+      "registration_number": "50110420",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5115",
+      "archive_name": "56 Camden Street Lower — house (NIAH 50110421)",
+      "registration_number": "50110421",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5116",
+      "archive_name": "32 Lennox Street — apartment/flat (purpose-built), shop/retail outlet (NIAH 50110423)",
+      "registration_number": "50110423",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5117",
+      "archive_name": "34 Lennox Street — shop/retail outlet, apartment/flat (purpose-built) (NIAH 50110424)",
+      "registration_number": "50110424",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5118",
+      "archive_name": "36 Lennox Street — apartment/flat (purpose-built), shop/retail outlet (NIAH 50110425)",
+      "registration_number": "50110425",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5119",
+      "archive_name": "38 Lennox Street — shop/retail outlet, apartment/flat (purpose-built) (NIAH 50110426)",
+      "registration_number": "50110426",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5120",
+      "archive_name": "35 Camden Street Upper — house (NIAH 50110428)",
+      "registration_number": "50110428",
+      "status": "MATCHED",
+      "official_name": "",
+      "official_local_authority": "Dublin City Council",
+      "official_county": "DUBLIN",
+      "source_match_count": 1
+    },
+    {
+      "archive_id": "DUB-BLD-5121",
+      "archive_name": "5 Charlemont Street — house (NIAH 50110430)",
+      "registration_number": "50110430",
       "status": "MATCHED",
       "official_name": "",
       "official_local_authority": "Dublin City Council",

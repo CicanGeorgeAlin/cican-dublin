@@ -6,6 +6,7 @@ const CATALOGUE = path.join(ROOT, "data/niah-registered-objects.json");
 const OUTPUT = path.join(ROOT, "audit/niah-footprint-positioning-audit.json");
 const LAYER = "https://services-eu1.arcgis.com/v5dOXTEOb7ZHdNyQ/ArcGIS/rest/services/NIAH_Building_Footprints/FeatureServer/0";
 const PAGE_SIZE = 500;
+const REGISTRATION_BATCH_SIZE = 200;
 
 function cleanRegistration(value) {
   if (value === null || value === undefined || value === "") return null;
@@ -39,45 +40,68 @@ function pointInGeometry(point, geometry) {
   return polygons.some(rings => rings.length > 0 && pointInRing(point, rings[0]) &&
     !rings.slice(1).some(hole => pointInRing(point, hole)));
 }
-function polygonCentroid(ring) {
+function ringAreaCentroid(ring) {
   let twiceArea = 0, x = 0, y = 0;
   for (let i = 0; i < ring.length - 1; i++) {
     const [x0, y0] = ring[i], [x1, y1] = ring[i + 1];
     const cross = x0 * y1 - x1 * y0;
-    twiceArea += cross; x += (x0 + x1) * cross; y += (y0 + y1) * cross;
+    twiceArea += cross;
+    x += (x0 + x1) * cross;
+    y += (y0 + y1) * cross;
   }
-  if (Math.abs(twiceArea) < 1e-14) {
-    const points = ring.slice(0, -1);
-    return points.reduce((a, p) => [a[0] + p[0] / points.length, a[1] + p[1] / points.length], [0, 0]);
+  if (Math.abs(twiceArea) < 1e-14) return null;
+  return { area: twiceArea / 2, centroid: [x / (3 * twiceArea), y / (3 * twiceArea)] };
+}
+function polygonCentroid(rings) {
+  let signedArea = 0, x = 0, y = 0;
+  for (const ring of rings) {
+    const result = ringAreaCentroid(ring);
+    if (!result) continue;
+    signedArea += result.area;
+    x += result.centroid[0] * result.area;
+    y += result.centroid[1] * result.area;
   }
-  return [x / (3 * twiceArea), y / (3 * twiceArea)];
+  if (Math.abs(signedArea) < 1e-14) return null;
+  return { area: Math.abs(signedArea), centroid: [x / signedArea, y / signedArea] };
 }
 function geometryCentroid(geometry) {
   const polygons = geometry?.type === "Polygon" ? [geometry.coordinates] :
     geometry?.type === "MultiPolygon" ? geometry.coordinates : [];
-  const centroids = polygons.filter(p => p[0]?.length >= 4).map(p => polygonCentroid(p[0]));
-  if (!centroids.length) return null;
-  return [centroids.reduce((s, p) => s + p[0], 0) / centroids.length,
-    centroids.reduce((s, p) => s + p[1], 0) / centroids.length];
+  let totalArea = 0, x = 0, y = 0;
+  for (const rings of polygons) {
+    const result = polygonCentroid(rings);
+    if (!result) continue;
+    totalArea += result.area;
+    x += result.centroid[0] * result.area;
+    y += result.centroid[1] * result.area;
+  }
+  return totalArea > 0 ? [x / totalArea, y / totalArea] : null;
 }
 async function requestJson(url) {
-  const response = await fetch(url, { headers: { "User-Agent": "CICAN-DUBLIN-Physical-Positioning-Audit/1.0" } });
+  const response = await fetch(url, { headers: { "User-Agent": "CICAN-DUBLIN-Physical-Positioning-Audit/1.1" } });
   if (!response.ok) throw new Error(`ArcGIS request failed: HTTP ${response.status} ${response.statusText}`);
   const json = await response.json();
   if (json.error) throw new Error(`ArcGIS error: ${JSON.stringify(json.error)}`);
   return json;
 }
-async function fetchFootprints() {
-  const idsUrl = new URL(LAYER + "/query");
-  idsUrl.search = new URLSearchParams({
-    where: "County = 'Dublin' AND REG_NO IS NOT NULL",
-    returnIdsOnly: "true",
-    returnGeometry: "false",
-    f: "json"
-  });
-  const idsData = await requestJson(idsUrl);
-  const ids = idsData.objectIds || [];
-  if (!ids.length) throw new Error("The official footprint layer returned no Dublin object IDs; refusing to publish an empty audit.");
+async function fetchFootprints(registrations) {
+  const objectIds = new Set();
+  for (let i = 0; i < registrations.length; i += REGISTRATION_BATCH_SIZE) {
+    const numeric = registrations.slice(i, i + REGISTRATION_BATCH_SIZE)
+      .map(value => Number(value)).filter(Number.isFinite);
+    if (!numeric.length) continue;
+    const url = new URL(LAYER + "/query");
+    url.search = new URLSearchParams({
+      where: `REG_NO IN (${numeric.join(",")})`,
+      returnIdsOnly: "true",
+      returnGeometry: "false",
+      f: "json"
+    });
+    const data = await requestJson(url);
+    for (const id of data.objectIds || []) objectIds.add(id);
+  }
+  const ids = [...objectIds];
+  if (!ids.length) throw new Error("No footprint IDs matched any catalogue registration; refusing to publish an unverified empty audit.");
   const features = [];
   for (let i = 0; i < ids.length; i += PAGE_SIZE) {
     const url = new URL(LAYER + "/query");
@@ -106,13 +130,16 @@ function footprintSummary(feature, record) {
   const centroidDistance = point && centroid ? haversine(point, centroid) : null;
   return {
     registration_number: cleanRegistration(feature.properties?.REG_NO),
+    catalogue_title: record.name ?? record.title ?? null,
     footprint_object_id: feature.properties?.OBJECTID ?? null,
+    footprint_count_for_registration: null,
     footprint_name: feature.properties?.NAME ?? null,
+    footprint_county_attribute: feature.properties?.County ?? null,
     footprint_address: [feature.properties?.NUMBER_, feature.properties?.STREET1, feature.properties?.STREET2, feature.properties?.TOWN].filter(Boolean).join(", "),
     current_catalogue_point: point ? { latitude: point[1], longitude: point[0] } : null,
-    footprint_centroid_wgs84: centroid ? { latitude: centroid[1], longitude: centroid[0] } : null,
+    footprint_centroid_wgs84_review_only: centroid ? { latitude: centroid[1], longitude: centroid[0] } : null,
     current_point_inside_footprint: point ? inside : null,
-    distance_from_catalogue_point_to_footprint_centroid_m: point && centroid ? Math.round(centroidDistance * 10) / 10 : null,
+    distance_from_catalogue_point_to_footprint_centroid_m_review_only: point && centroid ? Math.round(centroidDistance * 10) / 10 : null,
     positioning_status: !point ? "MISSING_CATALOGUE_POINT" : inside ? "POINT_WITHIN_OFFICIAL_FOOTPRINT" : "POINT_OUTSIDE_OFFICIAL_FOOTPRINT_REVIEW_REQUIRED",
     action: inside
       ? "Retain the source point provisionally; footprint confirms it falls within the mapped building outline, but does not prove a doorway or micro-feature position."
@@ -129,33 +156,51 @@ for (const record of catalogue) {
   if (!byReg.has(reg)) byReg.set(reg, []);
   byReg.get(reg).push(record);
 }
-const { ids, features } = await fetchFootprints();
+const registrations = [...byReg.keys()];
+const { ids, features } = await fetchFootprints(registrations);
 const grouped = new Map();
 for (const feature of features) {
   const reg = cleanRegistration(feature.properties?.REG_NO);
-  if (!reg) continue;
+  if (!reg || !byReg.has(reg)) continue;
   if (!grouped.has(reg)) grouped.set(reg, []);
   grouped.get(reg).push(feature);
 }
-const matches = [], duplicateFootprintRegistrations = [], catalogueRegistrationsWithoutFootprints = [];
-let matchedCatalogueRecords = 0;
-for (const [reg, records] of byReg) {
+const records = [], duplicateFootprintRegistrations = [], catalogueRegistrationsWithoutFootprints = [];
+for (const [reg, catalogueRecords] of byReg) {
   const footprints = grouped.get(reg) || [];
   if (!footprints.length) {
     catalogueRegistrationsWithoutFootprints.push(reg);
+    for (const record of catalogueRecords) {
+      const point = recordPoint(record);
+      records.push({
+        registration_number: reg,
+        catalogue_title: record.name ?? record.title ?? null,
+        footprint_object_id: null,
+        footprint_name: null,
+        footprint_address: null,
+        current_catalogue_point: point ? { latitude: point[1], longitude: point[0] } : null,
+        footprint_centroid_wgs84_review_only: null,
+        current_point_inside_footprint: null,
+        distance_from_catalogue_point_to_footprint_centroid_m_review_only: null,
+        positioning_status: point ? "NO_FOOTPRINT_MATCH" : "MISSING_CATALOGUE_POINT_AND_NO_FOOTPRINT",
+        action: "No matched polygon is not proof of a bad coordinate. Check whether this is a non-building asset, missing footprint, unmatched registration or source coverage gap; use independent evidence."
+      });
+    }
     continue;
   }
   if (footprints.length > 1) duplicateFootprintRegistrations.push({ registration_number: reg, footprint_count: footprints.length });
-  for (const record of records) {
+  for (const record of catalogueRecords) {
     for (const feature of footprints) {
-      matches.push(footprintSummary(feature, record));
-      matchedCatalogueRecords++;
+      const row = footprintSummary(feature, record);
+      row.footprint_count_for_registration = footprints.length;
+      records.push(row);
     }
   }
 }
-const statuses = matches.reduce((acc, row) => (acc[row.positioning_status] = (acc[row.positioning_status] || 0) + 1, acc), {});
+const statuses = records.reduce((acc, row) => (acc[row.positioning_status] = (acc[row.positioning_status] || 0) + 1, acc), {});
 const report = {
   audit_title: "CICAN Dublin — official NIAH building-footprint positioning audit",
+  audit_version: "1.1",
   audited_at: new Date().toISOString(),
   source: {
     title: "NIAH Building Footprints",
@@ -163,37 +208,39 @@ const report = {
     source_registration_field: "REG_NO",
     source_geometry: "Polygon / MultiPolygon",
     source_spatial_reference: "EPSG:2157; query output transformed to EPSG:4326 for comparison",
-    source_retrieval: "Official ArcGIS Feature Service queried live by Dublin county attribute and object-ID batches",
+    source_retrieval: "Official ArcGIS Feature Service queried by batches of catalogue registration numbers; no county text filter is applied.",
     source_note: "A building footprint is a stronger building-level spatial reference than a point centroid. It does not locate a specific entrance, plaque, pavement feature or other micro-detail."
   },
   catalogue_record_count: catalogue.length,
-  unique_catalogue_registration_count: byReg.size,
-  official_dublin_footprint_object_count: ids.length,
-  retrieved_footprint_feature_count: features.length,
-  matched_catalogue_record_footprint_pairs: matchedCatalogueRecords,
-  unique_catalogue_registrations_with_footprints: [...grouped.keys()].filter(reg => byReg.has(reg)).length,
+  unique_catalogue_registration_count: registrations.length,
+  matched_footprint_feature_count: features.length,
+  unique_catalogue_registrations_with_footprints: grouped.size,
   catalogue_registrations_without_footprints: catalogueRegistrationsWithoutFootprints.length,
   duplicate_footprint_registration_count: duplicateFootprintRegistrations.length,
   positioning_status_counts: statuses,
+  audit_row_count: records.length,
   limitations: [
-    "The audit compares each existing catalogue point with the official building-footprint polygon; it does not claim that a point inside a footprint identifies the exact entrance or a micro-feature.",
-    "Records without a building polygon may be non-building assets, non-footprint structures, unmapped buildings or registration/data mismatches; each needs a separate review.",
+    "The audit compares each existing catalogue point with a matched official building-footprint polygon; it does not claim that a point inside a footprint identifies the exact entrance or a micro-feature.",
+    "Records without a building polygon may be non-building assets, non-footprint structures, unmapped buildings or registration/data mismatches; each receives an explicit review row.",
     "No production coordinates are changed by this audit.",
     "NIAH documentation describes legacy point centroids as digitised relative to OSI 6-inch mapping; positional precision is not guaranteed by the presence of decimal places.",
+    "Polygon centroids are approximate review aids calculated from returned WGS84 geometry; they are not proposed replacement coordinates.",
     "Founder GPS verification and current on-site condition remain separate evidence requirements."
   ],
   duplicate_footprint_registrations: duplicateFootprintRegistrations,
   catalogue_registrations_without_footprints: catalogueRegistrationsWithoutFootprints,
-  records: matches
+  records
 };
 await fs.mkdir(path.dirname(OUTPUT), { recursive: true });
 await fs.writeFile(OUTPUT, JSON.stringify(report, null, 2) + "\n");
 console.log(JSON.stringify({
   output: path.relative(ROOT, OUTPUT),
-  officialDublinFootprintObjects: ids.length,
-  retrievedFootprints: features.length,
-  uniqueCatalogueRegistrationsWithFootprints: report.unique_catalogue_registrations_with_footprints,
-  catalogueRegistrationsWithoutFootprints: catalogueRegistrationsWithoutFootprints.length,
+  catalogueRecords: catalogue.length,
+  uniqueCatalogueRegistrations: registrations.length,
+  matchedFootprints: features.length,
+  registrationsWithFootprints: grouped.size,
+  registrationsWithoutFootprints: catalogueRegistrationsWithoutFootprints.length,
   duplicateFootprintRegistrations: duplicateFootprintRegistrations.length,
-  positioningStatusCounts: statuses
+  positioningStatusCounts: statuses,
+  auditRows: records.length
 }, null, 2));

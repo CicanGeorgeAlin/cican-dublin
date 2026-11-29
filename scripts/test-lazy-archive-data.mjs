@@ -119,6 +119,31 @@ test("the browser detail loader resolves full records, source references and vis
   for (const id of Object.keys(expectedVisuals)) assert.equal(JSON.stringify(bundle.visuals[id]), JSON.stringify(expectedVisuals[id]));
 });
 
+
+test("the separate archive catalogue resolves full records and linked evidence from the same shards", async () => {
+  const archivePage = fs.readFileSync("archive.html", "utf8");
+  const helperStart = archivePage.indexOf("const SHARD_COUNT=64;");
+  const fetchStart = archivePage.indexOf("async function fetchGzipJson(", helperStart);
+  const loaderStart = archivePage.indexOf("function loadShardNumber(", fetchStart);
+  const helperEnd = archivePage.indexOf("function loadSearchIndex()", loaderStart);
+  assert.ok(helperStart >= 0 && fetchStart > helperStart && loaderStart > fetchStart && helperEnd > loaderStart);
+  const helperCode = archivePage.slice(helperStart, fetchStart) + archivePage.slice(loaderStart, helperEnd);
+  const sandbox = {
+    fetchGzipJson: async url => read("preview/data/" + url.replace("./preview/data/", ""))
+  };
+  vm.runInNewContext(helperCode + "\nglobalThis.testLoadFullRecord=loadFullRecord;", sandbox);
+  const record = niah.find(item => Array.isArray(item.sources) && item.sources.length);
+  const bundle = await sandbox.testLoadFullRecord(record.id);
+  assert.equal(JSON.stringify(bundle.record), JSON.stringify(record));
+  const sourceById = new Map(sources.map(source => [source.id, source]));
+  const expectedSources = (record.sources || []).map(id => sourceById.get(id)).filter(Boolean);
+  assert.equal(JSON.stringify(bundle.sources), JSON.stringify(expectedSources));
+  const visualIds = [record.id, record.parent_id].filter(Boolean);
+  const expectedVisuals = Object.fromEntries(visuals.records.filter(item => visualIds.includes(item.record_id)).map(item => [item.record_id, item]));
+  assert.deepEqual(Object.keys(bundle.visuals).sort(), Object.keys(expectedVisuals).sort());
+  for (const id of Object.keys(expectedVisuals)) assert.equal(JSON.stringify(bundle.visuals[id]), JSON.stringify(expectedVisuals[id]));
+});
+
 test("first-visit payload is only the compact map index, not the canonical 56 MB datasets", () => {
   const mapIndexBytes = fs.statSync("preview/data/map-index.json.gz").size;
   const canonicalBytes = ["data/niah-registered-objects.json", "data/sources.json", "data/visual-assets.json"]

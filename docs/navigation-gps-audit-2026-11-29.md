@@ -13,6 +13,7 @@ Static review of the production MapLibre application, GPS tracking, pedestrian r
 - GPS fixes with invalid coordinates, missing/non-positive accuracy, reported accuracy above 100 m, stale timestamps older than 15 seconds, and certain implausible jumps are rejected.
 - Raw fixes are stored separately in `state.locationLastFix`; a smoothed display position is stored in `state.locationDisplayFix`.
 - A live GPS readout displays raw latitude/longitude and the browser-reported horizontal accuracy. A session CSV export includes raw and display coordinates, accuracy, speed/heading, route offset and route progress.
+- Walking route origins now require a fresh GPS fix (15 seconds or newer) with reported horizontal accuracy of 35 m or better; weaker fixes remain visible but cannot start or reroute a pedestrian route.
 - Walking routes are requested from the public Valhalla endpoint `https://valhalla1.openstreetmap.de/route`.
 - The map draws the route, displays manoeuvre instructions, tracks route progress and attempts off-route recalculation.
 - Heading-up mode uses device orientation where available.
@@ -43,7 +44,8 @@ The detail view now treats every destination as a reference point unless the rec
 ## Validation status
 
 - Static source review: completed.
-- Coordinate trust-gate regression assertions: added; CI pending.
+- Coordinate trust-gate regression assertions: added; CI passed.
+- Fresh GPS route-origin gate: added; requires a valid coordinate, a fix no older than 15 seconds, and reported accuracy no worse than ±35 m. Low-quality fixes keep the requested route pending until a better fix arrives; regression tests added.
 - Change inspection: completed.
 - Production deployment: not performed; `main` remains untouched.
 - Browser interaction test: not performed in this environment.

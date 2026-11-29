@@ -112,9 +112,10 @@ jobs:
           for attempt in 1 2 3; do
             git fetch origin main
             git reset --hard origin/main
+            node scripts/generate-lazy-archive-data.mjs
             node scripts/audit-niah-registrations.mjs
             node scripts/audit-niah-dublin-coverage.mjs
-            git add audit/niah-340-official-register-audit.json audit/niah-dublin-coverage-audit.json audit/niah-dublin-missing-registrations.json
+            git add preview/data audit/niah-340-official-register-audit.json audit/niah-dublin-coverage-audit.json audit/niah-dublin-missing-registrations.json
             if git diff --cached --quiet; then
               echo "Official NIAH audit and queue are unchanged."
               exit 0

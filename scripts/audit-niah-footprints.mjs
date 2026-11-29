@@ -191,6 +191,35 @@ function footprintSummary(features, record) {
   };
 }
 
+if (process.argv.includes("--self-test")) {
+  const assert = await import("node:assert/strict");
+  const square = { type: "Polygon", coordinates: [[[0,0],[2,0],[2,2],[0,2],[0,0]]] };
+  const squareWithHole = { type: "Polygon", coordinates: [
+    [[0,0],[4,0],[4,4],[0,4],[0,0]],
+    [[1,1],[1,3],[3,3],[3,1],[1,1]]
+  ] };
+  const multi = { type: "MultiPolygon", coordinates: [
+    [[[0,0],[2,0],[2,2],[0,2],[0,0]]],
+    [[[10,0],[11,0],[11,1],[10,1],[10,0]]]
+  ] };
+  assert.equal(cleanRegistration("1234567"), "01234567");
+  assert.equal(recordPoint({ latitude: null, longitude: 0 }), null);
+  assert.deepEqual(recordPoint({ latitude: 53.35, longitude: -6.26 }), [-6.26, 53.35]);
+  assert.equal(pointInGeometry([1,1], square), "INSIDE");
+  assert.equal(pointInGeometry([3,1], square), "OUTSIDE");
+  assert.equal(pointInGeometry([0,1], square), "BOUNDARY");
+  assert.equal(pointInGeometry([2,2], squareWithHole), "INSIDE");
+  assert.equal(pointInGeometry([2,2], squareWithHole), "INSIDE");
+  assert.equal(pointInGeometry([2,2], multi), "INSIDE");
+  assert.equal(pointInGeometry([10.5,0.5], multi), "INSIDE");
+  assert.equal(pointInGeometry([5,5], multi), "OUTSIDE");
+  const centroid = geometryCentroid(multi);
+  assert.ok(Math.abs(centroid[0] - 2.9) < 1e-8, "multipolygon centroid must be area-weighted");
+  assert.ok(Math.abs(centroid[1] - 0.9) < 1e-8, "multipolygon centroid must be area-weighted");
+  console.log("Physical positioning geometry self-tests passed.");
+  process.exit(0);
+}
+
 const catalogue = JSON.parse(await fs.readFile(CATALOGUE, "utf8"));
 if (!Array.isArray(catalogue)) throw new Error("Public NIAH catalogue is not an array.");
 const registrationsByRecord = catalogue.map(record => cleanRegistration(record.national_inventory_reference));

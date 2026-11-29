@@ -10,8 +10,8 @@
 4. Confirm that the photograph was taken by the founder and may be published.
 5. Capture the photograph.
 6. The browser re-encodes it as WebP, with a 1,280 px maximum long edge, a 55 KB target and a 80 KB hard publication ceiling. Canvas re-encoding removes EXIF metadata.
-7. The WebP file is uploaded under `assets/founder-photos/{object-id}/`.
-8. Its metadata is written to `data/photo-index/by-object/{object-id}.json`.
+7. The WebP file is added under `assets/founder-photos/{object-id}/`.
+8. Its metadata is written to `data/photo-index/by-object/{object-id}.json` in the same atomic Git commit as the image.
 9. The archive retrieves that small index only when the matching record is opened.
 
 ## Storage model
@@ -22,7 +22,7 @@
 - `schemas/founder-photo-index.schema.json`: per-record index contract.
 - `photos/originals/`: reserved for separately preserved original photographs; originals are not uploaded by the public uploader.
 
-The legacy `data/founder-photos.json` remains untouched for backward compatibility but is no longer loaded by the archive or updated by the V1 uploader.
+The image and its per-location index are published together in one Git tree commit, so the website cannot see an image without its index or vice versa. The legacy `data/founder-photos.json` remains untouched for backward compatibility but is no longer loaded by the archive or updated by the V1 uploader.
 
 ## Why indexes are per location
 

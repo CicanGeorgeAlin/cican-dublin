@@ -1,0 +1,102 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { gunzipSync } from "node:zlib";
+
+const root = process.cwd();
+const read = file => JSON.parse(gunzipSync(fs.readFileSync(path.join(root, file))).toString("utf8"));
+const shardFor = value => {
+  let hash = 2166136261;
+  for (const char of String(value)) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619);
+  return (hash >>> 0) % 64;
+};
+const shardName = id => String(shardFor(id)).padStart(2, "0") + ".json.gz";
+const niah = JSON.parse(fs.readFileSync("data/niah-registered-objects.json", "utf8"));
+const sources = JSON.parse(fs.readFileSync("data/sources.json", "utf8"));
+const visuals = JSON.parse(fs.readFileSync("data/visual-assets.json", "utf8"));
+const index = read("preview/data/map-index.json.gz");
+const search = read("preview/data/search-index.json.gz");
+const recordCache = new Map(), sourceCache = new Map(), visualCache = new Map();
+const load = (cache, folder, id) => {
+  const name = shardName(id);
+  if (!cache.has(name)) cache.set(name, read("preview/data/" + folder + "/" + name));
+  return cache.get(name);
+};
+
+test("compact map index covers every canonical NIAH record exactly once", () => {
+  assert.equal(index.schema_version, 1);
+  assert.equal(index.record_count, niah.length);
+  assert.equal(index.records.length, niah.length);
+  const ids = index.records.map(record => record.id);
+  assert.equal(new Set(ids).size, ids.length);
+  const canonicalById = new Map(niah.map(record => [record.id, record]));
+  for (const item of index.records) {
+    const full = canonicalById.get(item.id);
+    assert.ok(full, "index ID must exist in canonical archive: " + item.id);
+    for (const field of ["name", "category", "district", "address", "latitude", "longitude", "verification_status", "photography_status", "historical_period", "national_inventory_reference", "coordinate_status", "coordinate_role", "parent_id"]) {
+      const expected = field === "parent_id" ? (full[field] || "") : (field === "category" || field === "district" || field === "address" || field === "verification_status" || field === "photography_status" || field === "historical_period" || field === "national_inventory_reference" || field === "coordinate_status" || field === "coordinate_role" ? (full[field] || "") : (full[field] ?? null));
+      assert.equal(item[field], expected, "map index must preserve " + field + " for " + item.id);
+    }
+    assert.equal(item.detail_shard, String(shardFor(item.id)).padStart(2, "0"));
+    assert.ok(!("historical_description" in item) && !("historical_significance" in item) && !("sources" in item), "full editorial/evidence data must remain lazy-loaded");
+  }
+});
+
+test("every complete record is preserved byte-for-byte at the parsed JSON value level in its lazy shard", () => {
+  const ids = new Set();
+  for (const summary of index.records) {
+    const shard = load(recordCache, "record-shards", summary.id);
+    const record = shard[summary.id];
+    assert.ok(record, "full record must exist for " + summary.id);
+    assert.deepEqual(record, niah.find(item => item.id === summary.id), "full record and all provenance fields must be unchanged for " + summary.id);
+    ids.add(summary.id);
+  }
+  assert.equal(ids.size, niah.length);
+});
+
+test("source and visual provenance are fully retained in independently lazy-loaded shards", () => {
+  const sourceIds = new Set();
+  for (const source of sources) {
+    const shard = load(sourceCache, "source-shards", source.id);
+    assert.deepEqual(shard[source.id], source, "source record must be unchanged: " + source.id);
+    sourceIds.add(source.id);
+  }
+  const visualIds = new Set();
+  for (const visual of visuals.records) {
+    const shard = load(visualCache, "visual-shards", visual.record_id);
+    assert.deepEqual(shard[visual.record_id], visual, "visual record must be unchanged: " + visual.record_id);
+    visualIds.add(visual.record_id);
+  }
+  assert.equal(sourceIds.size, sources.length);
+  assert.equal(visualIds.size, visuals.records.length);
+});
+
+test("lazy search index retains the searchable content and source metadata", () => {
+  assert.equal(search.schema_version, 1);
+  assert.equal(search.records.length, niah.length);
+  const byId = new Map(search.records);
+  const sourceById = new Map(sources.map(source => [source.id, source]));
+  for (const record of niah) {
+    const text = byId.get(record.id);
+    assert.equal(typeof text, "string");
+    assert.ok(text.includes(String(record.name || "").toLocaleLowerCase()), "search text includes record name: " + record.id);
+    for (const id of record.sources || []) {
+      const source = sourceById.get(id);
+      if (source?.name) assert.ok(text.includes(String(source.name).toLocaleLowerCase()), "search text includes source title: " + record.id);
+    }
+  }
+});
+
+test("first-visit payload is only the compact map index, not the canonical 56 MB datasets", () => {
+  const mapIndexBytes = fs.statSync("preview/data/map-index.json.gz").size;
+  const canonicalBytes = ["data/niah-registered-objects.json", "data/sources.json", "data/visual-assets.json"]
+    .reduce((sum, file) => sum + fs.statSync(file).size, 0);
+  assert.ok(mapIndexBytes < 5 * 1024 * 1024, "compressed first-visit map index must stay below 5 MB");
+  assert.ok(mapIndexBytes < canonicalBytes * 0.15, "first-visit payload must be at least 85% smaller than the former initial datasets");
+  const app = fs.readFileSync("preview/app/app.js", "utf8");
+  assert.match(app, /const DATA_URL="\.\.\/data\/map-index\.json\.gz"/);
+  assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
+  const bytes = fs.statSync("preview/data/map-index.json.gz").size;
+  console.log("First-visit map index: " + bytes + " bytes; former initial archive datasets: " + canonicalBytes + " bytes; reduction: " + (100 - bytes / canonicalBytes * 100).toFixed(1) + "%.");
+});

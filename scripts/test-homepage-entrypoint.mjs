@@ -40,8 +40,14 @@ test("public app and standalone map start without render-blocking MapLibre CDN t
 
 test("archive data and map dependencies begin loading concurrently", () => {
   const start = app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"'));
-  assert.ok(start.indexOf("const archivePromise=Promise.all") < start.indexOf("const mapPromise="), "archive fetch must start before awaiting map startup");
-  assert.match(start, /Promise\.all\(\[archivePromise,mapPromise\]\)/);
+  assert.ok(start.indexOf("const archivePromise=Promise.all") >= 0, "archive requests must begin together");
+  assert.ok(start.indexOf("const archivePromise=Promise.all") < start.indexOf("const mapPromise="), "archive requests must start before map dependency loading");
+  assert.match(start, /const mapPromise=\(async\(\)=>/);
+  assert.match(start, /void mapPromise;/, "map startup must run independently without blocking archive rendering");
+  const renderAt = start.indexOf("populateFilters();addMarkers();updateArchiveStats();renderList();");
+  assert.ok(renderAt > 0, "archive list rendering must remain present");
+  assert.ok(start.indexOf("void mapPromise;") < renderAt, "archive list must render without awaiting optional map startup");
+  assert.doesNotMatch(start.slice(0, renderAt), /await mapPromise/, "optional map startup must not block archive rendering");
 });
 
 test("service worker does not pre-cache the full NIAH catalogue during installation", () => {

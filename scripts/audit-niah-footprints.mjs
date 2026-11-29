@@ -208,8 +208,9 @@ if (process.argv.includes("--self-test")) {
   assert.equal(pointInGeometry([1,1], square), "INSIDE");
   assert.equal(pointInGeometry([3,1], square), "OUTSIDE");
   assert.equal(pointInGeometry([0,1], square), "BOUNDARY");
-  assert.equal(pointInGeometry([2,2], squareWithHole), "INSIDE");
-  assert.equal(pointInGeometry([2,2], squareWithHole), "INSIDE");
+  assert.equal(pointInGeometry([0.5,0.5], squareWithHole), "INSIDE");
+  assert.equal(pointInGeometry([2,2], squareWithHole), "OUTSIDE");
+  assert.equal(pointInGeometry([1,2], squareWithHole), "BOUNDARY");
   assert.equal(pointInGeometry([2,2], multi), "INSIDE");
   assert.equal(pointInGeometry([10.5,0.5], multi), "INSIDE");
   assert.equal(pointInGeometry([5,5], multi), "OUTSIDE");

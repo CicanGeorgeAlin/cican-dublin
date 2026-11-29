@@ -1,5 +1,20 @@
 import fs from "node:fs/promises";
 
+function parseCsv(text) {
+  const rows=[]; let row=[],field="",quoted=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(quoted){if(c==='"'&&text[i+1]==='"'){field+='"';i++;}else if(c==='"')quoted=false;else field+=c;}
+    else if(c==='"')quoted=true;
+    else if(c===","){row.push(field);field="";}
+    else if(c==="\n"){row.push(field.replace(/\r$/,""));rows.push(row);row=[];field="";}
+    else field+=c;
+  }
+  if(field.length||row.length){row.push(field.replace(/\r$/,""));rows.push(row);}
+  const headers=(rows.shift()||[]).map(x=>x.trim().replace(/^\uFEFF/,""));
+  return rows.filter(r=>r.some(v=>v.trim())).map(r=>Object.fromEntries(headers.map((h,i)=>[h,r[i]??""])));
+}
+
 const queue = JSON.parse(await fs.readFile("audit/niah-dublin-missing-registrations.json", "utf8"));
 const master = JSON.parse(await fs.readFile("data/objects.json", "utf8"));
 const publicObjects = JSON.parse(await fs.readFile("data/niah-registered-objects.json", "utf8"));
@@ -22,9 +37,29 @@ const published = new Set([
 ]);
 const sourceIds = new Set(sources.map(source => source.id));
 const addressKeys = new Set(master.map(item => normalizeAddress([item.address,item.district].join(" | "))).filter(Boolean));
+const sourceUrl = "https://heritagedata.maps.arcgis.com/sharing/rest/content/items/69689ebd654e4a83af76fdb4648f8529/data";
+const response = await fetch(sourceUrl, { headers: { "user-agent": "CICAN-Dublin-NIAH-Encoding-Diagnostic/1.0" } });
+if (!response.ok) throw new Error("Official CSV encoding probe failed: HTTP "+response.status);
+const sourceBytes = new Uint8Array(await response.arrayBuffer());
+const utf8Text = new TextDecoder("utf-8").decode(sourceBytes);
+const cp1252Text = new TextDecoder("windows-1252").decode(sourceBytes);
+const utf8Rows = parseCsv(utf8Text);
+const cp1252Rows = parseCsv(cp1252Text);
+const findField = (rows, pattern) => Object.keys(rows[0]||{}).find(k=>pattern.test(k.toLowerCase().replace(/[^a-z0-9]/g,"")));
+const utf8DescriptionField = findField(utf8Rows,/^description$/);
+const cpDescriptionField = findField(cp1252Rows,/^description$/);
+const cpAuthorityField = findField(cp1252Rows,/^localauthority$/);
+const cpCountyField = findField(cp1252Rows,/^county$/);
+const cpDublinRows = cp1252Rows.filter(row=>clean(row[cpCountyField]).toUpperCase()==="DUBLIN");
+const normalizedAuthority = value=>clean(value).normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
+const authorityValueCounts = {};
+for(const row of cpDublinRows){const v=clean(row[cpAuthorityField])||"(blank)";authorityValueCounts[v]=(authorityValueCounts[v]||0)+1;}
+const countReplacement = (rows,field)=>rows.reduce((n,row)=>n+(clean(row[field]).match(/�/g)||[]).length,0);
+
 const report = {
   generated_at: new Date().toISOString(),
   queue_rows: queue.length,
+  source_encoding_probe: { content_type: response.headers.get("content-type"), byte_length: sourceBytes.length, utf8_description_replacement_characters: countReplacement(utf8Rows,utf8DescriptionField), windows1252_description_replacement_characters: countReplacement(cp1252Rows,cpDescriptionField), utf8_dublin_rows: utf8Rows.filter(row=>clean(row[findField(utf8Rows,/^county$/)]).toUpperCase()==="DUBLIN").length, windows1252_dublin_rows: cpDublinRows.length, windows1252_authority_field: cpAuthorityField, windows1252_authority_values: authorityValueCounts, normalized_authority_values: Object.fromEntries(Object.entries(authorityValueCounts).map(([k,v])=>[normalizedAuthority(k),v])) },
   summary: {},
   by_authority: {},
   unrecognized_authorities: {},

@@ -12,7 +12,7 @@
 6. The browser re-encodes it as WebP, with a 1,280 px maximum long edge, a 55 KB target and an 80 KB hard publication ceiling. Canvas re-encoding removes EXIF metadata.
 7. The WebP file is added under `assets/founder-photos/{object-id}/`.
 8. Its metadata is written to `data/photo-index/by-object/{object-id}.json` in the same atomic Git commit as the image.
-9. The archive retrieves that small index only when the matching record is opened.
+9. The archive detail and map preview retrieve that small index only when the matching record is opened or selected.
 
 ## Storage model
 
@@ -26,7 +26,7 @@ The image and its per-location index are published together in one Git tree comm
 
 ## Why indexes are per location
 
-The archive no longer downloads a global photo manifest on startup. Opening a record requests only its own index. This keeps initial page loading independent of the total number of photographs and avoids rewriting one growing global manifest after every upload.
+The archive no longer downloads a global photo manifest on startup. Opening a record or selecting its map preview requests only its own index. This keeps initial page loading independent of the total number of photographs and avoids rewriting one growing global manifest after every upload.
 
 ## Free-hosting budget
 

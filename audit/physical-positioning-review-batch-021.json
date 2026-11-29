@@ -1,0 +1,235 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-021",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five additional NIAH records from the current official-footprint boundary review queue, including a historic bridge, lime kiln and buildings within the Palmerstown mill complex.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "For NIAH page coordinate pairs, EPSG:29902 is used only as a provisional interpretation because individual pages do not state a CRS. The NIAH download page states that the dataset supplies ITM, Lat/Long and National Grid; ITM is the official format to quote according to the national open-data catalogue. Confirm using official CSV/GIS metadata before any production change. Distances are WGS84 geodesic. Footprint centroids are not target coordinates."
+  },
+  "records": [
+    {
+      "registration_number": "11202030",
+      "archive_id": "DUB-BLD-0440",
+      "catalogue_title": "King's Hospital — former auxiliary building, bell tower and water pump",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.359651,
+        "longitude": -6.387996
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11202030",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11202030/kings-hospital-old-lucan-road-brooklawn-co-dublin",
+        "source_detail": "NIAH classifies the original use as outbuilding and describes a detached single-storey over basement former auxiliary building c.1830 on a quadrant plan, now a house. The concave side has a round-headed doorway and a niche housing a marble plaque; the convex side has painted rubble-stone walling and timber casement windows. A three-stage limestone bell tower and original water pump are attached to the convex side. Published page coordinate pair 307373,235568.",
+        "raw_coordinates": {
+          "easting": 307373,
+          "northing": 235568,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3596511157,
+          "longitude": -6.3879935944,
+          "distance_to_current_catalogue_point_m": 0.2
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 55978,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "King's Hospital, Old Lucan Road",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.2,
+        "centroid_distance_m_review_only": 21.7,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3598452125,
+          "longitude": -6.3880270164
+        },
+        "note": "Current archive point touches the matched polygon boundary and is about 21.7 m from its centroid. The NIAH page coordinate, provisionally transformed, is only about 0.2 m from current point. This close agreement is not independent if the archive point was originally derived from the same NIAH source."
+      },
+      "independent_context": {
+        "source": "South Dublin County Council Record of Protected Structures Schedule 3",
+        "source_url": "https://www.sdcc.ie/en/services/planning-building-control/heritage-and-conservation/protected-structures/record-of-protected-structures-schedule-3.pdf",
+        "source_detail": "The Council's schedule identifies Brooklawn (King's Hospital), Old Lucan Road as RPS 017, described as a two-storey Georgian-style house. This corroborates the wider historic estate, not the separate NIAH auxiliary building 11202030."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_TRANSFORM_ALIGNS_WITH_CURRENT_POINT_WITHIN_0.2M; FOOTPRINT_BOUNDARY_CONTACT; SITE_CONTAINS_MULTIPLE_SEPARATE_NIAH_ASSETS",
+      "recommended_action": "Retain current point provisionally. Clarify archive title to name the auxiliary building and its attached bell tower/water pump rather than the main Brooklawn House or the gate lodge. For field verification, photograph the concave doorway/plaque, bell tower and pump separately; decide whether the archive point represents the building envelope or a specific feature. Do not snap to the footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11203021",
+      "archive_id": "DUB-BLD-0457",
+      "catalogue_title": "4 The Street, Mill Lane, Palmerstown — worker's house",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.35788,
+        "longitude": -6.361514
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11203021",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11203021/4-the-street-mill-lane-palmerstown-lower-palmerstown-dublin",
+        "source_detail": "NIAH describes a terraced three-bay single-storey worker's house c.1910 with segmental-headed openings, single-pane timber sash windows, stone sills, timber door, iron vents and boot scraper in roughcast-rendered walls, and pitched slate roof with roughcast chimney stack. Published page coordinate pair 309139,235411.",
+        "raw_coordinates": {
+          "easting": 309139,
+          "northing": 235411,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3578798587,
+          "longitude": -6.361534163,
+          "distance_to_current_catalogue_point_m": 1.3
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56042,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "4, The Street, Mill Lane, Palmerstown",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 2,
+        "centroid_distance_m_review_only": 14.6,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3577490286,
+          "longitude": -6.36153044898
+        },
+        "note": "Address-matched footprint supports the correct individual house. Current point is approximately 2 m from the polygon boundary and 14.6 m from centroid. Provisional NIAH page transform is about 1.3 m from current."
+      },
+      "independent_context": {
+        "source": "South Dublin County Council Old Mills, Mill Lane, Palmerstown committee response (2021)",
+        "source_url": "https://meetings.southdublin.ie/Home/ViewReply/68732",
+        "source_detail": "Council states that the Mill Lane old mill buildings form a complex of ruined industrial mill buildings included in the Record of Protected Structures (RPS Ref. 060) and within Palmerstown Architectural Conservation Area. This confirms the wider mill-village heritage context, not the exact house coordinate."
+      },
+      "assessment": "STRONG_POSITION_CORROBORATION; INDIVIDUAL_ADDRESS_MATCHED_FOOTPRINT; PART_OF_LARGER_MILL_LANE_TERRACE_AND_MILL_COMPLEX",
+      "recommended_action": "Retain current point. Keep registration 11203021 distinct from neighbouring terrace houses and the older Mill Lane Manor (11203022). Field-check the 4 The Street frontage and entrance threshold. Do not snap to footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11203022",
+      "archive_id": "DUB-BLD-0458",
+      "catalogue_title": "Mill Lane Manor, 5 The Street, Mill Lane, Palmerstown",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.357921,
+        "longitude": -6.361558
+      },
+      "official_niah_evidence": {
+        "source": "NIAH Buildings of Ireland listing for registration 11203022",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/?county=&date_from=&date_to=&group=&location_type=building&query=chimney&search_page=30&type=",
+        "source_detail": "NIAH search listing identifies Mill Lane Manor at 5 The Street, Mill Lane, Palmerstown as a terraced two-bay two-storey house c.1780, with timber sash windows, stone sills, timber door and granite threshold stone, set in limestone rubble walls with brick dressings to openings. An individual record page coordinate pair was not retrieved for this review; no coordinate transformation is claimed."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56038,
+        "matched_footprint_name": "Mill Lane Manor",
+        "matched_footprint_address": "5, The Street, Mill Lane, Palmerstown",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 1.6,
+        "centroid_distance_m_review_only": 1.2,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3579158943,
+          "longitude": -6.3615736001
+        },
+        "note": "The named footprint and address directly match Mill Lane Manor. Current point is approximately 1.2 m from centroid and 1.6 m from boundary. This close geometric agreement is corroborative but not an exact survey of the doorway or frontage."
+      },
+      "independent_context": {
+        "source": "South Dublin County Council Old Mills, Mill Lane, Palmerstown committee response (2021)",
+        "source_url": "https://meetings.southdublin.ie/Home/ViewReply/68732",
+        "source_detail": "The Council identifies the Old Mills, Mill Lane as a protected complex of industrial mill buildings within Palmerstown ACA. This is area-level heritage context; it does not independently identify the house's exact coordinate."
+      },
+      "assessment": "NAMED_AND_ADDRESS_MATCHED_FOOTPRINT; CURRENT_POINT_WITHIN_APPROX_1.2M_OF_CENTROID; PAGE_COORDINATE_NOT_RETRIEVED",
+      "recommended_action": "Retain current point provisionally. Keep Mill Lane Manor (c.1780, 5 The Street) separate from the adjacent c.1910 worker's house at 4 The Street (11203021), and from the industrial mill buildings. Field-check the granite threshold and original frontage; do not treat the neighbouring houses or mill structures as one object.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11204003",
+      "archive_id": "DUB-BLD-0471",
+      "catalogue_title": "Celbridge Road, Lucan — c.1820 lime kiln",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.354527,
+        "longitude": -6.475079
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11204003",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11204003/celbridge-road-cooldrinagh-lucan-dublin",
+        "source_detail": "NIAH identifies a detached square-plan lime kiln c.1820, now partially incorporated into the modern house to the rere. Its base opening comprises four recessed arches with dressed voussoir blocks in squared limestone rubble; a limestone-paved area lies in front. Published page coordinate pair 301585,234869.",
+        "raw_coordinates": {
+          "easting": 301585,
+          "northing": 234869,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3545153729,
+          "longitude": -6.475118916,
+          "distance_to_current_catalogue_point_m": 3
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56187,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Celbridge Road, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.3,
+        "centroid_distance_m_review_only": 10.2,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3544384171,
+          "longitude": -6.4751215158
+        },
+        "note": "The current point lies approximately 0.3 m from a modern building footprint boundary, but the NIAH describes a kiln partially incorporated into the house. The centroid is not the kiln opening. Provisional NIAH coordinate transform is about 3 m from current."
+      },
+      "independent_context": {
+        "source": "South Dublin County Council Record of Protected Structures / Schedule 2",
+        "source_url": "https://www.sdcc.ie/en/download-it/publications/record-of-monuments-places.pdf",
+        "source_detail": "Council Schedule 2 lists Celbridge Road, Lucan — Lime Kiln as protected structure reference 098. This independently corroborates the kiln's heritage identity and location at street level."
+      },
+      "assessment": "NIAH_PAGE_TRANSFORM_APPROX_3M_FROM_CURRENT; SDCC_RPS_098_CORROBORATES_KILN; BUILDING_FOOTPRINT_IS_NOT_KILN_OPENING_REFERENCE",
+      "recommended_action": "Retain current point. For field verification, identify the four recessed arches and record GPS at the centre of the kiln's base opening, plus a separate point for the paved forecourt if useful. Keep the modern dwelling and kiln feature distinguishable. Do not snap to the building centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11207001",
+      "archive_id": "DUB-INF-0234",
+      "catalogue_title": "Alymer Bridge, Skeagh — 1784 canal bridge",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.306974,
+        "longitude": -6.54241
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11207001",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11207001/alymer-bridge-skeagh-co-dublin",
+        "source_detail": "NIAH identifies a single-arch rubble-stone road bridge over the canal, built 1784, with coursed ashlar piers, dressed voussoirs to a segmental arch, parapet walls curving to the towpaths, an inscribed stone panel on each outer face and rope-cut grooves on the south piers. Published page coordinate pair 297214,229482.",
+        "raw_coordinates": {
+          "easting": 297214,
+          "northing": 229482,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3069495127,
+          "longitude": -6.5423904513,
+          "distance_to_current_catalogue_point_m": 3
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56441,
+        "matched_footprint_name": "Alymer Bridge",
+        "matched_footprint_address": "No address populated",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.2,
+        "centroid_distance_m_review_only": 0.6,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.306969348,
+          "longitude": -6.5424047047
+        },
+        "note": "The official footprint is explicitly named Alymer Bridge and the current point is approximately 0.6 m from its centroid. However, the bridge is a linear structure and a polygon centroid is not a suitable navigational point. The provisional NIAH page transform is approximately 3 m from current."
+      },
+      "assessment": "BRIDGE_IDENTITY_AND_FOOTPRINT_MATCH; NIAH_PAGE_TRANSFORM_APPROX_3M_FROM_CURRENT; LINEAR_FEATURE_REQUIRES_DEFINED_REFERENCE",
+      "recommended_action": "Retain current point. Field-check the bridge deck centre or a clearly defined public access point; separately document the inscribed panels on both outer faces and rope-cut grooves on the south piers. Keep the bridge distinct from canal towpaths and adjacent canal infrastructure. Do not use centroid alone as proof of the correct access point.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five records reviewed. Brooklawn auxiliary building 11202030 has a provisional NIAH page transformation within 0.2 m of current point, but the site includes several separate NIAH buildings and attached bell tower/pump components. 4 The Street worker's house 11203021 has a provisional page-coordinate offset of about 1.3 m and an address-matched footprint. Mill Lane Manor 11203022 has a named address-matched footprint about 1.2 m from current point; page coordinates were not retrieved. Lucan lime kiln 11204003 has a provisional page-coordinate offset of about 3 m and independent SDCC RPS reference 098; the kiln opening, not house centroid, is the correct physical target. Alymer Bridge 11207001 has a named bridge footprint and provisional NIAH page transform about 3 m from current; field reference must account for the bridge span and inscribed panels. No production coordinates or pins changed."
+}

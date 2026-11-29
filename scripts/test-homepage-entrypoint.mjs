@@ -10,7 +10,11 @@ test("public homepage resolves its map application through the preview base path
   assert.match(home, /<base href="\.\/preview\/">/);
   assert.match(home, /id="map"/);
   assert.match(home, /id="locate-button"/);
-  assert.match(home, /src="\.\/app\/app\.js" defer/);
+  assert.match(home, /src="\.\/app\/app\.js\?v=gps-live-network-20261129" defer/);
+  assert.doesNotMatch(home, /https:\/\/unpkg\.com\/maplibre-gl@[^"]+\.js/);
+  assert.doesNotMatch(home, /https:\/\/unpkg\.com\/maplibre-gl@[^"]+\.css/);
+  assert.match(home, /assets\/social-preview\.jpg/);
+  assert.ok(fs.existsSync("assets/social-preview.jpg"), "social preview image must exist");
   assert.ok(fs.existsSync("preview/app/app.js"), "base-relative application script must exist");
   assert.ok(fs.existsSync("preview/app/app.css"), "production map stylesheet must exist");
 });
@@ -25,3 +29,5 @@ test("map application fetches the shared root data through the preview base path
 test("standalone preview remains noindex to avoid duplicate public landing pages", () => {
   assert.match(previewPage, /<meta name="robots" content="noindex,follow">/);
 });
+
+test("public app and standalone map start without render-blocking MapLibre CDN tags", () => {\n  assert.doesNotMatch(home, /<script[^>]+src="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.doesNotMatch(home, /<link[^>]+href="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.doesNotMatch(previewPage, /<script[^>]+src="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.doesNotMatch(previewPage, /<link[^>]+href="https:\\/\\/unpkg\\.com\\/maplibre-gl/);\n  assert.match(previewPage, /app\\/app\\.js\\?v=gps-live-network-20261129/);\n});\n

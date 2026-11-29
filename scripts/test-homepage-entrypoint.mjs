@@ -2,22 +2,26 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 
-const root = fs.readFileSync("index.html", "utf8");
-const appPage = fs.readFileSync("preview/app.html", "utf8");
+const home = fs.readFileSync("index.html", "utf8");
+const app = fs.readFileSync("preview/app/app.js", "utf8");
+const previewPage = fs.readFileSync("preview/app.html", "utf8");
 
-test("public homepage forwards visitors to the production map app", () => {
-  assert.match(root, /http-equiv="refresh" content="0;url=\.\/preview\/app\.html"/);
-  assert.match(root, /location\.replace\("\.\/preview\/app\.html"\)/);
-  assert.match(root, /href="\.\/preview\/app\.html"/);
+test("public homepage resolves its map application through the preview base path", () => {
+  assert.match(home, /<base href="\.\/preview\/">/);
+  assert.match(home, /id="map"/);
+  assert.match(home, /id="locate-button"/);
+  assert.match(home, /src="\.\/app\/app\.js" defer/);
+  assert.ok(fs.existsSync("preview/app/app.js"), "base-relative application script must exist");
+  assert.ok(fs.existsSync("preview/app/app.css"), "production map stylesheet must exist");
 });
 
-test("production app is indexable and loads its real relative assets", () => {
-  assert.match(appPage, /<meta name="robots" content="index,follow">/);
-  assert.match(appPage, /href="\.\/app\/app\.css/);
-  assert.match(appPage, /href="\.\/manifest\.webmanifest"/);
-  assert.match(appPage, /src="\.\/app\/app\.js/);
-  assert.ok(fs.existsSync("preview/app/app.css"), "production app stylesheet must exist");
-  assert.ok(fs.existsSync("preview/app/app.js"), "production app JavaScript must exist");
-  assert.ok(fs.existsSync("preview/data/niah-registered-objects.json") === false, "data is served from the shared root data directory");
+test("map application fetches the shared root data through the preview base path", () => {
+  assert.match(app, /const DATA_URL="\.\.\/data\/niah-registered-objects\.json"/);
   assert.ok(fs.existsSync("data/niah-registered-objects.json"), "shared NIAH catalogue must exist");
+  assert.ok(fs.existsSync("data/sources.json"), "source catalogue must exist");
+  assert.ok(fs.existsSync("data/visual-assets.json"), "visual inventory must exist");
+});
+
+test("standalone preview remains noindex to avoid duplicate public landing pages", () => {
+  assert.match(previewPage, /<meta name="robots" content="noindex,follow">/);
 });

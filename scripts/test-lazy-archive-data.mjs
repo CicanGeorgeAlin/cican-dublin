@@ -39,8 +39,8 @@ test("compact map index covers every canonical NIAH record exactly once", () => 
       assert.equal(item[field], expected, "map index must preserve " + field + " for " + item.id);
     }
     assert.equal(item.detail_shard, String(shardFor(item.id)).padStart(2, "0"));
-    const description = String(full.historical_description || "Historical research is in progress.").replace(/\\s+/g, " ").trim();
-    const expectedSummary = description.length > 230 ? description.slice(0, 227).replace(/\\s+\\S*$/, "") + "…" : description;
+    const description = String(full.historical_description || "Historical research is in progress.").replace(/\s+/g, " ").trim();
+    const expectedSummary = description.length > 230 ? description.slice(0, 227).replace(/\s+\S*$/, "") + "…" : description;
     assert.equal(item.summary, expectedSummary, "map card summary must be preserved in compact form for " + item.id);
     assert.ok(!("historical_description" in item) && !("historical_significance" in item) && !("sources" in item), "full editorial/evidence data must remain lazy-loaded");
   }
@@ -98,6 +98,12 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   assert.ok(mapIndexBytes < 5 * 1024 * 1024, "compressed first-visit map index must stay below 5 MB");
   assert.ok(mapIndexBytes < canonicalBytes * 0.15, "first-visit payload must be at least 85% smaller than the former initial datasets");
   const app = fs.readFileSync("preview/app/app.js", "utf8");
+  const archivePage = fs.readFileSync("archive.html", "utf8");
+  assert.match(archivePage, /fetchGzipJson\("\.\/preview\/data\/map-index\.json\.gz"\)/, "separate archive catalogue must also start from the compact index");
+  assert.match(archivePage, /fetch\("\.\/data\/research\.json"\)/, "small research notes remain available at startup");
+  assert.match(archivePage, /async function loadFullRecord\(id\)/, "archive page must load full evidence records on demand");
+  assert.match(archivePage, /function loadSearchIndex\(\)/, "archive page must load full-text search only after a search is entered");
+  assert.doesNotMatch(archivePage.slice(archivePage.indexOf("Promise.all(["), archivePage.indexOf("render();syncFromUrl();")), /niah-registered-objects\.json|sources\.json|visual-assets\.json/, "archive page startup must not fetch the three large canonical datasets");
   assert.match(app, /const DATA_URL="\.\/data\/map-index\.json\.gz"/);
   assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   const bytes = fs.statSync("preview/data/map-index.json.gz").size;

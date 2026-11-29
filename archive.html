@@ -627,16 +627,6 @@ function openRecord(id,updateUrl=true){
   evidenceMarkup(record)+
   '<div class="detail-actions">'+(mapHref?'<a class="action-primary" href="'+esc(mapHref)+'">WALK THERE WITH CICAN ↗</a>':'<span class="fieldwork-note">GPS LOCATION PENDING — walking directions are not available until a source coordinate is recorded.</span>')+'</div>'+
   '<details class="fold source-fold"><summary>SOURCES · '+linkedSources.length+'</summary>'+sourceSection+'</details>';
- const photoInput=$("#placePhoto");
- photoInput.addEventListener("change",()=>{
-  const file=photoInput.files&&photoInput.files[0];
-  const preview=$("#photoPreview");
-  if(!file){preview.textContent="Choose a photograph from your device.";return;}
-  if(!file.type.startsWith("image/")){preview.textContent="Please choose an image file.";return;}
-  if(window.currentArchivePhotoUrl)URL.revokeObjectURL(window.currentArchivePhotoUrl);
-  window.currentArchivePhotoUrl=URL.createObjectURL(file);
-  preview.innerHTML='<img alt="Selected photograph of '+esc(record.name)+'" src="'+window.currentArchivePhotoUrl+'"><span>'+esc(file.name)+' · local preview only</span>';
- });
  if(!$("#detail").open)$("#detail").showModal();
  if(updateUrl)history.pushState({recordId:id},"","#object="+encodeURIComponent(id));
 }

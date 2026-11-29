@@ -503,7 +503,7 @@ dialog::backdrop{background:rgba(31,28,22,.55);backdrop-filter:blur(5px)}
 const $=selector=>document.querySelector(selector);
 const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 const clean=value=>String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
-let objects=[],sources=[],visualAssets={records:[]},researchItems=[],founderPhotos={photos:[]};
+let objects=[],sources=[],visualAssets={records:[]},researchItems=[];
 let selectedPhotoUrl=null;
 let currentPage=1;
 const defaultPageSize=18;
@@ -601,6 +601,31 @@ function nearbyMarkup(record){
  if(!related.length)return '<p class="muted-copy">No other catalogue records are currently grouped in this district.</p>';
  return '<div class="nearby-list">'+related.map(item=>'<button class="nearby-item" type="button" data-related="'+esc(item.id)+'"><span>'+esc(item.name)+'</span><small>'+esc(item.category.replaceAll("_"," "))+'</small></button>').join("")+'</div><p class="muted-copy">Grouped by district, not by measured walking distance. Open WALK THERE for directions to each place.</p>';
 }
+async function loadFounderPhotoGallery(record){
+ const host=$("#founder-photo-gallery");
+ if(!host||host.dataset.objectId!==record.id)return;
+ const path="./data/photo-index/by-object/"+encodeURIComponent(record.id)+".json";
+ try{
+  const response=await fetch(path,{cache:"no-cache"});
+  if(!response.ok&&response.status!==404)throw Error("Photo index HTTP "+response.status);
+  const data=response.ok?await response.json():{schema_version:1,object_id:record.id,photos:[]};
+  const current=$("#founder-photo-gallery");
+  if(!current||current.dataset.objectId!==record.id)return;
+  if(data.object_id!==record.id||!Array.isArray(data.photos))throw Error("Photo index does not match this archive location.");
+  if(!data.photos.length){
+   current.innerHTML='<h3>FOUNDER FIELD PHOTOGRAPHS</h3><p class="muted-copy">No founder photograph has been uploaded for this record yet.</p>';
+   return;
+  }
+  current.innerHTML='<h3>FOUNDER FIELD PHOTOGRAPHS · '+data.photos.length+'</h3>'+data.photos.map(image=>{
+   const imageUrl=safeUrl(image.image_url);
+   if(imageUrl==="#")return "";
+   return '<figure class="reference-image"><a href="'+esc(imageUrl)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(imageUrl)+'" alt="'+esc(image.caption||record.name)+'" loading="lazy" decoding="async"></a><figcaption><strong>'+esc(image.caption||"Founder field photograph")+'</strong><span>Photographer: '+esc(image.photographer||"CICAN GEORGE ALIN")+'</span><span>'+esc(image.captured_at?new Date(image.captured_at).toLocaleString():"Date not recorded")+' · WebP '+Math.round(Number(image.size_bytes||0)/1024)+' KB</span><a href="'+esc(imageUrl)+'" target="_blank" rel="noopener noreferrer">VIEW PHOTOGRAPH ↗</a></figcaption></figure>';
+  }).join("");
+ }catch(error){
+  const current=$("#founder-photo-gallery");
+  if(current&&current.dataset.objectId===record.id)current.innerHTML='<h3>FOUNDER FIELD PHOTOGRAPHS</h3><p class="muted-copy">Photograph index could not be loaded: '+esc(error.message)+'</p>';
+ }
+}
 function openRecord(id,updateUrl=true){
  const record=objects.find(item=>item.id===id);if(!record)return;
  const linkedSources=(record.sources||[]).map(id=>sources.find(source=>source.id===id)).filter(Boolean);
@@ -614,8 +639,7 @@ function openRecord(id,updateUrl=true){
  const visualRecord=(visualAssets.records||[]).find(item=>item.record_id===record.id)||{};
  const referenceImages=Array.isArray(visualRecord.reference_images)?visualRecord.reference_images:[];
  const referenceMarkup=referenceImages.length?'<section class="reference-gallery"><h3>HISTORICAL &amp; REFERENCE PHOTOGRAPHS</h3>'+referenceImages.map(image=>'<figure class="reference-image"><a href="'+esc(safeUrl(image.source_url))+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(safeUrl(image.image_url))+'" alt="'+esc(image.title||record.name)+'" loading="lazy"></a><figcaption><strong>'+esc(image.title||"Reference photograph")+'</strong><span>'+esc(image.attribution||image.photographer||"Source attribution pending")+'</span><span>'+esc(image.date_taken||"Date not recorded")+' · '+esc(image.licence||"Licence information pending")+'</span><span>'+esc(image.location_note||"Reference image; exact object match not confirmed.")+'</span><a href="'+esc(safeUrl(image.source_url))+'" target="_blank" rel="noopener noreferrer">VIEW ORIGINAL SOURCE ↗</a></figcaption></figure>').join("")+'</section>':'';
- const founderRecordPhotos=(founderPhotos.photos||[]).filter(image=>image.object_id===record.id);
- const founderMarkup=founderRecordPhotos.length?'<section class="reference-gallery"><h3>FOUNDER FIELD PHOTOGRAPHS</h3>'+founderRecordPhotos.map(image=>'<figure class="reference-image"><a href="'+esc(safeUrl(image.image_url))+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(safeUrl(image.image_url))+'" alt="'+esc(image.caption||record.name)+'" loading="lazy"></a><figcaption><strong>'+esc(image.caption||"Founder field photograph")+'</strong><span>Photographer: '+esc(image.photographer||"CICAN GEORGE ALIN")+'</span><span>'+esc(new Date(image.captured_at).toLocaleString())+' · WebP '+Math.round(Number(image.size_bytes||0)/1024)+' KB</span><a href="'+esc(safeUrl(image.detail_url))+'" target="_blank" rel="noopener noreferrer">VIEW PHOTOGRAPH ↗</a></figcaption></figure>').join("")+'</section>':'<section class="reference-gallery"><h3>FOUNDER FIELD PHOTOGRAPHS</h3><p class="muted-copy">No founder photograph has been uploaded for this record yet.</p></section>';
+ const founderMarkup='<section class="reference-gallery" id="founder-photo-gallery" data-object-id="'+esc(record.id)+'"><h3>FOUNDER FIELD PHOTOGRAPHS</h3><p class="muted-copy">Loading photographs for this archive location…</p></section>';
  const photo='<section class="photo-upload"><h3>ADD YOUR PHOTOGRAPH</h3><p class="muted-copy">Visit the building and photograph it with the CICAN Photo Uploader. The image is compressed and published automatically.</p><a class="action-primary" href="./field/?object='+encodeURIComponent(record.id)+'">OPEN PHOTO UPLOADER ↗</a></section>';
  $("#detailBody").innerHTML=
   '<section class="history-section"><h3>HISTORY</h3><p class="history-text">'+esc(record.historical_description||"Historical research is in progress.")+'</p>'+(record.historical_significance?'<p class="history-significance">'+esc(record.historical_significance)+'</p>':'')+'</section>'+
@@ -627,6 +651,7 @@ function openRecord(id,updateUrl=true){
   evidenceMarkup(record)+
   '<div class="detail-actions">'+(mapHref?'<a class="action-primary" href="'+esc(mapHref)+'">WALK THERE WITH CICAN ↗</a>':'<span class="fieldwork-note">GPS LOCATION PENDING — walking directions are not available until a source coordinate is recorded.</span>')+'</div>'+
   '<details class="fold source-fold"><summary>SOURCES · '+linkedSources.length+'</summary>'+sourceSection+'</details>';
+ loadFounderPhotoGallery(record);
  if(!$("#detail").open)$("#detail").showModal();
  if(updateUrl)history.pushState({recordId:id},"","#object="+encodeURIComponent(id));
 }
@@ -656,9 +681,9 @@ $("#categoryFilter").addEventListener("change",()=>{currentPage=1;render()});
 $("#pageSize").addEventListener("change",()=>{currentPage=1;render()});
 $("#pagination").addEventListener("click",event=>{const button=event.target.closest("[data-page]");if(!button||button.disabled)return;const value=button.dataset.page;const pages=Number($("#count").textContent.match(/OF (\d+)/)?.[1]||1);currentPage=value==="prev"?Math.max(1,currentPage-1):value==="next"?Math.min(pages,currentPage+1):Number(value);render();$("#archive").scrollIntoView({behavior:"smooth",block:"start"})});
 
-Promise.all(["niah-registered-objects","sources","visual-assets","research","founder-photos"].map(name=>fetch("./data/"+name+".json").then(response=>{if(!response.ok)throw Error("Could not load "+name+" catalogue (HTTP "+response.status+")");return response.json()}))).then(([objectData,sourceData,visualData,researchData,founderPhotoData])=>{
+Promise.all(["niah-registered-objects","sources","visual-assets","research"].map(name=>fetch("./data/"+name+".json").then(response=>{if(!response.ok)throw Error("Could not load "+name+" catalogue (HTTP "+response.status+")");return response.json()}))).then(([objectData,sourceData,visualData,researchData])=>{
  if(!Array.isArray(objectData)||!Array.isArray(sourceData)||!visualData||!Array.isArray(visualData.records)||!Array.isArray(researchData))throw Error("The archive data format is invalid.");
- objects=objectData;sources=sourceData;visualAssets=visualData;researchItems=researchData;founderPhotos=founderPhotoData;renderResearch();
+ objects=objectData;sources=sourceData;visualAssets=visualData;researchItems=researchData;renderResearch();
  const districts=[...new Set(objects.map(r=>r.district).filter(Boolean))].sort();
  const categories=[...new Set(objects.map(r=>r.category).filter(Boolean))].sort();
  $("#districtFilter").innerHTML='<option value="">All districts</option>'+districts.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");

@@ -1,0 +1,31 @@
+name: Photo archive architecture tests
+
+on:
+  push:
+    branches:
+      - feature/photo-archive-architecture-v1
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  photo-archive-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          node --check field/field.js
+          node --check preview/app/app.js
+          node --check service-worker.js
+          node --check preview/service-worker.js
+      - name: Run photo archive tests
+        run: node --test scripts/test-photo-optimisation.mjs

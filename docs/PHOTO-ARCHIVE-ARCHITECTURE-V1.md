@@ -1,0 +1,79 @@
+# CICAN Dublin — Photo Archive Architecture V1
+
+**Status:** Implemented on `feature/photo-archive-architecture-v1`; not yet merged into production.
+
+## Objective
+
+Prepare the existing archive to accept founder photographs without downloading thousands of images when a visitor opens the website. Preserve the current map and archive experience. Do not upload the 7,535-photo collection until the architecture and capacity checks pass.
+
+## Architecture
+
+1. GitHub Pages serves the existing static website.
+2. The existing archive catalogue remains the source of archive object IDs and provenance.
+3. Each published photograph is a compact WebP derivative stored under `assets/founder-photos/{object-id}/`.
+4. Each archive object has a small photo index at `data/photo-index/by-object/{object-id}.json`.
+5. The archive fetches that index only when a visitor opens the matching record.
+6. The image itself uses native lazy loading and asynchronous decoding.
+7. Original photographs remain separately preserved by the photographer; they are not replaced by compressed derivatives.
+
+## Data flow
+
+```text
+Phone camera
+  -> browser WebP compression (1280 px max, 55 KB target, 90 KB hard limit)
+  -> GitHub repository image asset
+  -> per-object JSON photo index
+  -> visitor opens matching archive record
+  -> fetch that one JSON index
+  -> browser loads the image lazily
+```
+
+## Directory contract
+
+```text
+assets/founder-photos/{object-id}/{photo-id}.webp
+data/photo-index/by-object/{object-id}.json
+schemas/founder-photo.schema.json
+schemas/founder-photo-index.schema.json
+photos/originals/                 # separately preserved originals; not public derivatives
+```
+
+## Free capacity assumptions
+
+V1 is sized around the current 7,535-record photographic target and one primary founder image per archive object.
+
+| Measure | Estimate |
+|---|---:|
+| Number of images | 7,535 |
+| Target average | 55 KB |
+| Target image storage | ~414 MB |
+| Hard maximum per image | 90 KB |
+| Worst-case image storage | ~678 MB |
+
+The estimates exclude the rest of the website, JSON catalogues, Git history and deployment overhead. Before bulk publication, measure the actual GitHub Pages artifact and preserve a substantial margin below the 1 GB published-site limit. Stop uploads if the measured site approaches the safety threshold. No paid upgrade or paid storage is enabled by this plan.
+
+V1 allows one primary founder photo per archive record. Additional views require a separate capacity design. The architecture must not silently expand beyond the free hosting budget.
+
+## Performance rules
+
+- Never load all founder-photo indexes on archive startup.
+- Fetch only the selected record's index.
+- Do not preload photo assets.
+- Use `loading="lazy"` and `decoding="async"`.
+- Keep the map and search catalogue independent from photo delivery.
+- Keep photo index JSON small and validate its object ID against the selected record.
+- Keep the legacy global manifest untouched for compatibility; it is no longer part of the archive's initial data request.
+
+## Rollback
+
+All changes are isolated on `feature/photo-archive-architecture-v1`. Production `main` remains unchanged. If testing fails, discard the development branch; no production files or photographs have been changed.
+
+## Completion gates
+
+- Static tests pass.
+- JSON index schema validates.
+- No global photo-manifest request on archive startup.
+- Per-record index loads only when its record is opened.
+- One real Pixel 6 upload succeeds.
+- Published site size is measured and remains below the safety budget.
+- Production smoke tests pass after a reviewed merge.

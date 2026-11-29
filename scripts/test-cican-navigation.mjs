@@ -25,14 +25,19 @@ function encodePolyline6(points) {
   return output;
 }
 
-test("archive place details use CICAN walking navigation, not Google Maps handoff", () => {
+test("archive place details offer CICAN walking navigation and a coordinate-based Google Maps fallback", () => {
   assert.match(app, /WALK THERE WITH CICAN/);
-  assert.match(app, /requestWalkingNavigation\(id\)/);
-  assert.doesNotMatch(app, /google\.com\/maps\/dir\//);
+  assert.match(app, /WALK TO REFERENCE POINT/);
+  assert.match(app, /requestWalkingNavigation\\(id\\)/);
+  assert.match(app, /OPEN ARCHIVE COORDINATE IN GOOGLE MAPS/);
+  assert.match(app, /OPEN REFERENCE POINT IN GOOGLE MAPS/);
+  assert.match(app, /google\\.com\\/maps\\/dir\\//);
+  assert.match(app, /encodeURIComponent\\(Number\\(r\\.latitude\\)\\+","\\+Number\\(r\\.longitude\\)\\)/);
+  assert.match(app, /This route uses a source-derived or parent\\/site reference coordinate/);
   assert.match(html, /id="navigation-panel"/);
   assert.match(html, /id="locate-button"/);
-  assert.match(app, /new URLSearchParams\(location\.search\)\.get\("destination"\)/);
-});
+  assert.match(app, /new URLSearchParams\\(location\\.search\\)\\.get\\("destination"\\)/);
+});;
 
 test("walking route requests use live GPS origin and archived destination with pedestrian costing", () => {
   assert.match(app, /state\.locationLastFix/);
@@ -70,7 +75,7 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 
 test("app cache is refreshed for the navigation release", () => {
   assert.match(sw, /cican-dublin-app-v72/);
-  assert.match(rootSw, /cican-dublin-root-v31/);
+  assert.match(rootSw, /cican-dublin-root-v32/);
 });
 
 

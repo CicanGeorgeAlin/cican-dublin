@@ -9,7 +9,7 @@
 3. Search for the existing archive record and select it.
 4. Confirm that the photograph was taken by the founder and may be published.
 5. Capture the photograph.
-6. The browser re-encodes it as WebP, with a 1,280 px maximum long edge, a 55 KB target and a 80 KB hard publication ceiling. Canvas re-encoding removes EXIF metadata.
+6. The browser re-encodes it as WebP, with a 1,280 px maximum long edge, a 55 KB target and an 80 KB hard publication ceiling. Canvas re-encoding removes EXIF metadata.
 7. The WebP file is added under `assets/founder-photos/{object-id}/`.
 8. Its metadata is written to `data/photo-index/by-object/{object-id}.json` in the same atomic Git commit as the image.
 9. The archive retrieves that small index only when the matching record is opened.
@@ -30,12 +30,7 @@ The archive no longer downloads a global photo manifest on startup. Opening a re
 
 ## Free-hosting budget
 
-V1 targets one primary founder photograph per archive record. The target image size is 55 KB; the hard ceiling is 80 KB. For 7,535 photographs:
-
-- At the target: approximately 414 MB.
-- At the hard ceiling: approximately 678 MB.
-
-These are image-only estimates, not measured deployment sizes. The complete published site must be measured before the full collection is uploaded. GitHub Pages has a 1 GB published-site limit. Keep a safety margin and stop publication before approaching that limit. The GitHub repository and Pages deployment limits must be monitored; free hosting is not unlimited.
+V1 targets one primary founder photograph per archive record. The target image size is 55 KB; the hard ceiling is 80 KB. For 7,535 photographs, the target image storage is approximately 405 MiB (425 MB), and the hard-ceiling estimate is approximately 589 MiB (618 MB). The existing repository tree is approximately 184 MiB before photographs, so the conservative combined estimate is approximately 773 MiB. These are planning estimates, not the measured GitHub Pages artifact. Measure the actual published site before bulk upload and retain a safety margin below the 1 GB Pages limit.
 
 V1 intentionally does not promise unlimited additional angles per location. A multi-image gallery or external storage provider requires a separately reviewed capacity plan and explicit approval before any paid service is enabled.
 
@@ -52,12 +47,7 @@ V1 intentionally does not promise unlimited additional angles per location. A mu
 - Preserve the original image separately; the website stores only the compressed derivative.
 - Do not photograph people, private interiors, restricted areas or anything where publication would violate privacy or access rules.
 
-## Verification required before production
+## Verification
 
-- Run the photo uploader automated tests.
-- Validate a sample per-record index against the JSON schema.
-- Confirm that opening the archive does not request photo indexes globally.
-- Confirm that opening one record requests only that record's index.
-- Test one authorised upload on the Pixel 6.
-- Measure the deployed site size and check GitHub Pages limits.
-- Keep production unchanged until the development branch passes verification.
+- Automated tests check the no-GPS contract, WebP generation, per-location indexes, atomic image/index commits, rights confirmation and lazy archive loading.
+- A real Pixel 6 camera test and first authorised upload are required before the workflow can be called production-verified.

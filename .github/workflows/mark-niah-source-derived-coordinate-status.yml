@@ -1,0 +1,40 @@
+name: Mark Official NIAH Coordinates as Source Derived
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/mark-niah-source-derived-coordinate-status.mjs"
+      - ".github/workflows/mark-niah-source-derived-coordinate-status.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  mark-coordinate-provenance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Mark official NIAH coordinates as source-derived
+        run: node scripts/mark-niah-source-derived-coordinate-status.mjs
+      - name: Commit coordinate provenance status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/objects.json data/niah-registered-objects.json audit/niah-coordinate-status-migration.json
+          if git diff --cached --quiet; then
+            echo "Coordinate provenance status already correct."
+            exit 0
+          fi
+          git commit -m "Mark official NIAH coordinates as source derived"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

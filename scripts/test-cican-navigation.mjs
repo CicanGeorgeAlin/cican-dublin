@@ -321,3 +321,5 @@ test("MapLibre startup errors show a graceful map fallback and a successful load
   assert.match(app, /ARCHIVE LIST REMAINS AVAILABLE/);
   assert.match(app, /const fallback=\$\("map"\)\?\.querySelector\("\.map-fallback"\);if\(fallback\)fallback\.remove\(\)/);
 });
+
+// GPS route-origin and map-startup regression checks are part of the navigation release gate.

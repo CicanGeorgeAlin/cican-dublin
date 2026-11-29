@@ -8,7 +8,7 @@ const html = await readFile(new URL("../field/index.html", import.meta.url), "ut
 
 test("blocked IndexedDB upgrade gives an actionable error instead of leaving the vault loading", async () => {
   const request = {};
-  const source = js.slice(js.indexOf("function openDb("), js.indexOf("\\nfunction request"));
+  const source = js.slice(js.indexOf("function openDb("), js.indexOf("\nfunction request"));
   const context = {
     indexedDB: { open: () => request },
     DB_NAME: "test-vault",
@@ -31,7 +31,7 @@ test("IndexedDB open timeout reports a recoverable instruction", async () => {
     setTimeout: callback => { callback(); return 1; },
     clearTimeout: () => {}
   };
-  const source = js.slice(js.indexOf("function openDb("), js.indexOf("\\nfunction request"));
+  const source = js.slice(js.indexOf("function openDb("), js.indexOf("\nfunction request"));
   vm.runInNewContext(source, context);
   await assert.rejects(context.openDb(), /Timed out opening the local vault/);
 });

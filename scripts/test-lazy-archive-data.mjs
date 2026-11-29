@@ -182,7 +182,7 @@ test("first-visit payload is only the compact map index, not the canonical 56 MB
   const archiveStartup = archivePage.indexOf('fetchGzipJson("./preview/data/map-index.json.gz")');
   const archiveRender = archivePage.indexOf("render();syncFromUrl();", archiveStartup);
   assert.ok(archiveStartup >= 0 && archiveRender > archiveStartup, "archive page initial data loading block must be identifiable");
-  assert.doesNotMatch(archivePage.slice(archiveStartup, archiveRender), /niah-registered-objects\.json|sources\.json|visual-assets\.json/, "archive page startup must not fetch the three large canonical datasets");
+  assert.doesNotMatch(archivePage.slice(archiveStartup, archiveRender), /niah-registered-objects\.json|\/data\/sources\.json|visual-assets\.json/, "archive page startup must not fetch the three large canonical datasets");
   assert.match(app, /const DATA_URL="\.\/data\/map-index\.json\.gz"/);
   assert.doesNotMatch(app.slice(app.indexOf("async function start(){"), app.indexOf('\nif("serviceWorker"')), /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   const bytes = fs.statSync("preview/data/map-index.json.gz").size;

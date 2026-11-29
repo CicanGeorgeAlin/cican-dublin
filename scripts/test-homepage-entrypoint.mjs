@@ -10,7 +10,7 @@ test("public homepage resolves its map application through the preview base path
   assert.match(home, /<base href="\.\/preview\/">/);
   assert.match(home, /id="map"/);
   assert.match(home, /id="locate-button"/);
-  assert.match(home, /src="\.\/app\/app\.js\?v=gps-parallel-cache-20261129" defer/);
+  assert.match(home, /src="\.\/app\/app\.js\?v=lazy-archive-index-20261129" defer/);
   assert.doesNotMatch(home, /https:\/\/unpkg\.com\/maplibre-gl@[^"]+\.js/);
   assert.doesNotMatch(home, /https:\/\/unpkg\.com\/maplibre-gl@[^"]+\.css/);
   assert.match(home, /assets\/social-preview\.jpg/);
@@ -19,14 +19,17 @@ test("public homepage resolves its map application through the preview base path
   assert.ok(fs.existsSync("preview/app/app.css"), "production map stylesheet must exist");
 });
 
-test("map application starts from the generated compressed index and leaves canonical datasets lazy", () => {
-  assert.match(app, /const DATA_URL="\.\.\/data\/niah-registered-objects\.json"/);
+test("map application starts from the compressed compact index and keeps canonical files intact", () => {
+  assert.match(app, /const DATA_URL="\.\/data\/map-index\.json\.gz"/);
   assert.ok(fs.existsSync("preview/data/map-index.json.gz"), "compact generated map index must exist");
   assert.ok(fs.existsSync("data/niah-registered-objects.json"), "canonical NIAH catalogue must remain preserved");
   assert.ok(fs.existsSync("data/sources.json") && fs.existsSync("data/visual-assets.json"), "canonical source and visual registries must remain preserved");
-  assert.match(app, /function loadFullRecord\\(id\\)/);
-  assert.match(app, /function loadSearchIndex\\(\\)/);
-  assert.match(app, /new DecompressionStream\\("gzip"\\)/);
+  assert.match(app, /async function loadFullRecord\(id\)/);
+  assert.match(app, /function loadSearchIndex\(\)/);
+  assert.match(app, /new DecompressionStream\("gzip"\)/);
+  assert.match(app, /record-shards/);
+  assert.match(app, /source-shards/);
+  assert.match(app, /visual-shards/);
 });
 
 test("standalone preview remains noindex to avoid duplicate public landing pages", () => {
@@ -61,7 +64,7 @@ test("service worker precaches only the compact map index and caches detail shar
   assert.match(shell, /preview\/data\/map-index\.json\.gz/);
   assert.doesNotMatch(shell, /niah-registered-objects\.json|sources\.json|visual-assets\.json/);
   assert.match(worker, /ARCHIVE_DATA_PREFIX/);
-  assert.match(worker, /\.json\\.gz/);
+  assert.match(worker, /\.json\.gz/);
   assert.match(worker, /event\.waitUntil\(fetch\(request,\{cache:"no-cache"\}\)/);
   assert.match(worker, /return cached;/);
   assert.match(worker, /cican-dublin-root-v37/);

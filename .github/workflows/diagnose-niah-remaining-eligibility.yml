@@ -1,0 +1,40 @@
+name: Diagnose Remaining NIAH Eligibility
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/diagnose-niah-remaining-eligibility.mjs"
+      - ".github/workflows/diagnose-niah-remaining-eligibility.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Diagnose all remaining official NIAH registrations
+        run: node scripts/diagnose-niah-remaining-eligibility.mjs
+      - name: Commit eligibility diagnostic
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audit/niah-remaining-eligibility-diagnostic.json documentation/NIAH-REMAINING-ELIGIBILITY-DIAGNOSTIC.md
+          if git diff --cached --quiet; then
+            echo "Eligibility diagnostic unchanged."
+            exit 0
+          fi
+          git commit -m "Audit eligibility of remaining official NIAH registrations"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main

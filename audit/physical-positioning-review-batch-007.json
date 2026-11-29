@@ -1,0 +1,114 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-007",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five further bridge, gate, milestone and street-furniture records reviewed against Fingal planning/heritage evidence and NIAH individual records.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "Retain source conflicts until the physical feature and reference point are established. NIAH page coordinates without explicit CRS metadata are transformed provisionally only."
+  },
+  "records": [
+    {
+      "registration_number": "11343016",
+      "archive_title": "Mill Bridge, Bridge Street, Swords",
+      "asset_form": "Single-arch stone road bridge over Ward River",
+      "current_catalogue_point_wgs84": {"latitude": 53.459272, "longitude": -6.221721},
+      "independent_evidence": {
+        "source": "Fingal County Council, Swords Town Health Check Technical Appendix and Fingal protected-structure schedule",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-09/swords-town-health-check-technical-appendix-final-27.09.21.pdf",
+        "additional_source_url": "https://consult.fingal.ie/en/system/files/materials/22444/Appendices.pdf",
+        "source_detail": "The Fingal technical appendix associates NIAH 11343016 with 'Dublin Road' and describes a road bridge over a river c.1900. Separately, Fingal's protected-structure schedule identifies RPS 0352 Mill Bridge at Bridge Street, Townparks, Swords, as a stone single-arched bridge carrying the road over River Ward. The NIAH individual record identifies NIAH 11343016 as Mill Bridge, Bridge Street, over the Ward River, but publishes coordinates 318099, 246435. These address/coordinate references do not all reconcile cleanly.",
+        "niah_page": {
+          "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11343016/fingal",
+          "raw_coordinates": {"easting": 318099, "northing": 246435, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+          "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.454959, "longitude": -6.222905, "distance_to_catalogue_point_m": 486.0}
+        },
+        "local_authority_asset_identity": "RPS 0352 Mill Bridge, Bridge Street, Townparks, Swords; stone single-arched bridge over River Ward"
+      },
+      "footprint_context": {
+        "nearest_matched_footprint_address": "Dublin Road, Swords",
+        "nearest_footprint_centroid_wgs84": {"latitude": 53.45496854771242, "longitude": -6.2229126266161},
+        "nearest_footprint_centroid_distance_m_review_only": 485.0,
+        "note": "The footprint centroid almost exactly matches the transformed NIAH page coordinate and the Dublin Road address, but the Fingal RPS schedule separately places Mill Bridge on Bridge Street. A building footprint is not a bridge geometry and may be incorrectly associated with this registration."
+      },
+      "assessment": "SERIOUS_REGISTRATION_ADDRESS_COORDINATE_CONFLICT; BRIDGE_GEOMETRY_NOT_TESTED",
+      "recommended_action": "Do not move the production point. Reconcile NIAH 11343016, Fingal RPS 0352 and the Fingal technical appendix entry. Inspect the Bridge Street crossing over the Ward River and the separate Dublin Road crossing; establish which physical bridge the NIAH record describes before proposing a correction.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11361031",
+      "archive_title": "Diswellstown House entrance gates and piers",
+      "asset_form": "Demesne entrance: four granite gate piers and cast-iron gates",
+      "current_catalogue_point_wgs84": {"latitude": 53.366616, "longitude": -6.384841},
+      "independent_evidence": {
+        "source": "NIAH individual record 11361031",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11361031/diswellstown-house-luttrellstown-road-diswellstown-dublin",
+        "source_detail": "The NIAH page identifies the asset as demesne walls/gates/railings and describes four carved granite gate piers and cast-iron gates. It publishes coordinates 307566, 236346. Provisional EPSG:29903 transformation gives 53.366599, -6.384832, approximately 1.9 m from the current archive point.",
+        "raw_coordinates": {"easting": 307566, "northing": 236346, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.366599, "longitude": -6.384832, "distance_to_catalogue_point_m": 1.9}
+      },
+      "footprint_context": {
+        "nearest_footprint_boundary_distance_m_review_only": 290.1,
+        "nearest_footprint_centroid_distance_m_review_only": 295.0,
+        "note": "This registration is for gate piers and gates, not the house building. Building-footprint distance is not an appropriate primary test."
+      },
+      "assessment": "CURRENT_POINT_STRONGLY_CORROBORATED_BY_NIAH_PAGE_COORDINATE; CRS_CONFIRMATION_AND_FIELD_CHECK_REMAIN",
+      "recommended_action": "Retain the current point provisionally. Confirm the page coordinate CRS and field-check whether the point identifies the gate-pier line, gate threshold or entrance centre. Keep the record classified as a non-building feature for positioning purposes.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11344038",
+      "archive_title": "Dublin Road, Malahide — granite-surrounded milestone",
+      "asset_form": "Wall-mounted cast-iron milestone with granite surround",
+      "current_catalogue_point_wgs84": {"latitude": 53.450164, "longitude": -6.157703},
+      "independent_evidence": {
+        "source": "Fingal County Council, Broadmeadow Way Proposed Greenway, Volume 4A EIAR Constraints Report Appendix 1, May 2019",
+        "source_url": "https://consult.fingal.ie/ga/system/files/materials/12446/Broadmeadow%20Way-Vol%204A-EIAR%20Constraints%20Report%20Appendix%201%20%28May%202019%29.pdf",
+        "source_detail": "The Fingal report lists NIAH 11344038 as a milestone in Malahide, RPS 386, and supplies ITM East 722305, North 746020. This coordinate transforms to 53.450043, -6.158661, about 64.8 m from the current archive point.",
+        "raw_coordinates": {"easting": 722305, "northing": 746020, "crs": "EPSG:2157"},
+        "published_itm_transform": {"latitude": 53.450043, "longitude": -6.158661, "distance_to_catalogue_point_m": 64.8}
+      },
+      "assessment": "LOCAL_AUTHORITY_ITM_COORDINATE_DIFFERS_BY_APPROX_65M; MICRO_FEATURE_POSITION_UNRESOLVED",
+      "recommended_action": "Do not move the pin based on this offset alone. Locate the wall-mounted milestone and granite surround on the Dublin Road using the Fingal ITM coordinate, current street imagery and field GPS. Confirm whether the published point represents the wall face, surround centre or nearby road reference.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11213003",
+      "archive_title": "Ballynakelly, Newcastle — cast-iron water pump",
+      "asset_form": "Cast-iron roadside water pump",
+      "current_catalogue_point_wgs84": {"latitude": 53.294896, "longitude": -6.4887},
+      "independent_evidence": {
+        "source": "Newcastle County Dublin Strategic Housing Development Environmental Impact Assessment, Chapter 14 Cultural Heritage, 2018",
+        "source_url": "https://www.pleanala.ie/publicaccess/EIAR-NIS/305343/Newcastle%20SHD/EIAR/EIAR/Ch%2014%20Cultural%20Heritage.pdf",
+        "source_detail": "The assessment identifies NIAH 11213003 as a water pump in Ballynakelly and publishes ITM 700670, 728276. It describes a c.1860 cast-iron pump with fluted shaft, domed cap, acorn finial and lion's-head detail. The coordinate transforms to 53.295210, -6.489894, about 86.7 m from the current catalogue point.",
+        "raw_coordinates": {"easting": 700670, "northing": 728276, "crs": "EPSG:2157"},
+        "published_itm_transform": {"latitude": 53.295210, "longitude": -6.489894, "distance_to_catalogue_point_m": 86.7}
+      },
+      "assessment": "COORDINATE_BEARING_EIAR_SOURCE_DIFFERS_BY_APPROX_87M; PUMP_MICRO_FEATURE",
+      "recommended_action": "Do not move the point automatically. Compare the published ITM coordinate with the actual Ballynakelly roadside pump and its maker's mark using current imagery and field GPS. Confirm whether the report coordinate identifies the pump itself or a nearby planning reference point.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11344037",
+      "archive_title": "Main Street, Malahide — wall-mounted post box",
+      "asset_form": "Wall-mounted cast-iron post box",
+      "current_catalogue_point_wgs84": {"latitude": 53.450974, "longitude": -6.152427},
+      "independent_evidence": {
+        "source": "NIAH individual record 11344037",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11344037/main-street-malahide-malahide-co-dublin",
+        "source_detail": "The NIAH page identifies a wall-mounted cast-iron post box, c.1950, and publishes coordinates 322735, 246094. Provisional EPSG:29903 transformation gives 53.450838, -6.153288, approximately 59.0 m from the current catalogue point. The page coordinate reference system is not explicitly stated in the visible record."
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 60.0,
+        "note": "A wall-mounted post box is a micro-feature attached to a building wall. The building footprint centroid cannot locate the post box or determine which wall it occupies."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_DIFFERS_BY_APPROX_59M; EXACT_WALL_AND_POSTBOX_UNRESOLVED",
+      "recommended_action": "Do not change the point. Identify the actual wall-mounted box and the wall/facade it occupies on Main Street using street imagery and field GPS. Confirm the page CRS before any coordinate comparison is treated as definitive.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "The Mill Bridge review exposes a serious identity/address/coordinate conflict: Fingal's RPS schedule places Mill Bridge on Bridge Street, while a Fingal technical appendix associates NIAH 11343016 with a Dublin Road bridge and the NIAH page coordinate aligns with a footprint labelled Dublin Road. Diswellstown's gate point is strongly corroborated by the NIAH page within about 2 m, demonstrating why building-footprint mismatches are inappropriate for gate groups. Fingal's 2019 ITM coordinate for the Malahide milestone differs by about 65 m; a 2018 EIAR coordinate for the Ballynakelly pump differs by about 87 m; and the Malahide wall-mounted post-box NIAH coordinate differs by about 59 m. All remain review cases pending exact feature identification and field GPS. No production coordinates or map pins were changed."
+}

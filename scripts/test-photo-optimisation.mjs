@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import vm from "node:vm";
 
 const app=fs.readFileSync("field/field.js","utf8");
 const page=fs.readFileSync("field/index.html","utf8");
@@ -58,4 +59,10 @@ test("legacy global manifest remains empty and the per-record schema is strict",
   assert.ok(indexSchema.required.includes("object_id"));
   assert.ok(indexSchema.required.includes("photos"));
   assert.equal(indexSchema.properties.schema_version.const,1);
+});
+
+test("archive inline JavaScript parses successfully",()=>{
+  const scripts=[...archive.matchAll(/<script>([\\s\\S]*?)<\\/script>/g)];
+  assert.ok(scripts.length>0,"Expected an inline archive script");
+  assert.doesNotThrow(()=>new vm.Script(scripts[scripts.length-1][1]));
 });

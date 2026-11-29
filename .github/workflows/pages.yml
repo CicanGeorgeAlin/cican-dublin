@@ -25,7 +25,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
-      - name: Check map and service worker JavaScript syntax
+      - name: Generate compact founder field search index\n        run: node scripts/generate-field-search-index.mjs\n      - name: Test compact founder field search index\n        run: node --test scripts/test-field-search-index.mjs\n      - name: Check map and service worker JavaScript syntax
         run: |
           node --check preview/app/app.js
           node --check field/field.js

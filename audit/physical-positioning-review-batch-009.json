@@ -1,0 +1,104 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-009",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Four additional building records reviewed against official NIAH individual pages and Fingal's protected-structure documentation.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "NIAH individual-page coordinates without explicit CRS metadata remain provisional. Adjacent buildings are reviewed as distinct assets; do not merge or shift them based only on close coordinates."
+  },
+  "records": [
+    {
+      "registration_number": "11305041",
+      "archive_title": "11 High Street, Balbriggan",
+      "asset_form": "Mid-19th-century terraced dwelling",
+      "current_catalogue_point_wgs84": {"latitude": 53.608697, "longitude": -6.181733},
+      "independent_evidence": {
+        "source": "Fingal County Council, Proposed Deletion from Record of Protected Structures — RPS 47",
+        "source_url": "https://consult.fingal.ie/ga/system/files/materials/4389/Proposed%20Deletion%20-%20Building%20or%20Structure.pdf",
+        "source_detail": "Fingal identifies RPS 47 as No. 11 High Street, Balbriggan, a mid-19th-century dwelling, and explicitly cross-references NIAH 11305041. The authority document confirms the street address and asset identity but does not publish an exact coordinate.",
+        "niah_page": {
+          "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11305041/11-high-street-balbriggan-balbriggan-co-dublin",
+          "raw_coordinates": {"easting": 320408, "northing": 263667, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+          "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.609183, "longitude": -6.181544, "distance_to_catalogue_point_m": 55.5}
+        }
+      },
+      "assessment": "FINGAL_ADDRESS_AND_IDENTITY_CONFIRMED; NIAH_PAGE_COORDINATE_DIFFERS_BY_APPROX_56M",
+      "recommended_action": "Retain the current point provisionally. Compare the NIAH page coordinate with the actual No. 11 facade and building footprint, confirm the page CRS and field-check the doorway/façade reference before any coordinate change.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11216061",
+      "archive_title": "Lourdes Nursing Home, Convent Lane, Rathfarnham",
+      "asset_form": "Former convent / nursing-home complex with multiple wings and later extension",
+      "current_catalogue_point_wgs84": {"latitude": 53.29237, "longitude": -6.279829},
+      "independent_evidence": {
+        "source": "NIAH individual record 11216061",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11216061/lourdes-nursing-home-convent-lane-rathfarnham-rathfarnham-co-dublin",
+        "source_detail": "The NIAH record publishes coordinates 314695, 228201 and describes a c.1921 former convent now used as a nursing home, comprising a substantial four-storey tower, east wing, later three-storey southern extension and boundary wall. Provisional EPSG:29903 transformation gives 53.291952, -6.280733, about 75.9 m from the current archive point.",
+        "raw_coordinates": {"easting": 314695, "northing": 228201, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.291952, "longitude": -6.280733, "distance_to_catalogue_point_m": 75.9}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 77.1,
+        "nearest_footprint_boundary_distance_m_review_only": 51.7,
+        "note": "The complex has multiple historic and later wings. A single centroid may not identify the original convent block or the public entrance."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_DIFFERS_BY_APPROX_76M; MULTI_WING_BUILDING_REFERENCE_UNDEFINED",
+      "recommended_action": "Do not move the point to a footprint centroid. Determine whether the archive should identify the original 1921 convent block, the tower, the full complex or visitor entrance. Compare the NIAH point with site plans and current imagery, then field-verify.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11213021",
+      "archive_title": "Main Street, Rathcoole — semi-detached house, north/west member",
+      "asset_form": "Semi-detached early-19th-century dwelling",
+      "current_catalogue_point_wgs84": {"latitude": 53.281695, "longitude": -6.467166},
+      "independent_evidence": {
+        "source": "NIAH individual record 11213021",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11213021/main-street-rathcoole-rathcoole-dublin",
+        "source_detail": "The NIAH record describes a c.1820 semi-detached three-bay single-storey house and publishes coordinates 302216, 226757. Provisional EPSG:29903 transformation gives 53.281533, -6.468258, about 74.8 m from the current catalogue point.",
+        "raw_coordinates": {"easting": 302216, "northing": 226757, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.281533, "longitude": -6.468258, "distance_to_catalogue_point_m": 74.8}
+      },
+      "pair_context": {
+        "paired_registration": "11213022",
+        "note": "The two NIAH page coordinates are about 5 m apart, consistent with a paired/semi-detached building group. The two current catalogue points are also close but both sit roughly 75 m from their respective NIAH page transformations."
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 74.6,
+        "nearest_footprint_boundary_distance_m_review_only": 70.4
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_DIFFERS_BY_APPROX_75M; PAIRED_HOUSE_IDENTITY_MUST_BE_PRESERVED",
+      "recommended_action": "Do not move or merge the pair. Compare both frontages and party-wall relationship on Main Street, confirm the page CRS and determine the exact No. 11213021 frontage with current imagery and field GPS.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11213022",
+      "archive_title": "Main Street, Rathcoole — semi-detached house, south/east member",
+      "asset_form": "Semi-detached early-19th-century dwelling",
+      "current_catalogue_point_wgs84": {"latitude": 53.281716, "longitude": -6.46702},
+      "independent_evidence": {
+        "source": "NIAH individual record 11213022",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11213022/main-street-rathcoole-rathcoole-dublin",
+        "source_detail": "The NIAH record describes a c.1820 semi-detached three-bay single-storey house, with painted rubble walls and a rubble wall to the north, and publishes coordinates 302225, 226762. Provisional EPSG:29903 transformation gives 53.281577, -6.468122, about 74.9 m from the current catalogue point.",
+        "raw_coordinates": {"easting": 302225, "northing": 226762, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.281577, "longitude": -6.468122, "distance_to_catalogue_point_m": 74.9}
+      },
+      "pair_context": {
+        "paired_registration": "11213021",
+        "note": "The NIAH page coordinate lies about 5 m from the paired registration's NIAH coordinate. Preserve separate IDs and identify the correct frontage for each."
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 76.7,
+        "nearest_footprint_boundary_distance_m_review_only": 70.9
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_DIFFERS_BY_APPROX_75M; PAIRED_HOUSE_IDENTITY_MUST_BE_PRESERVED",
+      "recommended_action": "Do not move or merge the pair. Compare both frontages and party-wall relationship on Main Street, confirm the page CRS and determine the exact No. 11213022 frontage with current imagery and field GPS.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Fingal confirms the address and NIAH identity of 11 High Street, Balbriggan, while its NIAH page coordinate differs from the catalogue point by about 56 m. Lourdes Nursing Home's NIAH page coordinate differs by about 76 m; the complex contains several wings, so the intended point must be defined. Two adjoining Rathcoole semi-detached houses (11213021 and 11213022) have NIAH page coordinates only about 5 m apart, but each is roughly 75 m from its current catalogue point. Their individual frontages and separate registration identities must be preserved. No production coordinates or map pins were changed."
+}

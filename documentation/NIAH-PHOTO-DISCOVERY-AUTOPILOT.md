@@ -91,6 +91,12 @@ For each Continue batch:
 - The 17 November 2026 visual-coverage report is a historical snapshot (452 visual records, 108 with one or more online image references, 133 image entries). Do not present those figures as current coverage of the full 7,535-record inventory.
 - The National Thatch Census is a separate photographic lead dataset and must be audited and matched by registration number before import.
 
+## Batch cursor and completed work
+
+- **Batch 001:** NIAH gallery re-verification of registrations 50030164, 50030328 and 50030336. Seven image files inspected; all previously known or inaccessible. See `documentation/NIAH-PHOTO-DISCOVERY-BATCH-001.md`.
+- **Batch 002:** Clontarf NIAH gallery discovery for registrations 50030149, 50030152, 50030163 and 50030274. Nineteen unique image files opened and visually inspected; all exact gallery matches; all remain link-only pending rights confirmation. See `documentation/NIAH-PHOTO-DISCOVERY-BATCH-002.md` and `research/niah-photo-discovery-batch-002.json`.
+- **Next cursor:** Continue with unprocessed Dublin registration-number galleries beyond 50030274, while seeking bulk access to the official NIAH Buildings Open Data `IMAGE_LINK` / `WEBSITE_LINK` fields and the Thatch Census `Image_Link` field.
+
 ## First batch target
 
 Start with records that have no image reference and are likely to have authoritative NIAH gallery images. Prioritise bulk harvesting of NIAH image links from the official NIAH Buildings Open Data Feature Service (including IMAGE_LINK and WEBSITE_LINK), then cross-check the National Thatch Census Image_Link field and institutional Dublin photographic collections. Target 50–100 registration numbers per Continue batch, and exceed that where safely possible. Produce a machine-readable candidate manifest plus a human-readable batch report. Do not bulk-download/re-host NIAH images until reuse permission is established.

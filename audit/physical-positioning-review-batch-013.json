@@ -1,0 +1,171 @@
+{
+  "batch_id":"PHYSICAL-POSITIONING-REVIEW-013",
+  "project":"CICAN DUBLIN",
+  "created_at":"2026-11-29",
+  "scope":"Five further records selected from the batch 011 outside-footprint queue, prioritising independent authority evidence and feature-specific positioning.",
+  "safety":{
+    "production_coordinates_changed":false,
+    "map_pins_changed":false,
+    "field_gps_verified_by_founder":false,
+    "coordinate_promotions":false,
+    "crs_note":"NIAH individual-page coordinate pairs in this batch are interpreted provisionally as Irish Grid (EPSG:29902). Fingal Way Constraints Study coordinates are ITM (EPSG:2157). The close transformation agreement for the Balbriggan chimneys supports the interpretation but does not replace checking the authoritative NIAH CSV/GIS metadata. Footprint centroids are comparison aids only."
+  },
+  "records":[
+    {
+      "registration_number":"11311026",
+      "archive_id":"DUB-BLD-6027",
+      "archive_title":"Skerries Garda Síochána Station, 90 Strand Street",
+      "asset_form":"Semi-detached four-bay two-storey Garda station, built 1926",
+      "current_catalogue_point_wgs84":{"latitude":53.579604,"longitude":-6.106968},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11311026",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11311026/skerries-garda-siochana-station-90-strand-street-little-strand-street-townparks-ba-e-by-skerries-dublin",
+        "source_detail":"NIAH identifies the station at 90 Strand Street and publishes 325423,260538. Description: semi-detached four-bay two-storey Garda station built 1926. Provisional Irish Grid transformation places the point approximately 34.8 m from the current archive point and 4.3 m from the matched named footprint centroid.",
+        "raw_coordinates":{"easting":325423,"northing":260538,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.5799107197,"longitude":-6.1070762122,"distance_to_current_point_m":34.8}
+      },
+      "independent_authority_evidence":{
+        "source":"Fingal Cultural Heritage & Climate Change Risk Assessment, July 2021, Appendix E",
+        "source_url":"https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail":"Heritage Risk Register explicitly identifies Skerries Garda Station as a NIAH asset and gives original reference 11311026. This corroborates identity, not an exact coordinate."
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":59701,
+        "matched_footprint_name":"Skerries Garda Station",
+        "matched_footprint_address":"Strand Street, Skerries",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":30.0,
+        "centroid_distance_m_review_only":39.2,
+        "centroid_wgs84_review_only":{"latitude":53.5799490068,"longitude":-6.1070876992},
+        "note":"Named footprint and provisional NIAH page coordinate agree closely. The current point is offset by approximately 35 m."
+      },
+      "assessment":"NAMED_FOOTPRINT_AND_PROVISIONAL_NIAH_POINT_AGREE; CURRENT_POINT_APPROX_35M_AWAY; LOCALITY_IDENTITY_CORROBORATED_BY_FINGAL",
+      "recommended_action":"Prioritise a field check of the actual 90 Strand Street station frontage and main entrance. Confirm the authoritative NIAH coordinate CRS and compare the building reference point with the archive point before any correction.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11213014",
+      "archive_id":"DUB-BLD-3796",
+      "archive_title":"Main Street, Rathcoole — cast-iron pillar post box",
+      "asset_form":"Freestanding roadside cast-iron pillar post box, c.1990, with An Post logo",
+      "current_catalogue_point_wgs84":{"latitude":53.281355,"longitude":-6.471552},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11213014",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11213014/main-street-rathcoole-rathcoole-co-dublin",
+        "source_detail":"NIAH identifies a cast-iron pillar post box c.1990 with An Post logo to roadside and publishes 302029,226738. Provisional Irish Grid transformation is approximately 32.6 m from the current point.",
+        "raw_coordinates":{"easting":302029,"northing":226738,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.2813987661,"longitude":-6.4710669570,"distance_to_current_point_m":32.6}
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":56706,
+        "matched_footprint_address":"Main Street, Rathcoole",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":29.4,
+        "centroid_distance_m_review_only":37.5,
+        "centroid_wgs84_review_only":{"latitude":53.2811987181,"longitude":-6.4710520441},
+        "note":"A building footprint is not an appropriate primary positional test for a freestanding roadside post box. The provisional NIAH coordinate is about 22 m from the footprint centroid; this does not establish the post box's precise kerbside position."
+      },
+      "assessment":"MICRO_FEATURE; BUILDING_FOOTPRINT_TEST_NOT_APPLICABLE; NIAH_PAGE_POINT_APPROX_33M_FROM_CURRENT_POINT",
+      "recommended_action":"Identify the surviving pillar box by its An Post logo and exact roadside setting. Use current street imagery, historical imagery and safe field GPS at the box base; do not use a nearby building centroid.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11324014",
+      "archive_id":"DUB-BLD-0847",
+      "archive_title":"Whitestown House, Whitestown, Rush",
+      "asset_form":"Detached c.1850 farmhouse with rear return, barn, conservatory, farm buildings and a derelict corn mill",
+      "current_catalogue_point_wgs84":{"latitude":53.518965,"longitude":-6.126513},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11324014",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11324014/whitestown-house-whitestown-ba-e-by-lusk-ed-dublin",
+        "source_detail":"NIAH describes the principal c.1850 farmhouse and a wider farm complex including barn, farm buildings and a derelict corn mill. It publishes 327303,254329. Provisional Irish Grid transformation is approximately 3,039 m from the current archive point.",
+        "raw_coordinates":{"easting":327303,"northing":254329,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.5237037769,"longitude":-6.0812341564,"distance_to_current_point_m":3039.3}
+      },
+      "footprint_context":{
+        "matched_footprint_count":6,
+        "matched_footprints":[
+          {"object_id":59850,"name":"Whitestown House","boundary_distance_m_review_only":3009.3,"centroid_distance_m_review_only":3039.5,"centroid_wgs84_review_only":{"latitude":53.5237286859,"longitude":-6.0812381374}},
+          {"object_id":59899,"name":"Whitestown House","boundary_distance_m_review_only":58.4,"centroid_distance_m_review_only":72.4,"centroid_wgs84_review_only":{"latitude":53.5196088048,"longitude":-6.1263453351}},
+          {"object_id":59905,"name":"Whitestown House","boundary_distance_m_review_only":40.5,"centroid_distance_m_review_only":47.5,"centroid_wgs84_review_only":{"latitude":53.5193874652,"longitude":-6.1264096948}},
+          {"object_id":59906,"name":"Whitestown House","boundary_distance_m_review_only":37.4,"centroid_distance_m_review_only":41.5,"centroid_wgs84_review_only":{"latitude":53.5192395756,"longitude":-6.1269373881}},
+          {"object_id":59907,"name":"Whitestown House","boundary_distance_m_review_only":29.1,"centroid_distance_m_review_only":38.4,"centroid_wgs84_review_only":{"latitude":53.5192723760,"longitude":-6.1262485159}},
+          {"object_id":59910,"name":"Whitestown House","boundary_distance_m_review_only":44.0,"centroid_distance_m_review_only":67.6,"centroid_wgs84_review_only":{"latitude":53.5183771821,"longitude":-6.1262524569}}
+        ],
+        "point_polygon_relation":"OUTSIDE_ALL_SIX",
+        "note":"One named footprint lies almost exactly at the provisional NIAH page point, roughly 3 km from the current catalogue point. Five other similarly named footprints form a separate cluster around 38–72 m from the current point. This is a material asset-identity and site-component conflict, not a routine coordinate correction."
+      },
+      "assessment":"MAJOR_TWO_CLUSTER_CONFLICT; PAGE_COORDINATE_MATCHES_ONE_FOOTPRINT; CURRENT_POINT_NEAR_FIVE_OTHER_FOOTPRINTS; COMPLEX_FARMSTEAD_COMPONENTS",
+      "recommended_action":"Do not move the point or select a centroid. Reconcile all six footprint polygons against the NIAH principal farmhouse, corn mill, barn and farm ranges using historic OS mapping and current imagery. Establish which component the NIAH registration represents, then field-verify that component and the archive reference-point policy.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11305007",
+      "archive_id":"DUB-BLD-2860",
+      "archive_title":"Smyth and Company — former factory chimney, Convent Lane, Balbriggan",
+      "asset_form":"Freestanding octagonal red-brick industrial chimney, c.1915, set back from street",
+      "current_catalogue_point_wgs84":{"latitude":53.611448,"longitude":-6.184098},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11305007",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11305007/convent-lane-balbriggan-balbriggan-co-dublin",
+        "source_detail":"NIAH describes a freestanding octagonal c.1915 chimney, now disused, set back from the street in shared grounds. Page coordinate pair 320206,263900 provisionally transforms to 53.6113220672,-6.1845046876, about 30.3 m from current point.",
+        "raw_coordinates":{"easting":320206,"northing":263900,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.6113220672,"longitude":-6.1845046876,"distance_to_current_point_m":30.3}
+      },
+      "independent_authority_evidence":{
+        "source":"Fingal Way Constraints Study, November 2019, NIAH structures table",
+        "source_url":"https://www.fingal.ie/sites/default/files/2021-04/fcw-constraints-study.pdf",
+        "source_detail":"Lists NIAH 11305007 as a chimney at Convent Lane, Balbriggan, with ITM X 720131, Y 763920. Transforming the explicitly ITM pair gives approximately 53.6113228813,-6.1845072708, only about 0.2 m from the provisional NIAH page transformation. Study also records the structure as visible above ground."
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":59612,
+        "matched_footprint_name":"Smyth's Chimney Stack",
+        "matched_footprint_address":"Convent Lane, Balbriggan",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":26.6,
+        "nearest_centroid_distance_m_review_only":35.5,
+        "centroid_wgs84_review_only":{"latitude":53.6112387197,"longitude":-6.1845040681},
+        "note":"The named chimney footprint centroid is about 9.3 m from the two-source coordinate candidate. The current point is about 35.5 m from the centroid."
+      },
+      "assessment":"TWO_SOURCE_COORDINATE_CORROBORATION_WITHIN_0.2M; NAMED_CHIMNEY_FOOTPRINT_NEARBY; CURRENT_POINT_APPROX_30M_AWAY",
+      "recommended_action":"High-priority field check at the surviving octagonal chimney base. Confirm the structure is the Convent Lane Smyth and Company chimney, inspect the base/shaft and record a GPS reference point. This is the strongest candidate in this batch for a future coordinate correction, but do not change automatically.",
+      "field_verification_required":true
+    },
+    {
+      "registration_number":"11305008",
+      "archive_id":"DUB-BLD-2861",
+      "archive_title":"Sea Mills — former hosiery factory chimney, Bath Road, Balbriggan",
+      "asset_form":"Freestanding circular red-brick industrial chimney, c.1915, last surviving relic of Sea Mills complex",
+      "current_catalogue_point_wgs84":{"latitude":53.613896,"longitude":-6.184195},
+      "official_niah_evidence":{
+        "source":"NIAH individual record 11305008",
+        "source_url":"https://www.buildingsofireland.ie/buildings-search/building/11305008/sea-mills-bath-road-tankardstown-balbriggan-dublin",
+        "source_detail":"NIAH describes a freestanding circular c.1915 chimney, now disused, as the last surviving relic of the Sea Mills hosiery factory complex. Page coordinate pair 320203,264210 provisionally transforms to 53.6141065772,-6.1844305083, about 26 m from current point.",
+        "raw_coordinates":{"easting":320203,"northing":264210,"crs":"Individual page does not state CRS; EPSG:29902 interpretation provisional"},
+        "provisional_transform":{"assumed_crs":"EPSG:29902","latitude":53.6141065772,"longitude":-6.1844305083,"distance_to_current_point_m":26.0}
+      },
+      "independent_authority_evidence":{
+        "source":"Fingal Way Constraints Study, November 2019, NIAH structures table",
+        "source_url":"https://www.fingal.ie/sites/default/files/2021-04/fcw-constraints-study.pdf",
+        "source_detail":"Lists NIAH 11305008 as a chimney in Tankardstown, with ITM X 720128, Y 764230. Transforming the explicitly ITM pair gives approximately 53.6141079915,-6.1844331005, only about 0.2 m from the provisional NIAH page transformation; visible above ground is recorded."
+      },
+      "footprint_context":{
+        "matched_footprint_count":1,
+        "matched_footprint_object_id":59601,
+        "matched_footprint_name":"Smyth's Chimney Stack",
+        "point_polygon_relation":"OUTSIDE",
+        "nearest_boundary_distance_m_review_only":25.8,
+        "nearest_centroid_distance_m_review_only":44.9,
+        "centroid_wgs84_review_only":{"latitude":53.6142690835,"longitude":-6.1844556725},
+        "note":"The footprint is unnamed by address but has a chimney-stack name. Its centroid is approximately 18 m from the two-source coordinate candidate. The candidate point is distinct from the nearby 11305007 chimney; the two registrations must remain separate."
+      },
+      "assessment":"TWO_SOURCE_COORDINATE_CORROBORATION_WITHIN_0.2M; SEPARATE_CHIMNEY_FROM_11305007; CURRENT_POINT_APPROX_26M_AWAY",
+      "recommended_action":"Field-check the circular Sea Mills chimney separately from the octagonal Convent Lane chimney. Confirm the surviving stack and exact base location; retain separate NIAH registrations and avoid merging the two industrial features.",
+      "field_verification_required":true
+    }
+  ],
+  "batch_conclusion":"Five more records documented. The two Balbriggan chimney records have particularly strong coordinate corroboration: NIAH page-coordinate transformations and Fingal's explicitly ITM coordinates agree within about 0.2 m for each chimney, while the current archive points are about 26–30 m away. Skerries Garda Station has a matching named footprint and a provisional NIAH point within about 4.3 m of its centroid. Rathcoole's post box requires micro-feature field GPS. Whitestown House has a serious two-cluster and component-identity conflict, with one NIAH point about 3 km from the current point. No production coordinates or map pins changed."
+}

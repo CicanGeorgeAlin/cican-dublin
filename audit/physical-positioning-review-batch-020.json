@@ -1,0 +1,266 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-020",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five additional NIAH registrations from the latest footprint review queue, selected for complex multi-footprint sites and small street furniture.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "For NIAH individual-page pairs, EPSG:29902 transformation is shown only as a provisional interpretation because the page does not identify the coordinate reference system. Official NIAH dataset guidance says its downloadable spatial data includes ITM, latitude/longitude and National Grid, and that ITM is the official coordinate format; the downloadable CSV/GIS metadata must be checked before any production correction. Distances are WGS84 geodesic comparisons. Footprint centroids are not target coordinates."
+  },
+  "records": [
+    {
+      "registration_number": "11321013",
+      "archive_id": "DUB-BLD-0832",
+      "catalogue_title": "Ellistown House",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.535023,
+        "longitude": -6.263802
+      },
+      "official_niah_evidence": {
+        "source": "NIAH registration 11321013, cross-referenced by Fingal Cultural Heritage Risk Assessment",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail": "Fingal's Appendix E identifies Ellistown House as an individual NIAH upstanding structure and explicitly cross-references registration 11321013. The catalogue address is Ellistown, Ballyboghil. The NIAH individual-page coordinate pair was not independently retrieved in this review, so no page-coordinate transformation is asserted."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 5,
+        "matched_footprints": [
+          {
+            "object_id": 59805,
+            "name": "Ellistown House",
+            "point_polygon_relation": "OUTSIDE",
+            "boundary_distance_m": 29.8,
+            "centroid_distance_m": 38.2
+          },
+          {
+            "object_id": 59806,
+            "name": "Ellistown House",
+            "point_polygon_relation": "OUTSIDE",
+            "boundary_distance_m": 31.9,
+            "centroid_distance_m": 41
+          },
+          {
+            "object_id": 59807,
+            "name": "Ellistown House",
+            "point_polygon_relation": "OUTSIDE",
+            "boundary_distance_m": 36.5,
+            "centroid_distance_m": 48.8
+          },
+          {
+            "object_id": 59808,
+            "name": "Ellistown House",
+            "point_polygon_relation": "OUTSIDE",
+            "boundary_distance_m": 16.8,
+            "centroid_distance_m": 23.7
+          },
+          {
+            "object_id": 59903,
+            "name": "Ellistown House",
+            "point_polygon_relation": "OUTSIDE",
+            "boundary_distance_m": 1497.5,
+            "centroid_distance_m": 1517.3
+          }
+        ],
+        "note": "Four named footprint polygons cluster near the current point; a fifth same-name polygon is approximately 1.5 km away and should be treated as a likely association anomaly pending service-level inspection. The closest polygon is about 16.8 m from current point; its centroid is about 23.7 m away. Multiple polygons may represent the principal house and associated structures."
+      },
+      "assessment": "FIVE_SAME_NAME_POLYGONS; FOUR_NEARBY_AND_ONE_REMOTE_ASSOCIATION; CURRENT_POINT_OUTSIDE_ALL; SITE_COMPONENT_REFERENCE_UNRESOLVED",
+      "recommended_action": "Retain current point provisionally. Inspect historic mapping and aerial imagery to distinguish the principal house, wings and outbuildings. Verify whether object 59903 is truly part of this NIAH registration or an erroneous same-name match. Field GPS should be recorded at the principal house entrance/frontage, not an arbitrary farmyard centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11216011",
+      "archive_id": "DUB-BLD-0693",
+      "catalogue_title": "Loreto Abbey",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.292366,
+        "longitude": -6.279835
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11216011",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11216011/loreto-abbey-grange-road-rathfarnham-rathfarnham-dublin",
+        "source_detail": "NIAH describes the c.1838 detached former nunnery and school as a U-plan complex incorporating former Rathfarnham House, with a south cruciform chapel wing, north c.1870 extension, and west school extensions c.1921. Published coordinate pair 314728,228283.",
+        "raw_coordinates": {
+          "easting": 314728,
+          "northing": 228283,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.292681701,
+          "longitude": -6.280208587,
+          "distance_to_current_catalogue_point_m": 43.1
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 3,
+        "matched_footprints": [
+          {
+            "object_id": 56524,
+            "name": "Loreto Abbey",
+            "boundary_distance_m": 16.6,
+            "centroid_distance_m": 43.7,
+            "centroid_wgs84": {
+              "latitude": 53.2926875805,
+              "longitude": -6.280212443
+            }
+          },
+          {
+            "object_id": 56525,
+            "name": "Loreto Abbey",
+            "boundary_distance_m": 27.3,
+            "centroid_distance_m": 45.6,
+            "centroid_wgs84": {
+              "latitude": 53.2926562643,
+              "longitude": -6.2793513709
+            }
+          },
+          {
+            "object_id": 56532,
+            "name": "Loreto Abbey",
+            "boundary_distance_m": 18.2,
+            "centroid_distance_m": 38.2,
+            "centroid_wgs84": {
+              "latitude": 53.2920525004,
+              "longitude": -6.2800693039
+            }
+          }
+        ],
+        "note": "Three official footprints share the Loreto Abbey name. The NIAH page coordinate transformed provisionally is about 43.1 m from current point and closely aligns with the northern named footprint cluster. The historic complex contains multiple major phases and buildings; a single centroid is not an adequate reference."
+      },
+      "independent_context": {
+        "source": "European Heritage Awards Archive, Loreto Abbey Rathfarnham",
+        "source_url": "https://europeanheritageawards-archive.eu/laureates-1978-2022/detail/loreto-abbey-rathfarnham",
+        "source_detail": "The conservation/restoration project records the abbey as a significant architectural heritage site and provides a GPS location for the complex, but this is a broad site locator, not a surveyed entrance point."
+      },
+      "assessment": "COMPLEX_MULTI_PHASE_U_PLAN; THREE_MATCHED_FOOTPRINTS; PROVISIONAL_PAGE_COORDINATE_APPROX_43M_FROM_CURRENT; SITE_REFERENCE_POINT_AMBIGUOUS",
+      "recommended_action": "Retain current point pending review. Decide whether the archive object represents the original Rathfarnham House core, the 1838 chapel/nunnery, the later school or the whole Loreto Abbey ensemble. If the record remains one complex, define a consistent public entrance or principal historic block reference and document the other buildings as components. Field GPS required.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11324010",
+      "archive_id": "DUB-BLD-0845",
+      "catalogue_title": "Sion House",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.521929,
+        "longitude": -6.087804
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11324010",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11324010/sion-house-lower-main-street-rush-rush-dublin",
+        "source_detail": "NIAH identifies Sion House, formerly Rush Constabulary Barrack, an end-of-terrace three-bay two-storey house c.1845 with projecting entrance porch and rear two-storey extension. Published coordinate pair 326893,254122.",
+        "raw_coordinates": {
+          "easting": 326893,
+          "northing": 254122,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.5219440152,
+          "longitude": -6.0874962137,
+          "distance_to_current_catalogue_point_m": 20.5
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprints": [
+          {
+            "object_id": 59864,
+            "name": "Sion House",
+            "address": "Barrack Lane, Rush",
+            "boundary_distance_m": 16.5,
+            "centroid_distance_m": 21.5,
+            "centroid_wgs84": {
+              "latitude": 53.5218833801,
+              "longitude": -6.0874881466
+            }
+          }
+        ],
+        "note": "The matched footprint name confirms Sion House but its address attribute says Barrack Lane, while NIAH page heading and archive address say Lower Main Street. The page coordinate and footprint centroid are close to one another; current point is about 20.5 m from the provisional NIAH page coordinate."
+      },
+      "assessment": "ASSET_IDENTITY_CORROBORATED; ADDRESS_FIELD_CONFLICT_LOWER_MAIN_STREET_VS_BARRACK_LANE; PAGE_COORDINATE_TRANSFORM_APPROX_20.5M_FROM_CURRENT",
+      "recommended_action": "Retain current point provisionally. Check the frontage and projecting entrance porch against the NIAH map and current street naming. Preserve both historic Barrack Lane and present-day Lower Main Street as source-specific address evidence until reconciled. Field GPS at the porch threshold; do not snap automatically to polygon centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11344012",
+      "archive_id": "DUB-INF-0364",
+      "catalogue_title": "Old Street — cast-iron water pump / hydrant (NIAH 11344012)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.45129,
+        "longitude": -6.154883
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11344012",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11344012/old-street-malahide-malahide",
+        "source_detail": "NIAH records a cast-iron hydrant c.1900 with a curved handle, now disused, original use water pump, published coordinate pair 322628,246159.",
+        "raw_coordinates": {
+          "easting": 322628,
+          "northing": 246159,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.4514466841,
+          "longitude": -6.154872377,
+          "distance_to_current_catalogue_point_m": 17.5
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Malahide Historic Core Architectural Conservation Area Statement of Character (Fingal County Council, 2009)",
+        "source_url": "https://dev.fingal.ie/sites/default/files/2019-04/Malahide%20Historic%20Core%20ACA%20SoC.pdf",
+        "source_detail": "Fingal's ACA statement explicitly describes a water hydrant c.1900 on Old Street and includes a photograph captioned 'Water pump on Old Street'. This independently corroborates the street and object type, but the document does not provide an exact coordinate for the hydrant."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60091,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Old Street, Malahide",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 16.3,
+        "centroid_distance_m_review_only": 27.3,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.4510460783,
+          "longitude": -6.1548343062
+        },
+        "note": "The footprint is an unnamed building polygon. A hydrant is street furniture, so this is not an appropriate point-in-building test and the centroid must not be used."
+      },
+      "assessment": "INDEPENDENT_FINGAL_PHOTOGRAPHIC_AND_STREET_CONTEXT_CORROBORATION; PAGE_COORDINATE_TRANSFORM_APPROX_17.5M_FROM_CURRENT; MICROFEATURE_REQUIRES_FIELD_GPS",
+      "recommended_action": "Retain current point provisionally. Use Fingal ACA photograph and Old Street streetscape to identify the exact hydrant; record GPS at the cast-iron base and document whether the object remains extant. Do not treat the unnamed building footprint as a location target.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11213031",
+      "archive_id": "DUB-BLD-6000",
+      "catalogue_title": "Rathcoole / Saggart — cast-iron pillar post box (NIAH 11213031)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.282796,
+        "longitude": -6.452607
+      },
+      "official_niah_evidence": {
+        "source": "NIAH Buildings of Ireland search result for registration 11213031",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/?county=DU&date_from=&date_to=&group=&location_type=building&query=&search_page=50&town=&townland=&type=",
+        "source_detail": "NIAH identifies registration 11213031 in Rathcoole, Saggart, as a c.1960 cast-iron pillar post box with a P & T mark to the door. The exact individual-page coordinate pair was not retrieved in this review."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56669,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Mill Road, Saggart",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 16.2,
+        "centroid_distance_m_review_only": 13.1,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.2827501094,
+          "longitude": -6.4527877338
+        },
+        "note": "The only matched polygon is an unnamed building footprint on Mill Road. It is not a suitable target for a freestanding pillar post box. The NIAH search result describes the post box as roadside but provides no exact coordinate in the retrieved text."
+      },
+      "assessment": "POST_BOX_MICROFEATURE; OFFICIAL_NIAH_ASSET_DESCRIPTION_CONFIRMED; INDIVIDUAL_PAGE_COORDINATE_NOT_RETRIEVED; FOOTPRINT_NOT_APPLICABLE",
+      "recommended_action": "Retain current point provisionally. Field-check the pillar box and its P & T door mark from public ground; confirm the exact roadside position and whether it is still extant. Avoid confusing this c.1960 box with nearby Saggart registrations 11213030 (older cast-iron hydrant) and 11213040 (c.1980 pillar post box). Record separate GPS coordinates for each surviving object.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five more records documented. Old Street hydrant is independently corroborated by Fingal's Malahide ACA photograph and has a provisional NIAH page-coordinate offset of about 17.5 m. Sion House has a Lower Main Street vs Barrack Lane address-field discrepancy and a provisional offset of about 20.5 m. Loreto Abbey is a multi-phase complex with three named footprint polygons and a provisional page-coordinate offset of about 43 m. Ellistown House has four nearby same-name footprints plus one anomalous same-name footprint 1.5 km away. Saggart post box is confirmed as a small roadside feature but needs exact field GPS. No production coordinates or pins changed."
+}

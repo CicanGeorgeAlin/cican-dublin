@@ -1,0 +1,50 @@
+name: CICAN physical positioning audit
+on:
+  push:
+    branches:
+      - work/physical-positioning-audit
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  niah-footprint-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout positioning audit branch
+        uses: actions/checkout@v7
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check audit script syntax
+        run: node --check scripts/audit-niah-footprints.mjs
+      - name: Test coordinate and polygon geometry logic
+        run: node scripts/audit-niah-footprints.mjs --self-test
+      - name: Reconcile official NIAH building footprints
+        run: node scripts/audit-niah-footprints.mjs
+      - name: Validate audit coverage before publishing artifact
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const catalogue = JSON.parse(fs.readFileSync('data/niah-registered-objects.json', 'utf8'));
+          const report = JSON.parse(fs.readFileSync('audit/niah-footprint-positioning-audit.json', 'utf8'));
+          if (!Array.isArray(catalogue) || !Array.isArray(report.records)) throw new Error('Catalogue or audit rows are not arrays.');
+          if (report.catalogue_record_count !== catalogue.length) throw new Error('Catalogue count mismatch.');
+          if (report.audit_row_count !== report.records.length) throw new Error('Audit row count mismatch.');
+          if (report.records.length !== catalogue.length) throw new Error('Audit must contain exactly one row per catalogue record.');
+          const represented = new Set(report.records.map(row => row.registration_number));
+          const catalogueRegs = catalogue.map(row => { const digits = String(row.national_inventory_reference ?? '').replace(/\\D/g, ''); return digits ? digits.padStart(8, '0') : null; }).filter(Boolean);
+          const missing = [...new Set(catalogueRegs)].filter(reg => !represented.has(reg));
+          if (missing.length) throw new Error(`Missing registration outcomes: ${missing.length}`);
+          console.log(`Validated ${report.records.length} positioning rows across ${represented.size} registrations.`);
+          NODE
+      - name: Upload read-only positioning audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: cican-niah-physical-positioning-audit
+          path: audit/niah-footprint-positioning-audit.json
+          if-no-files-found: error

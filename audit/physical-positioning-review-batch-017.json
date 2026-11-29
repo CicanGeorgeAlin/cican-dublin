@@ -1,0 +1,236 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-017",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five further Lucan NIAH records reviewed against official NIAH individual records, South Dublin County Council heritage schedule evidence and the completed official-footprint audit.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "NIAH individual-page coordinate pairs are provisionally interpreted as Irish Grid EPSG:29902 because the individual pages do not state a CRS. Transforms use easting/northing axis order and WGS84 geodesic distance. NIAH's download page states that location data is supplied in ITM, Lat/Long and National Grid; final CRS authority should come from the downloadable CSV/GIS metadata. Polygon centroid/boundary distances are review aids only and are not survey-grade positional accuracy."
+  },
+  "records": [
+    {
+      "registration_number": "11201069",
+      "archive_id": "DUB-BLD-0360",
+      "catalogue_title": "15 Main Street — Georgian house (NIAH 11201069)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.358363,
+        "longitude": -6.44936
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201069",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201069/15-main-street-lucan-and-pettycanon-lucan-co-dublin",
+        "source_detail": "NIAH identifies a formerly semi-detached, now terraced, three-bay two-storey house c.1820. It retains smooth rendered walls, small-pane timber sash windows, a timber panelled door with fanlight and granite step, and limestone steps to a rubble-stone street wall. NIAH appraisal notes the house and its neighbour form a strong streetscape group.",
+        "raw_coordinates": {
+          "easting": 303291,
+          "northing": 235333,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.358352765,
+          "longitude": -6.449356829,
+          "distance_to_current_catalogue_point_m": 1.2
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "South Dublin County Development Plan 2022–2028, Appendix 3A Record of Protected Structures",
+        "source_url": "https://www.sdcc.ie/en/devplan2022/adopted-plan/appendices/appendix-3a-record-of-protected-structures.pdf",
+        "source_detail": "The Council's current plan appendix lists 15 Main Street, Lucan as protected structure record 052 and describes it as a mid-terraced three-bay two-storey house."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56071,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "15 Main Street, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 3.4,
+        "centroid_distance_m_review_only": 2.7,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3583383853,
+          "longitude": -6.4493600464
+        },
+        "note": "The NIAH transformed point is approximately 1.6 m from the matched footprint centroid and 1.2 m from the current archive point. The point/footprint relationship is close and independently supported by the Council's protected-structure schedule."
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_BY_NIAH_PAGE_TRANSFORM_SDCC_RPS_AND_MATCHED_FOOTPRINT",
+      "recommended_action": "Retain current point. Field-check the granite entrance step, fanlight and street frontage. Keep 15 Main Street distinct from 16 Main Street and the other adjacent Georgian properties; do not replace the current point with the polygon centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201023",
+      "archive_id": "DUB-LND-0010",
+      "catalogue_title": "NIAH 11201023 — walled garden — Lucan",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.355836,
+        "longitude": -6.453209
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201023",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201023/leixlip-road-lucan-and-pettycanon-lucan-co-dublin",
+        "source_detail": "NIAH classifies the original use as walled garden and current use as gates/railings/walls, dated 1840–1860. Its description identifies a former orchard boundary wall c.1850, built of random-rubble limestone with a brick-coped section and a large brick-dressed opening now blocked. The appraisal describes a substantial nineteenth-century boundary wall forming a striking approach to Lucan village with the Lucan House boundary wall opposite.",
+        "raw_coordinates": {
+          "easting": 303090,
+          "northing": 235066,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.355993838,
+          "longitude": -6.452461459,
+          "distance_to_current_catalogue_point_m": 52.8
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56155,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Leixlip Road, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.7,
+        "centroid_distance_m_review_only": 53.9,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3560440553,
+          "longitude": -6.4524758381
+        },
+        "note": "The provisional NIAH page point is about 5.7 m from the matched footprint centroid, while the current archive point is about 52.8 m from the NIAH transformed point and 53.9 m from the footprint centroid. As this is a long boundary-wall/orchard feature, neither a single page point nor a building footprint centroid establishes which wall segment the archive intends to represent."
+      },
+      "assessment": "LINEAR_HERITAGE_FEATURE; CURRENT_POINT_AND_NIAH_PAGE_POINT_DIFFER_BY_APPROX_52.8M; CURRENT_POINT_NEAR_A_DIFFERENT_EDGE_OF_MATCHED_GEOMETRY; REFERENCE_SEGMENT_UNRESOLVED",
+      "recommended_action": "Do not move the point or snap it to the footprint centroid. Compare the full surviving orchard wall, brick-coped section, blocked brick-dressed opening and boundary alignment against the NIAH map and historic mapping. Establish whether the archive record represents a particular opening, a defined wall segment or the entire former orchard boundary; capture separate field GPS points for identifiable components if the archive model permits.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201024",
+      "archive_id": "DUB-BLD-0363",
+      "catalogue_title": "Gardenville",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.356039,
+        "longitude": -6.45218
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201024",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201024/gardenville-primrose-lane-lexilip-road-lucan-and-pettycanon-lucan-dublin",
+        "source_detail": "NIAH identifies Gardenville as a detached two-bay two-storey steward's house dated 1738, on an L-shaped plan. The description notes early fabric, hornless sash windows with interlocking Y-tracery, a round-headed north window and a south segmental-headed entrance with panelled door and fanlight. It occupies the corner of Primrose Lane and Leixlip Road, with a rendered boundary wall around the perimeter. NIAH states it adjoins the walled garden registration 11201023 and faces the entrance to the stable yard registration 11201137.",
+        "raw_coordinates": {
+          "easting": 303115,
+          "northing": 235048,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.355827298,
+          "longitude": -6.452092002,
+          "distance_to_current_catalogue_point_m": 24.3
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "South Dublin County Council Development Plan 2010–2016, Schedule 2 Record of Protected Structures",
+        "source_url": "https://www.sdcc.ie/en/download-it/editor/development-plan-written-statement-2010-2016-including-variations-1-2.pdf",
+        "source_detail": "The historic schedule lists Gardenville, Primrose Lane, Lucan as map reference 084 and describes a detached two-bay two-storey house on a corner site. This is corroborative historical planning context, not a claim about its current RPS status under the later development plan."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56157,
+        "matched_footprint_name": "Gardenville",
+        "matched_footprint_address": "Primrose Lane, Leixlip Road, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 2.9,
+        "centroid_distance_m_review_only": 25.4,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3558165402,
+          "longitude": -6.4520964185
+        },
+        "note": "The transformed NIAH coordinate is about 1.2 m from the named footprint centroid, while both are approximately 24–25 m from the current archive point. The current point is near the footprint boundary, which may represent an entrance/frontage reference rather than the building centre."
+      },
+      "assessment": "NAMED_FOOTPRINT_AND_NIAH_PAGE_COORDINATE_AGREE_WITH_EACH_OTHER; CURRENT_ARCHIVE_POINT_APPROX_24.3M_AWAY; ENTRANCE_VS_BUILDING_CENTRE_REFERENCE_UNRESOLVED",
+      "recommended_action": "Do not change the point automatically. Inspect the south entrance/fanlight, north Y-tracery window, corner site and perimeter wall. Compare the current point with the NIAH coordinate and named footprint on large-scale mapping; decide whether the archive's intended reference is the entrance, building centre or whole property. Field GPS is required before any correction.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201084",
+      "archive_id": "DUB-BLD-0376",
+      "catalogue_title": "St Andrew's Lodge and Hall",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.358823,
+        "longitude": -6.44849
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201084",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201084/st-andrews-lodge-and-hall-main-street-lucan-and-pettycanon-lucan-dublin",
+        "source_detail": "NIAH identifies a detached former school built 1827, now converted to dwellings and an office. The unusual T-shaped plan has a two-storey central block and single-storey entrance bays flanking it. The description records a gabled front projection with a four-light timber window, panelled doors with semi-circular overlights, decorative parapet details and a central carved name/date tablet.",
+        "raw_coordinates": {
+          "easting": 303348,
+          "northing": 235386,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.358817668,
+          "longitude": -6.448483763,
+          "distance_to_current_catalogue_point_m": 0.7
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56059,
+        "matched_footprint_name": "St Andrew's Lodge and Hall",
+        "matched_footprint_address": "Main Street, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 2.5,
+        "centroid_distance_m_review_only": 2.4,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3588442553,
+          "longitude": -6.44849952
+        },
+        "note": "The named matched footprint corroborates the registered building. The NIAH coordinate transform is within about 0.7 m of the current archive point; the polygon centroid is about 2.4 m away."
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_BY_NIAH_PAGE_TRANSFORM_AND_NAMED_FOOTPRINT",
+      "recommended_action": "Retain current point. Field-check the former school entrance bays and central carved tablet. Preserve the building's identity as St Andrew's Lodge and Hall, distinct from Saint Andrew's Church across Main Street.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201091",
+      "archive_id": "DUB-BLD-0381",
+      "catalogue_title": "Stewart's Crafts",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.36025,
+        "longitude": -6.446158
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201091",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201091/stewarts-crafts-lucan-road-lower-laraghcon-lucan-dublin",
+        "source_detail": "NIAH identifies a detached three-bay two-storey building c.1860, now used as a craft shop. It is entered at first-floor level from the street, has red brick walls with a yellow-brick eaves course, a three-centred carriage arch to the north bay (partially reduced), a hipped slate roof and an eastern wing. NIAH notes its position at the northern end of Lucan Bridge and its contribution to the approach to the village.",
+        "raw_coordinates": {
+          "easting": 303507,
+          "northing": 235550,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.360259592,
+          "longitude": -6.446042987,
+          "distance_to_current_catalogue_point_m": 7.7
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 55996,
+        "matched_footprint_name": "Stewart's Crafts",
+        "matched_footprint_address": "Lucan Road Lower, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 4.1,
+        "centroid_distance_m_review_only": 6,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3602605717,
+          "longitude": -6.4460692126
+        },
+        "note": "The NIAH transform is about 1.7 m from the named footprint centroid and 7.7 m from the current archive point. The record's first-floor street entrance and carriage arch mean the archive reference convention needs to be explicit."
+      },
+      "assessment": "ASSET_IDENTITY_CONFIRMED_BY_NIAH_AND_NAMED_FOOTPRINT; CURRENT_POINT_APPROX_7.7M_FROM_PROVISIONAL_NIAH_PAGE_POINT; BUILDING_COMPONENT_REFERENCE_TO_BE_FIELD_CHECKED",
+      "recommended_action": "Retain current point provisionally. Field-check the first-floor street entrance, north-bay carriage arch and eastern wing. Determine whether the catalogue point is intended to represent the main building, the unusual first-floor entrance or the historic carriage arch; do not move to footprint centroid automatically.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five further Lucan records reviewed. 15 Main Street and St Andrew's Lodge and Hall have close NIAH coordinate corroboration (about 1.2 m and 0.7 m respectively) and named/authority footprint context. Gardenville's NIAH coordinate and named footprint agree with each other but are about 24 m from the current archive point, requiring entrance-vs-centre review. The linear orchard wall at 11201023 has a roughly 52.8 m discrepancy between the current archive point and provisional NIAH point; define the exact wall segment before any move. Stewart's Crafts has a 7.7 m discrepancy and a nonstandard first-floor entrance/carriage-arch reference issue. No production coordinates or pins changed."
+}

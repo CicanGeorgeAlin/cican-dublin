@@ -1,0 +1,159 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-006",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Seven additional water, industrial, hydraulic and street-furniture features assessed using Fingal heritage/planning records and official NIAH individual records.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "Building footprints are not a reliable positional test for pumps, milestones, post boxes or weirs. NIAH individual-page coordinates are compared provisionally and are not treated as independently verified survey positions."
+  },
+  "records": [
+    {
+      "registration_number": "11350014",
+      "archive_title": "Limekiln Lane / Saint Doolagh's water pump",
+      "asset_form": "Cast-iron water pump; roadside micro-feature",
+      "current_catalogue_point_wgs84": {"latitude": 53.414004, "longitude": -6.185687},
+      "independent_evidence": {
+        "source": "Greater Dublin Drainage, Alternative Sites Assessment Phase Two — Cultural Heritage Assessment, Appendix 6.9.2, May 2012",
+        "source_url": "https://www.water.ie/sites/default/files/docs/greater-drainage-dublin/alternative-sites-assessment-phase2/Appendix-6-text.pdf",
+        "source_detail": "The assessment lists NIAH 11350014 as a cast-iron water pump in Saint Doolaghs, NGR 320558, 242114. Crucially, it records that the pump could not be located during the drive-over survey and may have been removed since the NIAH survey.",
+        "raw_coordinates": {"easting": 320558, "northing": 242114, "crs": "NGR; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.415598, "longitude": -6.187561, "distance_to_catalogue_point_m": 216.4}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_wgs84": {"latitude": 53.41584643558508, "longitude": -6.187590557555585},
+        "nearest_footprint_centroid_distance_m_review_only": 240.6,
+        "note": "The building-footprint centroid is not an appropriate locator for a water pump. Its proximity to the provisional NGR transformation is only a spatial clue."
+      },
+      "assessment": "LOCAL_AUTHORITY_ASSESSMENT_COORDINATE_CONFLICT; FEATURE_NOT_FOUND_DURING_2012_DRIVE_OVER",
+      "recommended_action": "Do not move the pin. Treat the Fingal assessment coordinate as an unconfirmed search candidate, not proof the pump survives there. Check historic and current street imagery, roadworks/removal records and the exact Saint Doolaghs street segment; field-verify whether the pump remains.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11330002",
+      "archive_title": "Saint Ita's Hospital folly / round tower",
+      "asset_form": "Folly; freestanding round tower",
+      "current_catalogue_point_wgs84": {"latitude": 53.4874, "longitude": -6.107181},
+      "independent_evidence": {
+        "source": "Fingal County Council, Donabate–Portrane Heritage Audit Report, Appendix 2; NIAH individual record",
+        "source_url": "https://www.fingal.ie/sites/default/files/2023-03/Donabate%20Portrane%20Heritage%20Audit%20Report%20FINAL%2019.09.2022.pdf",
+        "individual_record_url": "https://www.buildingsofireland.ie/buildings-search/building/11330002/saint-itas-hospital-portrane-road-portraine-demesne-donabate-co-dublin",
+        "source_detail": "Fingal's appendix identifies the asset as the Round Tower, Portraine Demesne, NIAH 11330002, coordinates 325643, 250346. The NIAH individual record gives the same coordinate and describes the c.1865 round tower. These are two official publications of the same coordinate, not independent GPS fixes.",
+        "raw_coordinates": {"easting": 325643, "northing": 250346, "crs": "NGR; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.488336, "longitude": -6.107843, "distance_to_catalogue_point_m": 112.9}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 120.0,
+        "note": "The matched footprint centroid is also displaced by roughly 120 m. A round tower should be located by its own visible structure, not a generic footprint centroid."
+      },
+      "assessment": "OFFICIAL_PAGE_AND_FINGAL_APPENDIX_COORDINATE_AGREE; NATIONAL_CATALOGUE_POINT_DIFFERS_BY_APPROX_113M; CRS_CONFIRMATION_REQUIRED",
+      "recommended_action": "Retain the current point provisionally and flag a source-coordinate conflict. Confirm the CRS and compare the tower itself in site plans, aerial imagery and field GPS before changing the point.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11221006",
+      "archive_title": "Edmondstown Road — former paper mill",
+      "asset_form": "Water-powered paper mill ruins and perimeter wall",
+      "current_catalogue_point_wgs84": {"latitude": 53.267184, "longitude": -6.299581},
+      "independent_evidence": {
+        "source": "NIAH individual record 11221006",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11221006/edmondstown-road-newtown-ra-by-co-dublin",
+        "source_detail": "The NIAH page publishes coordinates 313529, 225521 and describes ruinous remains of a former multi-bay paper mill c.1825 with a curvilinear perimeter wall, isolated among golf-course fairways. The page coordinate reference system is not explicitly stated in the visible record; Irish Grid / EPSG:29903 is a provisional interpretation.",
+        "raw_coordinates": {"easting": 313529, "northing": 225521, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.268134, "longitude": -6.299166, "distance_to_catalogue_point_m": 109.1}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 113.4,
+        "note": "The NIAH point and nearest footprint centroid are close to one another but both differ from the current catalogue point. The footprint polygon is not sufficient to identify the surviving mill fabric or wall."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_AND_FOOTPRINT_CENTROID_APPROXIMATELY_ALIGN; CURRENT_POINT_DIFFERS_BY_APPROX_109M",
+      "recommended_action": "Do not auto-correct. Inspect the mill ruins and curvilinear wall on historic OS mapping and current aerial imagery; determine whether the desired archive target is the surviving mill fabric, its entrance or the complex centre. Confirm coordinate reference metadata and field-verify.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11202001",
+      "archive_title": "Anna Liffey Weir, Lower Road",
+      "asset_form": "Weir and sluice gates; linear hydraulic feature",
+      "current_catalogue_point_wgs84": {"latitude": 53.368323, "longitude": -6.435039},
+      "independent_evidence": {
+        "source": "NIAH individual record 11202001",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11202001/anna-liffey-weir-lower-road-westmanstown-ne-by-lacan-ed-dublin",
+        "source_detail": "The NIAH record identifies a single-stage weir c.1775, with an upstream sluice and sluice gates on the south side of the river, and publishes coordinates 304135, 236385. The coordinate reference system is not explicitly stated in the visible record; EPSG:29903 is a provisional interpretation.",
+        "raw_coordinates": {"easting": 304135, "northing": 236385, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.367636, "longitude": -6.436339, "distance_to_catalogue_point_m": 115.2}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 114.9,
+        "note": "A weir is a linear water-control structure. The building-footprint centroid is not an appropriate positional test and cannot define the weir crest or sluice location."
+      },
+      "assessment": "HYDRAULIC_FEATURE; NIAH_PAGE_POINT_DIFFERS_BY_APPROX_115M; FEATURE_REFERENCE_POINT_UNDEFINED",
+      "recommended_action": "Do not use the building-footprint comparison. Identify whether the archive point should represent the weir crest, upstream sluice, south-bank gates or a visitor access point. Compare river/sluice geometry and historic mapping, then field-verify the chosen feature point.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11214005",
+      "archive_title": "Brownsbarn milestone, Old Naas Road",
+      "asset_form": "Granite milestone set into footpath",
+      "current_catalogue_point_wgs84": {"latitude": 53.297441, "longitude": -6.420555},
+      "independent_evidence": {
+        "source": "NIAH individual record 11214005",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11214005/brownsbarn-dublin",
+        "source_detail": "The NIAH record dates the granite milestone to c.1800 and says it is set into a tarmac footpath, with inscriptions on its south and east faces. It publishes coordinates 305396, 228662. EPSG:29903 is a provisional coordinate interpretation.",
+        "raw_coordinates": {"easting": 305396, "northing": 228662, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.298022, "longitude": -6.419970, "distance_to_catalogue_point_m": 75.4}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 62.9,
+        "note": "A milestone is a roadside micro-feature; a building-footprint centroid is not a valid positional test."
+      },
+      "assessment": "NIAH_PAGE_POINT_DIFFERS_BY_APPROX_75M; EXACT_STONE_POSITION_UNRESOLVED",
+      "recommended_action": "Do not move the point based on the NIAH coordinate alone. Identify the granite stone itself on current street imagery and historic road mapping; field-check its exact position and whether the inscriptions/faces remain accessible and visible.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11344036",
+      "archive_title": "Main Street / The Mall, Malahide — Edward VII post box",
+      "asset_form": "Freestanding cast-iron post box",
+      "current_catalogue_point_wgs84": {"latitude": 53.450925, "longitude": -6.152673},
+      "independent_evidence": {
+        "source": "Fingal County Council, Public Realm Improvements for a Pedestrianised New Street — Archaeological and Architectural Heritage Assessment appendices",
+        "source_url": "https://consult.fingal.ie/en/system/files/materials/32916/EIA%20Screening%20Report%20Appendices.pdf",
+        "source_detail": "The Fingal-commissioned heritage assessment identifies NIAH 11344036 as a freestanding cast-iron post box dating to 1905, with ER VII monogram, and lists its address as The Mall, Malahide. The NIAH search listing labels the record Main Street, Malahide. The local-authority appendix places it about 50 m from the study area but does not publish an exact coordinate.",
+        "local_authority_address": "The Mall, Malahide",
+        "niah_search_address": "Main Street, Malahide",
+        "distance_from_project_study_area_m": 50
+      },
+      "footprint_context": {
+        "nearest_footprint_address": "The Mall, Malahide",
+        "nearest_footprint_centroid_distance_m_review_only": 269.1,
+        "nearest_footprint_boundary_distance_m_review_only": 82.2,
+        "note": "The matched footprint is not the post box; its The Mall address is not proof of the post-box coordinate. The differing Main Street/The Mall address labels may reflect adjacent street naming near the Diamond."
+      },
+      "assessment": "LOCAL_AUTHORITY_ADDRESS_DESCRIPTION_ADDS_THE_MALL_LABEL; EXACT_MICRO_FEATURE_COORDINATE_NOT_CONFIRMED",
+      "recommended_action": "Keep the point provisional. Inspect the post box at the Main Street/The Mall junction against the Fingal heritage report and current street imagery; record the exact plinth position by field GPS. Do not use the nearby building footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11350001",
+      "archive_title": "Feltrim water pump, Kinsaley",
+      "asset_form": "Cast-iron water pump; roadside micro-feature",
+      "current_catalogue_point_wgs84": {"latitude": 53.432871, "longitude": -6.17665},
+      "independent_evidence": {
+        "source": "North Irish Sea Array Offshore Wind Farm, Environmental Impact Assessment Report, Chapter 25, Table 25.7 (2024)",
+        "source_url": "https://www.pleanala.ie/publicaccess/EIAR-NIS/319866/Environmental%20Impact%20Assessment%20Report/Volume%204%20Onshore%20Chapters/Chapter%2025%20Onshore%20Archaeology%2C%20Architectural%20and%20Cultural%20Heritage.pdf",
+        "source_detail": "The 2024 EIAR independently lists NIAH 11350001 as a cast-iron water pump and places it approximately 2 m east of the onshore cable route. This supports asset identity and a route-relative locality, but the table does not publish an exact coordinate for the pump."
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 298.6,
+        "note": "The building-footprint layer is not an appropriate primary test for a freestanding pump."
+      },
+      "assessment": "RECENT_EIAR_CONFIRMS_ASSET_AND_ROUTE_RELATIONSHIP; EXACT_MICRO_FEATURE_COORDINATE_UNRESOLVED",
+      "recommended_action": "Do not move the point. Consult the EIAR's Figure 25.11 and Volume 7A plans to identify the cable-route segment, then compare the pump's exact roadside position with current imagery and field GPS.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "The review identifies a high-priority coordinate conflict for the Saint Doolagh's pump, where Fingal's 2012 assessment provides an NGR but also says the pump could not be found during the drive-over. The Saint Ita's round tower has matching coordinates in the NIAH page and Fingal heritage appendix, about 113 m from the national-catalogue point, though the two official records may share the same underlying source. The Edmondstown paper mill, Anna Liffey Weir and Brownsbarn milestone have NIAH-page coordinate offsets of roughly 109 m, 115 m and 75 m respectively, but need exact-feature and CRS checks. Fingal's Malahide assessment adds an address clue for the Edward VII post box, and the 2024 EIAR confirms the Feltrim pump's route-relative locality. No production coordinates or map pins were changed."
+}

@@ -1,0 +1,293 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-024",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five further NIAH registrations selected from the current official-footprint outside/boundary review queues. Records cover a harbour, a demesne entrance gateway, a stable courtyard, a farmyard complex and the remains of a Georgian estate entrance.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "NIAH individual-page coordinate pairs do not declare their CRS. EPSG:29902 transformation is provisional and must be reconciled with official NIAH downloadable CSV/GIS metadata before use as authoritative coordinates. For the Fingal Broadmeadow Way report, coordinates explicitly labelled ITM are transformed using EPSG:2157. Distances are WGS84 geodesic. Footprint centroids and boundaries are review-only, not survey-grade positional references."
+  },
+  "records": [
+    {
+      "registration_number": "11305018",
+      "archive_id": "DUB-INF-0201",
+      "catalogue_title": "Balbriggan Harbour — harbour/dock/port",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.612715,
+        "longitude": -6.178669
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11305018",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11305018/balbriggan-harbour-balbriggan-balbriggan-fingal",
+        "source_detail": "NIAH describes Balbriggan Harbour, built 1761, as two enclosing limestone piers with a lighthouse at the end of the east pier; east pier is largely limestone rubble with a concrete main pathway and west pier is coursed limestone blocks. Published coordinate pair 320627,264017.",
+        "raw_coordinates": {
+          "easting": 320627,
+          "northing": 264017,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.6122760755,
+          "longitude": -6.1781019282,
+          "distance_to_current_catalogue_point_m": 61.6
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Fingal County Council, Quay Street and Environs Public Realm Redevelopment — Archaeological Impact Assessment (2022)",
+        "source_url": "https://consult.fingal.ie/en/system/files/materials/30568/Quay%20St%20Balbriggan%20Part%208%20Archaeological%20impact%2010%2005%202022%20V3.pdf",
+        "source_detail": "The report independently describes the harbour as built in 1761, comprising two enclosing limestone piers, with the lighthouse at the east pier; it also distinguishes the adjoining railway viaduct and RNLI boathouse. It provides no precise harbour GPS."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 2,
+        "matched_footprints": [
+          {
+            "object_id": 59603,
+            "name": "Balbriggan Harbour",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 15.1,
+            "centroid_distance_m_review_only": 61.7,
+            "centroid_wgs84_review_only": {
+              "latitude": 53.6122731605,
+              "longitude": -6.1781032252
+            }
+          },
+          {
+            "object_id": 59605,
+            "name": "Balbriggan Harbour",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 15.8,
+            "centroid_distance_m_review_only": 125.7,
+            "centroid_wgs84_review_only": {
+              "latitude": 53.6116613847,
+              "longitude": -6.1793584137
+            }
+          }
+        ],
+        "note": "The provisional NIAH page transform is within about 0.4 m of the first footprint centroid, while the current catalogue point is about 61.6 m from that transformed point. Both matched harbour footprints are outside the current point. Because the registered asset is a two-pier harbour, the page coordinate may represent one component or a survey reference rather than the whole harbour; centroid coincidence is not proof of correct component."
+      },
+      "assessment": "HIGH_PRIORITY_ASSET_REFERENCE_CONFLICT; NIAH_PAGE_TRANSFORM_APPROX_61.6M_FROM_CURRENT; TWO_PIER_HARBOUR; LIGHTHOUSE_HAS_SEPARATE_NIAH_REGISTRATION_11305017",
+      "recommended_action": "Do not move the point. Separate the harbour's east pier, west pier, entrance/channel, breakwater and lighthouse as distinct physical reference features where the archive structure allows. Compare the NIAH coordinate against the exact pier segment and current imagery; field GPS at a defined pier entrance or other explicitly named harbour reference point. Keep lighthouse 11305017 and viaduct/boathouse registrations separate.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11329002",
+      "archive_id": "DUB-BLD-0860",
+      "catalogue_title": "Newbridge House — farmyard complex",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.48685,
+        "longitude": -6.168422
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11329002",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11329002/newbridge-house-newbridge-demesne-donabate-co-dublin",
+        "source_detail": "NIAH describes a courtyard quadrangle c.1790 comprising two-storey stable blocks, single-storey random-rubble ranges and an adjoining aviary, designed by Robert Mack. Published coordinate pair 321623,250091.",
+        "raw_coordinates": {
+          "easting": 321623,
+          "northing": 250091,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.4869895392,
+          "longitude": -6.168471437,
+          "distance_to_current_catalogue_point_m": 15.9
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Fingal County Council, Broadmeadow Way EIAR Appendix 1, Appendix E/2, AHC 42",
+        "source_url": "https://consult.fingal.ie/ga/system/files/materials/12446/Broadmeadow%20Way-Vol%204A-EIAR%20Constraints%20Report%20Appendix%201%20%28May%202019%29.pdf",
+        "source_detail": "The table explicitly labels ITM East/North and lists AHC 42 as Outbuildings, Newbridge House, Newbridge Demesne, NIAH 11329002, with ITM E721545,N750101. EPSG:2157 transformation gives 53.4868744833,-6.1685185093, approximately 7.0 m from the current catalogue point. This independently corroborates the current point more closely than the provisional individual-page transformation."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 2,
+        "matched_footprints": [
+          {
+            "object_id": 59966,
+            "name": "Newbridge House",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 15.1,
+            "centroid_distance_m_review_only": 16,
+            "centroid_wgs84_review_only": {
+              "latitude": 53.4869900174,
+              "longitude": -6.1684759069
+            }
+          },
+          {
+            "object_id": 59968,
+            "name": "Newbridge House",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 16.2,
+            "centroid_distance_m_review_only": 26.2,
+            "centroid_wgs84_review_only": {
+              "latitude": 53.4867011077,
+              "longitude": -6.1687280459
+            }
+          }
+        ],
+        "note": "The two footprint polygons likely represent separate blocks/components of the farmyard complex. The independent Fingal ITM coordinate is about 7 m from current, while NIAH page transform and one footprint centroid are about 16 m away. This supports retaining current point provisionally but does not identify which courtyard entrance or block the point represents."
+      },
+      "assessment": "INDEPENDENT_FINGAL_ITM_APPROX_7.0M_FROM_CURRENT; PROVISIONAL_NIAH_PAGE_TRANSFORM_APPROX_15.9M; MULTI_COMPONENT_COURTYARD; TWO_MATCHED_FOOTPRINTS",
+      "recommended_action": "Retain current point provisionally. Field-check and define whether the archive point denotes the courtyard centre, principal entrance, stable block or aviary. Use the Fingal ITM coordinate as the stronger independent positional corroboration, but do not treat it as a field-verified entrance coordinate. Keep Newbridge House principal residence 11329001 and other demesne assets separate.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11344025",
+      "archive_id": "DUB-LND-0046",
+      "catalogue_title": "Malahide Castle — demesne walls/gates/railings",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.440283,
+        "longitude": -6.176164
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11344025",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11344025/malahide-castle-dublin-road-back-road-mabestown-malahide-co-dublin",
+        "source_detail": "NIAH classifies the asset as demesne walls/gates/railings, dated 1880–1900, and describes an entrance gateway c.1890 comprising four ashlar limestone piers with cast-iron secondary piers, gates and railings. Published coordinate pair 321227,244875.",
+        "raw_coordinates": {
+          "easting": 321227,
+          "northing": 244875,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.4402398084,
+          "longitude": -6.1764433559,
+          "distance_to_current_catalogue_point_m": 19.2
+        }
+      },
+      "independent_context": {
+        "source": "NIAH Malahide Castle demesne garden survey FI0071",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/site/FI0071/malahide-castle-co-du",
+        "source_detail": "The NIAH garden survey records several entrances and landscape elements across the extensive demesne. This supports treating the registered gateway as a component-specific entrance rather than a generic castle or demesne centroid; it does not independently verify the precise gateway coordinate."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60153,
+        "matched_footprint_name": "Malahide Castle",
+        "matched_footprint_address": "Back Road, Malahide",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 14.4,
+        "centroid_distance_m_review_only": 25.6,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.4401238337,
+          "longitude": -6.176444101
+        },
+        "note": "The matched polygon is named Malahide Castle and is not identified as the four-pier gateway. A castle footprint centroid is not an appropriate coordinate for a demesne entrance gateway."
+      },
+      "assessment": "NIAH_PAGE_TRANSFORM_APPROX_19.2M_FROM_CURRENT; GATEWAY_COMPONENT_NOT_CASTLE_CENTROID; ONE_MATCHED_CASTLE_FOOTPRINT",
+      "recommended_action": "Retain current point provisionally. Identify the exact four ashlar limestone entrance piers, cast-iron secondary piers, gates and railings associated with registration 11344025. Record GPS at a defined gate threshold or centreline and photograph all four piers. Distinguish this gateway from the separately registered gate lodges 11344023 and 11344024 and other demesne entrances.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11362044",
+      "archive_id": "DUB-BLD-1086",
+      "catalogue_title": "Knockmaroon House — stables",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.365669,
+        "longitude": -6.374856
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11362044",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11362044/knockmaroon-house-tower-road-castleknock-without-phoenix-park-co-dublin",
+        "source_detail": "NIAH describes a detached multiple-bay stable block arranged around a courtyard, c.1910, with two-storey north, south and east blocks and a single-storey west block. A double-height carriageway arch with clock tower is in the east block. Designed by L.M. McDonnell. Published coordinate pair 308231,236258.",
+        "raw_coordinates": {
+          "easting": 308231,
+          "northing": 236258,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3656734976,
+          "longitude": -6.3748761921,
+          "distance_to_current_catalogue_point_m": 1.4
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60518,
+        "matched_footprint_name": "Knockmaroon House",
+        "matched_footprint_address": "Unspecified",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 13.1,
+        "centroid_distance_m_review_only": 2.5,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3656633997,
+          "longitude": -6.3748921632
+        },
+        "note": "The provisional NIAH transform and matched footprint centroid are both within a few metres of the current point, but the audit geometry reports the current point outside the polygon and 13.1 m from its boundary while only 2.5 m from the centroid. This unusual geometry relationship needs raw polygon/ring review; it must not be dismissed or used as a reason to snap the point."
+      },
+      "assessment": "STRONG_PROVISIONAL_POSITION_CORROBORATION_APPROX_1.4M; UNUSUAL_POINT_POLYGON_CENTROID_BOUNDARY_RELATION; COURTYARD_COMPLEX",
+      "recommended_action": "Retain current point. Inspect the raw footprint geometry for holes, multipart components or topology issues. Field-check the stable courtyard and identify a consistent public-facing reference such as the main carriageway arch/clock tower; record the chosen reference explicitly. Do not treat the courtyard centroid as the entrance or as proof of the point-in-polygon result.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11215012",
+      "archive_id": "DUB-LND-0034",
+      "catalogue_title": "Prospect House — remains of Georgian estate entrance and walls",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.284018,
+        "longitude": -6.329618
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11215012",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11215012/prospect-house-castlefield-avenue-knocklyon-dublin-co-dublin",
+        "source_detail": "NIAH describes remains of a former Georgian estate c.1795 comprising an entrance gate with carved name plaques to gate posts, some walls and outbuildings; the main house was demolished c.1987. The appraisal attributes the sculpted lettering on the gate posts to sculptor Oisín Kelly. Published coordinate pair 311455,227240.",
+        "raw_coordinates": {
+          "easting": 311455,
+          "northing": 227240,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.2840118888,
+          "longitude": -6.3296347835,
+          "distance_to_current_catalogue_point_m": 1.3
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 4,
+        "matched_footprints": [
+          {
+            "object_id": 56631,
+            "name": "Prospect House",
+            "point_polygon_relation": "BOUNDARY",
+            "nearest_boundary_distance_m_review_only": 0.4,
+            "centroid_distance_m_review_only": 12.3,
+            "centroid_wgs84_review_only": {
+              "latitude": 53.2839076953,
+              "longitude": -6.3296263096
+            }
+          },
+          {
+            "object_id": 56634,
+            "name": "Prospect House",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 111.5,
+            "centroid_distance_m_review_only": 109.7
+          },
+          {
+            "object_id": 56637,
+            "name": "Prospect House",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 150.3,
+            "centroid_distance_m_review_only": 158.6
+          },
+          {
+            "object_id": 56641,
+            "name": "Prospect House",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 234,
+            "centroid_distance_m_review_only": 246.7
+          }
+        ],
+        "note": "The closest named footprint touches the current point's boundary, while its centroid is 12.3 m away. Three additional footprints with the same name are 111–234 m away and may represent other surviving estate elements. NIAH page transform is approximately 1.3 m from current. The archive point appears well-supported for the gateway area but the exact gate-post reference and the other estate components should remain distinct."
+      },
+      "assessment": "STRONG_PROVISIONAL_POSITION_CORROBORATION_APPROX_1.3M; FOOTPRINT_BOUNDARY_CONTACT; MULTIPLE_ESTATE_COMPONENTS; CARVED_GATEPOST_LETTERING",
+      "recommended_action": "Retain current point provisionally. Field-check the surviving entrance gate and carved name plaques, photograph the sculpted lettering, and record GPS at the gate-post pair or a clearly defined central entrance reference. Map the surviving walls and converted outbuilding as separate features if individually catalogued; do not imply that the demolished main house survives.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five records reviewed. Balbriggan Harbour 11305018 has a major reference-component conflict: provisional NIAH page transform is about 61.6 m from current, and the transformed point coincides with one footprint centroid, but the asset is a two-pier harbour and the reference point is undefined. Newbridge House farmyard 11329002 has independent Fingal ITM corroboration about 7.0 m from current, stronger than the provisional NIAH page transform about 15.9 m. Malahide Castle gateway 11344025 has a provisional NIAH transform about 19.2 m from current; castle footprint centroid is not the gateway. Knockmaroon stables 11362044 has strong provisional agreement about 1.4 m but an unusual polygon-boundary/centroid relationship requiring raw geometry inspection. Prospect House 11215012 has strong provisional agreement about 1.3 m and footprint boundary contact; the surviving carved gate posts are the appropriate field reference, not the demolished main house. No production coordinates or map pins changed."
+}

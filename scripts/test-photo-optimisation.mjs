@@ -19,7 +19,7 @@ test("photo-first recorder has no GPS or coordinate workflow",()=>{
 test("camera capture is compressed into one small WebP derivative",()=>{
   assert.match(page,/capture="environment"/);
   assert.match(app,/makeVariant\(source,1280,55\*1024/);
-  assert.match(app,/MAX_PUBLIC_BYTES=90\*1024/);
+  assert.match(app,/MAX_PUBLIC_BYTES=80\*1024/);
   assert.match(app,/image\/webp/);
   assert.match(app,/exif_removed:true/);
   assert.doesNotMatch(app,/thumbnail_url|detail_url|thumbnail_size_bytes|detail_size_bytes/);
@@ -31,7 +31,10 @@ test("uploads use per-location photo indexes and the existing GitHub Device Flow
   assert.match(app,/assets\/founder-photos/);
   assert.match(app,/PHOTO_INDEX_DIR="data\/photo-index\/by-object\//);
   assert.match(app,/getObjectPhotoIndex\(state\.selected\.id\)/);
-  assert.match(app,/putFile\(current\.path/);
+  assert.match(app,/publishPhotoAndIndex\(base\+"\.webp"/);
+  assert.match(app,/\/git\/blobs/);
+  assert.match(app,/\/git\/trees/);
+  assert.match(app,/\/git\/refs\/heads/);
   assert.match(app,/FOUNDER_CREATED_PERMISSION_CONFIRMED/);
   assert.doesNotMatch(app,/MANIFEST_PATH|data\/founder-photos\.json/);
 });

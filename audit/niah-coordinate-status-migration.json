@@ -1,0 +1,17 @@
+{
+  "source_id": "SRC-NIAH-NATIONAL-DATASET",
+  "files": {
+    "data/objects.json": {
+      "records": 7655,
+      "eligible": 7535,
+      "changed": 7535
+    },
+    "data/niah-registered-objects.json": {
+      "records": 7535,
+      "eligible": 7535,
+      "changed": 7535
+    }
+  },
+  "total_marked": 15070,
+  "generated_at": "2026-11-29T01:18:40.578Z"
+}

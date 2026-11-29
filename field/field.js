@@ -5,7 +5,7 @@ const OWNER="CicanGeorgeAlin",REPO="cican-dublin",REPOSITORY_ID="1432305209",BRA
 const SITE="https://cicangeorgealin.github.io/cican-dublin/";
 const CATALOGUE_URL="../data/niah-registered-objects.json";
 const PHOTO_INDEX_DIR="data/photo-index/by-object/";
-const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=90*1024;
+const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=80*1024;
 const state={records:[],selected:null,token:null,photos:[],deviceCode:null,pollTimer:null};
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cleanId=value=>String(value||"").replace(/[^A-Za-z0-9_-]/g,"-").slice(0,100);
@@ -85,7 +85,7 @@ async function optimise(file){
  const source=await decode(file);
  try{
   const image=await makeVariant(source,1280,55*1024,.70);
-  if(image.blob.size>MAX_PUBLIC_BYTES)throw Error("This photograph could not be reduced below 90 KB. Please retake it with less digital zoom.");
+  if(image.blob.size>MAX_PUBLIC_BYTES)throw Error("This photograph could not be reduced below 80 KB. Please retake it with less digital zoom.");
   return{image};
  }finally{if(typeof source.close==="function")source.close();}
 }

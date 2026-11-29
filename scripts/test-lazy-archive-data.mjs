@@ -39,6 +39,9 @@ test("compact map index covers every canonical NIAH record exactly once", () => 
       assert.equal(item[field], expected, "map index must preserve " + field + " for " + item.id);
     }
     assert.equal(item.detail_shard, String(shardFor(item.id)).padStart(2, "0"));
+    const description = String(full.historical_description || "Historical research is in progress.").replace(/\\s+/g, " ").trim();
+    const expectedSummary = description.length > 230 ? description.slice(0, 227).replace(/\\s+\\S*$/, "") + "…" : description;
+    assert.equal(item.summary, expectedSummary, "map card summary must be preserved in compact form for " + item.id);
     assert.ok(!("historical_description" in item) && !("historical_significance" in item) && !("sources" in item), "full editorial/evidence data must remain lazy-loaded");
   }
 });

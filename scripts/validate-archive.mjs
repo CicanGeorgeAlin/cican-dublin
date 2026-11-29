@@ -83,6 +83,36 @@ for(const item of research){
  assert.ok(Array.isArray(item.source_ids)&&item.source_ids.length>0,"Research item "+item.id+" needs source IDs.");
  for(const id of item.source_ids)assert.ok(sourceIds.has(id),"Research item "+item.id+" references missing source "+id+".");
 }
+const photoIndexDirectory=path.join(root,"data/photo-index/by-object");
+if(fs.existsSync(photoIndexDirectory)){
+ for(const filename of fs.readdirSync(photoIndexDirectory).filter(name=>name.endsWith(".json"))){
+  const index=json(path.join("data/photo-index/by-object",filename));
+  assert.equal(index.schema_version,1,"Founder photo index "+filename+" must use schema version 1.");
+  assert.ok(objectIds.has(index.object_id),"Founder photo index references an unknown archive object: "+index.object_id);
+  assert.equal(filename,index.object_id+".json","Founder photo index filename must match its archive object ID.");
+  assert.ok(Array.isArray(index.photos)&&index.photos.length<=1,"V1 permits at most one primary photo per archive object.");
+  for(const photo of index.photos){
+   for(const key of founderPhotoSchema.required)assert.ok(photo[key]!==undefined&&photo[key]!==null,"Founder photo "+photo.id+" is missing "+key+".");
+   assert.equal(photo.object_id,index.object_id,"Photo object ID must match its containing index.");
+   assert.equal(photo.mime_type,"image/webp","Founder photo assets must be WebP.");
+   assert.equal(photo.exif_removed,true,"Public founder photo must have EXIF metadata removed.");
+   assert.ok(photo.size_bytes<=81920,"Combined thumbnail and full photo exceed 80 KB.");
+   assert.ok(photo.full_size_bytes<=65536&&photo.thumbnail_size_bytes<=16384,"Photo variants exceed their individual size budgets.");
+   assert.equal(photo.size_bytes,photo.full_size_bytes+photo.thumbnail_size_bytes,"Combined size must equal full photo plus thumbnail.");
+   const fullUrl=new URL(photo.image_url),thumbUrl=new URL(photo.thumbnail_url);
+   assert.equal(fullUrl.protocol,"https:","Full photo URL must use HTTPS.");
+   assert.equal(thumbUrl.protocol,"https:","Thumbnail URL must use HTTPS.");
+   assert.ok(fullUrl.pathname.endsWith("/"+photo.id+"-full.webp"),"Full photo URL must point to its full-size WebP asset.");
+   assert.ok(thumbUrl.pathname.endsWith("/"+photo.id+"-thumb.webp"),"Thumbnail URL must point to its thumbnail WebP asset.");
+   const assetDirectory=path.join(root,"assets/founder-photos",index.object_id);
+   const fullFile=path.join(assetDirectory,photo.id+"-full.webp"),thumbFile=path.join(assetDirectory,photo.id+"-thumb.webp");
+   assert.ok(fs.existsSync(fullFile),"Missing full photo asset: "+fullFile);
+   assert.ok(fs.existsSync(thumbFile),"Missing thumbnail asset: "+thumbFile);
+   assert.equal(fs.statSync(fullFile).size,photo.full_size_bytes,"Full photo byte count must match index metadata.");
+   assert.equal(fs.statSync(thumbFile).size,photo.thumbnail_size_bytes,"Thumbnail byte count must match index metadata.");
+  }
+ }
+}
 assert.equal(objects.length,visual.records.length,"Every catalogue record must have exactly one visual inventory entry.");
 assert.equal(founderPhotoSchema.type,"object","Founder photo schema must be an object schema.");
 for(const photo of founderPhotos.photos){

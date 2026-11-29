@@ -59,14 +59,15 @@ function pointInGeometry(point, geometry) {
   for (const rings of polygons) {
     if (!rings.length) continue;
     const outer = pointInRing(point, rings[0]);
-    if (outer === "BOUNDARY") boundary = true;
+    if (outer === "BOUNDARY") { boundary = true; continue; }
     if (outer === "OUTSIDE") continue;
-    let inHole = false;
+    let inHole = false, onHoleBoundary = false;
     for (const hole of rings.slice(1)) {
       const result = pointInRing(point, hole);
-      if (result === "BOUNDARY") boundary = true;
+      if (result === "BOUNDARY") onHoleBoundary = true;
       if (result === "INSIDE") inHole = true;
     }
+    if (onHoleBoundary) { boundary = true; continue; }
     if (!inHole && outer === "INSIDE") return "INSIDE";
   }
   return boundary ? "BOUNDARY" : "OUTSIDE";

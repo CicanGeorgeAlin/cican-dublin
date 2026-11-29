@@ -5,7 +5,7 @@ const OWNER="CicanGeorgeAlin",REPO="cican-dublin",REPOSITORY_ID="1432305209",BRA
 const SITE="https://cicangeorgealin.github.io/cican-dublin/";
 const CATALOGUE_URL="../data/niah-registered-objects.json";
 const PHOTO_INDEX_DIR="data/photo-index/by-object/";
-const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=220*1024;
+const MAX_SOURCE_BYTES=15*1024*1024,MAX_PUBLIC_BYTES=90*1024;
 const state={records:[],selected:null,token:null,photos:[],deviceCode:null,pollTimer:null};
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cleanId=value=>String(value||"").replace(/[^A-Za-z0-9_-]/g,"-").slice(0,100);
@@ -85,7 +85,7 @@ async function optimise(file){
  const source=await decode(file);
  try{
   const image=await makeVariant(source,1280,55*1024,.70);
-  if(image.blob.size>MAX_PUBLIC_BYTES)throw Error("This photograph could not be reduced below 220 KB. Please retake it with less digital zoom.");
+  if(image.blob.size>MAX_PUBLIC_BYTES)throw Error("This photograph could not be reduced below 90 KB. Please retake it with less digital zoom.");
   return{image};
  }finally{if(typeof source.close==="function")source.close();}
 }
@@ -116,6 +116,8 @@ async function uploadPhoto(file){
  try{
   status("Compressing photograph into small WebP files…");
   const variants=await optimise(file);
+  const existingIndex=await getObjectPhotoIndex(state.selected.id);
+  if(existingIndex.index.photos.length)throw Error("This archive entry already has its one primary founder photograph. Additional angles will be enabled with a separate storage tier.");
   const id=new Date().toISOString().replace(/[-:.TZ]/g,"").slice(0,14)+"-"+crypto.randomUUID().slice(0,8);
   const objectPath=cleanId(state.selected.id);
   const base="assets/founder-photos/"+objectPath+"/"+id;
@@ -124,7 +126,9 @@ async function uploadPhoto(file){
   const photo={id,object_id:state.selected.id,object_name:state.selected.name||"",photographer:"CICAN GEORGE ALIN",captured_at:new Date().toISOString(),caption:$("caption").value.trim(),mime_type:"image/webp",image_url:SITE+base+".webp",size_bytes:variants.image.blob.size,width:variants.image.width,height:variants.image.height,target_met:variants.image.target_met,rights_status:"FOUNDER_CREATED_PERMISSION_CONFIRMED",exif_removed:true};
   let saved=false,lastError;
   for(let attempt=0;attempt<3&&!saved;attempt++){
-   const current=await getObjectPhotoIndex(state.selected.id);current.index.photos.unshift(photo);
+   const current=await getObjectPhotoIndex(state.selected.id);
+   if(current.index.photos.some(item=>item.id!==photo.id))throw Error("A founder photograph has already been published for this archive entry.");
+   current.index.photos.unshift(photo);
    try{await putFile(current.path,JSON.stringify(current.index,null,2),true,"Publish photo index for "+state.selected.id,current.sha);saved=true;}
    catch(error){lastError=error;if(!String(error.message).includes("sha")&&!String(error.message).includes("409"))throw error;}
   }

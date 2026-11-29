@@ -618,8 +618,9 @@ async function loadFounderPhotoGallery(record){
   }
   current.innerHTML='<h3>FOUNDER FIELD PHOTOGRAPHS · '+data.photos.length+'</h3>'+data.photos.map(image=>{
    const imageUrl=safeUrl(image.image_url);
-   if(imageUrl==="#")return "";
-   return '<figure class="reference-image"><a href="'+esc(imageUrl)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(imageUrl)+'" alt="'+esc(image.caption||record.name)+'" loading="lazy" decoding="async"></a><figcaption><strong>'+esc(image.caption||"Founder field photograph")+'</strong><span>Photographer: '+esc(image.photographer||"CICAN GEORGE ALIN")+'</span><span>'+esc(image.captured_at?new Date(image.captured_at).toLocaleString():"Date not recorded")+' · WebP '+Math.round(Number(image.size_bytes||0)/1024)+' KB</span><a href="'+esc(imageUrl)+'" target="_blank" rel="noopener noreferrer">VIEW PHOTOGRAPH ↗</a></figcaption></figure>';
+   const thumbnailUrl=safeUrl(image.thumbnail_url||image.image_url);
+   if(imageUrl==="#"||thumbnailUrl==="#")return "";
+   return '<figure class="reference-image"><a href="'+esc(imageUrl)+'" target="_blank" rel="noopener noreferrer"><img src="'+esc(thumbnailUrl)+'" alt="'+esc(image.caption||record.name)+'" loading="lazy" decoding="async"></a><figcaption><strong>'+esc(image.caption||"Founder field photograph")+'</strong><span>Photographer: '+esc(image.photographer||"CICAN GEORGE ALIN")+'</span><span>Thumbnail + full WebP · '+Math.round(Number(image.size_bytes||0)/1024)+' KB total</span><a href="'+esc(imageUrl)+'" target="_blank" rel="noopener noreferrer">OPEN FULL PHOTOGRAPH ↗</a></figcaption></figure>';
   }).join("");
  }catch(error){
   const current=$("#founder-photo-gallery");

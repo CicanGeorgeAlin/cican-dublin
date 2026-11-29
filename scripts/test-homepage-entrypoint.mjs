@@ -27,9 +27,10 @@ test("map application starts from the compressed compact index and keeps canonic
   assert.match(app, /async function loadFullRecord\(id\)/);
   assert.match(app, /function loadSearchIndex\(\)/);
   assert.match(app, /new DecompressionStream\("gzip"\)/);
-  assert.match(app, /record-shards/);
-  assert.match(app, /source-shards/);
-  assert.match(app, /visual-shards/);
+  assert.match(app, /const folder=kind\+"-shards"/);
+  assert.match(app, /loadArchiveShard\("record",id\)/);
+  assert.match(app, /loadArchiveShardNumber\("source",shard\)/);
+  assert.match(app, /loadArchiveShardNumber\("visual",shard\)/);
 });
 
 test("standalone preview remains noindex to avoid duplicate public landing pages", () => {

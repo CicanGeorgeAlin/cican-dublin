@@ -5,6 +5,14 @@ const ROOT = process.cwd();
 const BASE = "https://cicangeorgealin.github.io/cican-dublin";
 const objects = JSON.parse(fs.readFileSync(path.join(ROOT, "data/niah-registered-objects.json"), "utf8"));
 const visualData = JSON.parse(fs.readFileSync(path.join(ROOT, "data/visual-assets.json"), "utf8"));
+const photoAdditions = JSON.parse(fs.readFileSync(path.join(ROOT, "data/niah-photo-additions.json"), "utf8"));
+for (const addition of photoAdditions.additions || []) {
+  const target = (visualData.records || []).find(item => item.record_id === addition.record_id);
+  if (target) {
+    const existing = new Set((target.reference_images || []).map(image => image.image_url));
+    target.reference_images = [...(target.reference_images || []), ...(addition.reference_images || []).filter(image => !existing.has(image.image_url))];
+  }
+}
 const sources = JSON.parse(fs.readFileSync(path.join(ROOT, "data/sources.json"), "utf8"));
 const sourceById = new Map(sources.map(source => [source.id, source]));
 const visualById = new Map((visualData.records || []).map(record => [record.record_id, record]));

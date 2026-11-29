@@ -664,9 +664,9 @@ $("#categoryFilter").addEventListener("change",()=>{currentPage=1;render()});
 $("#pageSize").addEventListener("change",()=>{currentPage=1;render()});
 $("#pagination").addEventListener("click",event=>{const button=event.target.closest("[data-page]");if(!button||button.disabled)return;const value=button.dataset.page;const pages=Number($("#count").textContent.match(/OF (\d+)/)?.[1]||1);currentPage=value==="prev"?Math.max(1,currentPage-1):value==="next"?Math.min(pages,currentPage+1):Number(value);render();$("#archive").scrollIntoView({behavior:"smooth",block:"start"})});
 
-Promise.all(["niah-registered-objects","sources","visual-assets","research"].map(name=>fetch("./data/"+name+".json").then(response=>{if(!response.ok)throw Error("Could not load "+name+" catalogue (HTTP "+response.status+")");return response.json()}))).then(([objectData,sourceData,visualData,researchData])=>{
+Promise.all(["niah-registered-objects","sources","visual-assets","research","niah-photo-additions"].map(name=>fetch("./data/"+name+".json").then(response=>{if(!response.ok)throw Error("Could not load "+name+" catalogue (HTTP "+response.status+")");return response.json()}))).then(([objectData,sourceData,visualData,researchData,photoAdditions])=>{
  if(!Array.isArray(objectData)||!Array.isArray(sourceData)||!visualData||!Array.isArray(visualData.records)||!Array.isArray(researchData))throw Error("The archive data format is invalid.");
- objects=objectData;sources=sourceData;visualAssets=visualData;researchItems=researchData;renderResearch();
+ objects=objectData;sources=sourceData;visualAssets=visualData;for(const addition of (photoAdditions?.additions||[])){const target=visualAssets.records.find(item=>item.record_id===addition.record_id);if(target){const existing=new Set((target.reference_images||[]).map(image=>image.image_url));target.reference_images=[...(target.reference_images||[]),...(addition.reference_images||[]).filter(image=>!existing.has(image.image_url))];}}researchItems=researchData;renderResearch();
  const districts=[...new Set(objects.map(r=>r.district).filter(Boolean))].sort();
  const categories=[...new Set(objects.map(r=>r.category).filter(Boolean))].sort();
  $("#districtFilter").innerHTML='<option value="">All districts</option>'+districts.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");

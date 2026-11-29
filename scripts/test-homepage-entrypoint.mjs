@@ -10,7 +10,7 @@ test("public homepage resolves its map application through the preview base path
   assert.match(home, /<base href="\.\/preview\/">/);
   assert.match(home, /id="map"/);
   assert.match(home, /id="locate-button"/);
-  assert.match(home, /src="\.\/app\/app\.js\?v=gps-live-network-20261129" defer/);
+  assert.match(home, /src="\.\/app\/app\.js\?v=gps-parallel-cache-20261129" defer/);
   assert.doesNotMatch(home, /https:\/\/unpkg\.com\/maplibre-gl@[^"]+\.js/);
   assert.doesNotMatch(home, /https:\/\/unpkg\.com\/maplibre-gl@[^"]+\.css/);
   assert.match(home, /assets\/social-preview\.jpg/);
@@ -35,7 +35,7 @@ test("public app and standalone map start without render-blocking MapLibre CDN t
   assert.doesNotMatch(home, /<link[^>]+href="https:\/\/unpkg\.com\/maplibre-gl/);
   assert.doesNotMatch(previewPage, /<script[^>]+src="https:\/\/unpkg\.com\/maplibre-gl/);
   assert.doesNotMatch(previewPage, /<link[^>]+href="https:\/\/unpkg\.com\/maplibre-gl/);
-  assert.match(previewPage, /app\/app\.js\?v=gps-live-network-20261129/);
+  assert.match(previewPage, /app\/app\.js\?v=gps-parallel-cache-20261129/);
 });
 
 test("archive data and map dependencies begin loading concurrently", () => {

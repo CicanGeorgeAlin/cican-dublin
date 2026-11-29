@@ -108,8 +108,11 @@ function geometryCentroid(geometry) {
   }
   return totalArea > 0 ? [x / totalArea, y / totalArea] : null;
 }
-async function requestJson(url) {
-  const response = await fetch(url, { headers: { "User-Agent": "CICAN-DUBLIN-Physical-Positioning-Audit/1.2" } });
+async function requestJson(url, formParams = null) {
+  const requestOptions = formParams
+    ? { method: "POST", headers: { "User-Agent": "CICAN-DUBLIN-Physical-Positioning-Audit/1.2", "Content-Type": "application/x-www-form-urlencoded" }, body: formParams.toString() }
+    : { headers: { "User-Agent": "CICAN-DUBLIN-Physical-Positioning-Audit/1.2" } };
+  const response = await fetch(url, requestOptions);
   if (!response.ok) {
     const body = await response.text();
     throw new Error(`ArcGIS request failed: HTTP ${response.status} ${response.statusText}; URL=${url.toString()}; BODY=${body.slice(0, 1000)}`);
@@ -119,27 +122,26 @@ async function requestJson(url) {
   return json;
 }
 async function fetchFootprints() {
-  const idsUrl = new URL(LAYER + "/query");
-  idsUrl.search = new URLSearchParams({
+  const queryUrl = new URL(LAYER + "/query");
+  const idsParams = new URLSearchParams({
     where: "REG_NO IS NOT NULL",
     returnIdsOnly: "true",
     returnGeometry: "false",
     f: "json"
   });
-  const idsData = await requestJson(idsUrl);
+  const idsData = await requestJson(queryUrl, idsParams);
   const ids = idsData.objectIds || [];
   if (!ids.length) throw new Error("The official footprint layer returned no registration-linked object IDs; refusing to publish an empty audit.");
   const features = [];
   for (let i = 0; i < ids.length; i += PAGE_SIZE) {
-    const url = new URL(LAYER + "/query");
-    url.search = new URLSearchParams({
+    const params = new URLSearchParams({
       objectIds: ids.slice(i, i + PAGE_SIZE).join(","),
       outFields: "OBJECTID,REG_NO,County,NAME,NUMBER_,STREET1,STREET2,TOWN,Shape__Area,Shape__Length",
       returnGeometry: "true",
       outSR: "4326",
       f: "geojson"
     });
-    const data = await requestJson(url);
+    const data = await requestJson(queryUrl, params);
     if (!Array.isArray(data.features)) throw new Error("Footprint response did not contain a GeoJSON feature array.");
     features.push(...data.features);
   }
@@ -271,7 +273,7 @@ const report = {
     source_registration_field_type: "esriFieldTypeDouble",
     source_geometry: "Polygon / MultiPolygon",
     source_spatial_reference: "EPSG:2157; query output transformed to EPSG:4326 for comparison",
-    source_retrieval: "Official ArcGIS Feature Service queried once for all non-null registration object IDs, retrieved in object-ID batches, then matched locally against the catalogue.",
+    source_retrieval: "Official ArcGIS Feature Service queried using POST form requests for all non-null registration object IDs, retrieved in object-ID batches, then matched locally against the catalogue.",
     source_note: "Multiple polygons for one registration may represent multiple buildings on one registered site. They are grouped as one site-level audit outcome, not incorrectly labelled as duplicate registrations."
   },
   catalogue_record_count: catalogue.length,

@@ -334,6 +334,8 @@
   $("start").addEventListener("click", async () => {
     try {
       $("start").disabled = true;
+      setStatus("START BUTTON RECEIVED · Initialising local progress storage…", "good");
+      if (!db) db = await openDatabase();
       await preflight();
       if (!records.length) await loadInventory();
       running = true;

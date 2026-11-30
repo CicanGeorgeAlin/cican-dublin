@@ -26,9 +26,7 @@ jobs:
         with:
           node-version: 22
       - name: Check automatic visual discovery JavaScript syntax
-        run: |
-          node -e "const fs=require('fs');const h=fs.readFileSync('visual-discovery/index.html','utf8');const a=h.indexOf('<script>');const b=h.lastIndexOf('</script>');if(a<0||b<=a)throw Error('No inline discovery script found');fs.writeFileSync('/tmp/cican-visual-discovery.js',h.slice(a+8,b));"
-          node --check /tmp/cican-visual-discovery.js
+        run: node --check visual-discovery/app.js
       - name: Smoke test live NIAH and Wikimedia image APIs
         run: node visual-discovery/smoke-test.mjs
       - name: Check map and service worker JavaScript syntax

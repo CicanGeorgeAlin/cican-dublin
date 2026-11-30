@@ -5,7 +5,7 @@
   const DB_NAME = "cican-auto-visual-discovery-v1";
   const STORE_NAME = "state";
   const SERVICE = "https://services-eu1.arcgis.com/HyjXgkV6KGMSF3jt/ArcGIS/rest/services/NIAHBuildingsOpenData/FeatureServer/0/query";
-  const FIELDS = "OBJECTID_1,REG_NO,ORIGINAL_TYPE,NAME,NUMBER,STREET1,STREET2,TOWN,TOWNLAND,COUNTY,LOCAL_AUTHORITY_,LATITUDE,LONGITUDE,IMAGE_LINK,WEBSITE_LINK";
+  const FIELDS = "OBJECTID_1,REG_NO,NAME,NUMBER,STREET1,STREET2,TOWN,TOWNLAND,COUNTY,LOCAL_AUTHORITY_,LATITUDE,LONGITUDE,IMAGE_LINK,WEBSITE_LINK";
 
   let db = null;
   let records = [];
@@ -83,7 +83,7 @@
     return {
       id: "NIAH-" + String(attributes.REG_NO ?? attributes.OBJECTID_1),
       registration: attributes.REG_NO,
-      name: clean(attributes.NAME) || clean(attributes.ORIGINAL_TYPE) || "Unnamed NIAH building",
+      name: clean(attributes.NAME) || "Unnamed NIAH building",
       address: [attributes.NUMBER, attributes.STREET1, attributes.STREET2, attributes.TOWN, attributes.TOWNLAND]
         .filter(Boolean).map(clean).join(", "),
       town: clean(attributes.TOWN || attributes.TOWNLAND || "Dublin"),

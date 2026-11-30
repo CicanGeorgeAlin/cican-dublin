@@ -22,7 +22,7 @@ assert.ok(Number.isInteger(countData.count) && countData.count > 0, "NIAH return
 const sampleUrl = new URL(niah);
 sampleUrl.search = new URLSearchParams({
   where: "COUNTY = 'Dublin'",
-  outFields: "OBJECTID_1,REG_NO,NAME,COUNTY,TOWN,LATITUDE,LONGITUDE",
+  outFields: "OBJECTID_1,REG_NO,NAME,NUMBER,STREET1,STREET2,TOWN,TOWNLAND,COUNTY,LOCAL_AUTHORITY_,LATITUDE,LONGITUDE,IMAGE_LINK,WEBSITE_LINK",
   returnGeometry: "false",
   orderByFields: "OBJECTID_1 ASC",
   resultRecordCount: "1",

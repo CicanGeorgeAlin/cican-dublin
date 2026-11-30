@@ -262,3 +262,11 @@ test("live GPS marker no longer extrapolates noisy fixes ahead of the measured p
   assert.match(app,/gpsShouldHoldPosition\(/);
   assert.match(app,/state\.userMarker\.setLngLat\(point\)/);
 });
+
+test("archive detail records provide Google Street View discovery without copying Google imagery",()=>{
+  assert.match(app,/map_action=pano/,"mapped archive records must open their Street View viewpoint");
+  assert.match(app,/viewpoint=/,"Street View must be positioned using the record coordinates");
+  assert.match(app,/FIND ON GOOGLE MAPS/,"records without coordinates must still provide a Maps search link");
+  assert.match(app,/OPEN STREET VIEW · GOOGLE MAPS/,"Street View link must be clearly labelled as Google content");
+  assert.match(app,/target="_blank" rel="noopener noreferrer"/,"external map links must open safely");
+});

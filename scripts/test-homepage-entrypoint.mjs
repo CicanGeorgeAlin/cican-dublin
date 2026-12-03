@@ -5,12 +5,13 @@ import fs from "node:fs";
 const home = fs.readFileSync("index.html", "utf8");
 const app = fs.readFileSync("preview/app/app.js", "utf8");
 const previewPage = fs.readFileSync("preview/app.html", "utf8");
+const css = fs.readFileSync("preview/app/app.css", "utf8");
 
 test("public homepage resolves its map application through the preview base path", () => {
   assert.match(home, /<base href="\.\/preview\/">/);
   assert.match(home, /id="map"/);
   assert.match(home, /id="locate-button"/);
-  assert.match(home, /src="\.\/app\/app\.js" defer/);
+  assert.match(home, /src="\.\/app\/app\.js(?:\?[^"]*)?" defer/);
   assert.ok(fs.existsSync("preview/app/app.js"), "base-relative application script must exist");
   assert.ok(fs.existsSync("preview/app/app.css"), "production map stylesheet must exist");
 });
@@ -24,4 +25,9 @@ test("map application fetches the shared root data through the preview base path
 
 test("standalone preview remains noindex to avoid duplicate public landing pages", () => {
   assert.match(previewPage, /<meta name="robots" content="noindex,follow">/);
+});
+
+
+test("desktop layout keeps the editorial discovery column visible beside the map", () => {
+  assert.match(css, /@media\s*\(min-width:\s*851px\)[\s\S]*?\.discovery-panel\{[^}]*display:flex!important/);
 });

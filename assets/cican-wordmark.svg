@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" role="img" aria-labelledby="title desc">
+<title id="title">CICAN — A Dublin Experience</title>
+<desc id="desc">CICAN wordmark with the tagline A Dublin Experience.</desc>
+<defs><filter id="glow" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<text x="2" y="39" fill="#ffffff" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="8" filter="url(#glow)">CICAN</text>
+<path d="M3 51H356" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/>
+<text x="4" y="68" fill="#ffffff" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="4.1">A DUBLIN EXPERIENCE</text>
+</svg>

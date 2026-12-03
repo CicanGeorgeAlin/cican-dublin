@@ -630,3 +630,85 @@ body.photo-viewer-open{overflow:hidden}
 
 /* Phone-compass heading-up control */
 .navigation-follow-toggle input{accent-color:#75baff}.navigation-follow-toggle:has(#navigation-heading-toggle){color:#d5e8f7}.navigation-follow-toggle:has(#navigation-heading-toggle) input{accent-color:#75baff}
+
+
+/* CICAN RESPONSIVE DESKTOP/LAPTOP LAYOUT — 3 December 2026.
+   Keep the full-screen map + bottom discovery sheet on phones.
+   On laptop/desktop, give the map and archive a stable two-column workspace. */
+@media (min-width: 851px) {
+  html, body { width:100%; min-width:0; overflow:hidden; }
+  .app-shell { display:block; width:100%; height:100vh; height:100dvh; min-height:0; }
+  .workspace { position:absolute; inset:0; display:block; overflow:hidden; }
+  .map-stage { position:absolute; inset:0 clamp(350px, 32vw, 440px) 0 0; min-width:0; min-height:0; }
+  #map { position:absolute; inset:0; width:100%; height:100%; }
+  .maplibregl-map, .maplibregl-canvas-container, .maplibregl-canvas { max-width:100%; }
+  .topbar { position:absolute; top:0; left:0; right:clamp(350px, 32vw, 440px); height:58px; min-height:58px; padding:0 22px; background:linear-gradient(180deg,#050505e8,transparent); border:0; z-index:700; pointer-events:none; }
+  .topbar > * { pointer-events:auto; }
+  .brand { transform:none; }
+  .top-left { top:76px; left:50%; transform:translateX(-50%); width:min(500px, calc(100% - 44px)); }
+  .search-box { height:50px; border-radius:12px; }
+  .filter-row { display:flex; }
+  .top-left:focus-within .filter-row { display:flex; }
+  .map-legend { display:flex; top:auto; bottom:20px; left:18px; transform:none; }
+  .map-recenter { right:16px; bottom:82px; }
+  .map-credit { right:8px; bottom:4px; top:auto; }
+  .discovery-panel,
+  .discovery-panel:not(.expanded):not(.detail-open),
+  .discovery-panel.expanded,
+  .discovery-panel.detail-open {
+    position:absolute!important;
+    top:0!important; right:0!important; bottom:0!important; left:auto!important;
+    width:clamp(350px, 32vw, 440px)!important;
+    height:100%!important; min-height:0!important; max-height:none!important;
+    margin:0!important; padding:0!important; transform:none!important;
+    display:flex!important; flex-direction:column!important;
+    overflow:hidden!important; border:0!important; border-left:1px solid #303030!important;
+    border-radius:0!important; background:#090a09!important;
+    box-shadow:-12px 0 38px #0007!important; backdrop-filter:none!important;
+    z-index:650;
+  }
+  .discovery-panel .panel-grip { display:none!important; }
+  .discovery-panel .panel-head { display:block!important; flex:none!important; padding:76px 26px 20px!important; }
+  .discovery-panel .panel-head h1,
+  .discovery-panel .panel-head h2 { font-size:clamp(24px, 2vw, 31px)!important; line-height:1.08!important; overflow-wrap:anywhere; }
+  .discovery-panel .panel-intro { max-width:100%!important; font-size:11px!important; line-height:1.7!important; }
+  .discovery-panel .archive-stats { flex-wrap:wrap; gap:10px!important; }
+  .discovery-panel .archive-stats small { white-space:normal!important; }
+  .discovery-panel .panel-toolbar { display:flex!important; flex:none!important; min-height:48px; padding:0 25px!important; }
+  .discovery-panel .results { display:block!important; flex:1 1 0!important; min-height:0!important; overflow-y:auto!important; overflow-x:hidden!important; padding:4px 25px 20px!important; }
+  .discovery-panel .detail-view { display:block; flex:1 1 0!important; min-height:0!important; overflow-y:auto!important; overflow-x:hidden!important; padding:0 25px 24px!important; }
+  .discovery-panel .detail-view[hidden] { display:none!important; }
+  .discovery-panel .panel-footer { display:flex!important; flex:none!important; padding:14px 25px!important; }
+  .discovery-panel .panel-close { z-index:4; }
+  .bottom-nav { display:flex!important; position:absolute; left:calc((100% - clamp(350px, 32vw, 440px))/2); bottom:16px; transform:translateX(-50%); width:min(390px, calc(100% - clamp(350px, 32vw, 440px) - 36px)); height:46px; z-index:620; }
+  .nav-item { flex:1; min-width:0; }
+  .navigation-panel { left:calc((100% - clamp(350px, 32vw, 440px))/2); bottom:76px; width:min(520px, calc(100% - clamp(350px, 32vw, 440px) - 32px)); }
+  .navigation-reopen { left:calc((100% - clamp(350px, 32vw, 440px))/2); bottom:76px; }
+}
+@media (min-width: 851px) and (max-width: 1100px) {
+  .discovery-panel .panel-head { padding-left:20px!important; padding-right:20px!important; }
+  .discovery-panel .panel-toolbar { padding-left:20px!important; padding-right:20px!important; }
+  .discovery-panel .results { padding-left:20px!important; padding-right:20px!important; }
+  .discovery-panel .detail-view { padding-left:20px!important; padding-right:20px!important; }
+  .discovery-panel .panel-footer { padding-left:20px!important; padding-right:20px!important; }
+}
+@media (max-width: 850px) {
+  html, body { width:100%; min-width:0; }
+  .app-shell { width:100%; height:100dvh; min-height:100dvh; }
+  .workspace, .map-stage, #map { min-width:0; }
+  .top-left { width:calc(100% - 24px); max-width:520px; }
+  .search-box, .search-box input { min-width:0; }
+  .filter-row { min-width:0; }
+  .filter-row select { min-width:0; max-width:100%; }
+  .discovery-panel { max-width:100vw; }
+  .discovery-panel .results, .discovery-panel .detail-view { min-width:0; overflow-x:hidden; }
+  .bottom-nav { padding-bottom:env(safe-area-inset-bottom, 0px); }
+}
+@media (max-width: 380px) {
+  .topbar { padding-left:10px!important; padding-right:10px!important; }
+  .brand-wordmark { font-size:11px!important; letter-spacing:.18em!important; }
+  .brand-tagline { font-size:7px!important; letter-spacing:.12em!important; }
+  .top-left { width:calc(100% - 18px); }
+  .filter-row { gap:5px; }
+  .filter-row select { padding-left:6px; padding-right:5px; font-size:7px!important; }
+}

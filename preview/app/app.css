@@ -816,3 +816,11 @@ body.photo-viewer-open{overflow:hidden}
   .discovery-panel:not([hidden]) .panel-footer { padding-top:10px!important; padding-bottom:10px!important; }
   .bottom-nav { bottom:12px!important; }
 }
+
+
+/* FINAL VISIBILITY GUARD: hidden archive drawer must stay hidden at every
+   viewport width, browser zoom level and device orientation. */
+.discovery-panel[hidden] { display:none!important; visibility:hidden!important; pointer-events:none!important; }
+@media (min-width: 851px) {
+  .discovery-panel:not([hidden]) { display:flex!important; }
+}

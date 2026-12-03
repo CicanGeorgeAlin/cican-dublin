@@ -1,4 +1,4 @@
-const CACHE="cican-dublin-root-v35";
+const CACHE="cican-dublin-root-v36";
 const CACHE_PREFIX="cican-dublin-root-";
 const SHELL=[
   "./",
@@ -43,7 +43,8 @@ self.addEventListener("fetch",event=>{
     caches.open(CACHE).then(async cache=>{
       const isArchiveData=/\.json$/i.test(url.pathname);
       const isNavigation=request.mode==="navigate";
-      if(isArchiveData||isNavigation){
+      const isAppAsset=/\.(css|js)$/i.test(url.pathname);
+      if(isArchiveData||isNavigation||isAppAsset){
         try{
           const fresh=await fetch(request,{cache:"no-cache"});
           if(fresh.ok)await cache.put(request,fresh.clone());

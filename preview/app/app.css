@@ -860,3 +860,33 @@ body.photo-viewer-open{overflow:hidden}
   .discovery-panel:not([hidden]) .detail-view,
   .discovery-panel:not([hidden]) .panel-footer { padding-left:20px!important; padding-right:20px!important; }
 }
+
+
+/* Desktop map zoom buttons: large, clear plus/minus controls. */
+@media (min-width:851px) {
+  .maplibregl-ctrl-top-right { top:72px!important; right:16px!important; }
+  .maplibregl-ctrl-top-right .maplibregl-ctrl-group {
+    display:flex!important; flex-direction:column!important; gap:0!important;
+    border:1px solid rgba(255,255,255,.42)!important;
+    border-radius:14px!important; overflow:hidden!important;
+    background:rgba(5,8,7,.88)!important;
+    box-shadow:0 8px 26px rgba(0,0,0,.32)!important;
+    backdrop-filter:blur(12px)!important;
+  }
+  .maplibregl-ctrl-top-right .maplibregl-ctrl-group button {
+    display:flex!important; align-items:center!important; justify-content:center!important;
+    width:48px!important; height:48px!important; background:transparent!important;
+    cursor:pointer!important;
+  }
+  .maplibregl-ctrl-top-right .maplibregl-ctrl-group button+button {
+    border-top:1px solid rgba(255,255,255,.25)!important;
+  }
+  .maplibregl-ctrl-top-right .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+    filter:invert(1)!important; opacity:1!important; transform:scale(1.12);
+  }
+  .maplibregl-ctrl-top-right .maplibregl-ctrl-group button:hover { background:rgba(255,255,255,.16)!important; }
+  .maplibregl-ctrl-top-right .maplibregl-ctrl-group button:focus-visible { outline:2px solid #fff!important; outline-offset:-3px!important; }
+}
+@media (max-width:850px) {
+  .maplibregl-ctrl-top-right { display:none!important; }
+}

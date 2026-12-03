@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-<rect width="128" height="128" rx="18" fill="#080808"/>
-<text x="64" y="59" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="2">CICAN</text>
-<text x="64" y="83" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="8.5" font-weight="800" letter-spacing=".65">A DUBLIN EXPERIENCE</text>
+<rect width="128" height="128" rx="22" fill="#050505"/>
+<text x="64" y="57" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="800" letter-spacing="1.5">CICAN</text>
+<path d="M17 69H111" stroke="#fff" stroke-opacity=".45"/>
+<text x="64" y="85" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="7.1" font-weight="700" letter-spacing=".75">A DUBLIN</text>
+<text x="64" y="96" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="7.1" font-weight="700" letter-spacing=".75">EXPERIENCE</text>
 </svg>

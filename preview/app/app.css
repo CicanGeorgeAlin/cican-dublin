@@ -712,3 +712,41 @@ body.photo-viewer-open{overflow:hidden}
   .filter-row { gap:5px; }
   .filter-row select { padding-left:6px; padding-right:5px; font-size:7px!important; }
 }
+
+
+/* CICAN LAPTOP FULL-WIDTH MAP FIX — 3 December 2026.
+   The discovery panel is hidden in map mode. Never reserve a dead black
+   column for a hidden panel: let the map use the complete viewport.
+   When archive/detail mode opens, show a real overlay drawer on the right. */
+@media (min-width: 851px) {
+  .workspace { position:absolute!important; inset:0!important; width:100%!important; height:100%!important; }
+  .map-stage { position:absolute!important; inset:0!important; width:100%!important; height:100%!important; }
+  #map { position:absolute!important; inset:0!important; width:100%!important; height:100%!important; }
+  .topbar { left:0!important; right:0!important; width:100%!important; }
+  .discovery-panel[hidden] { display:none!important; }
+  .discovery-panel:not([hidden]) {
+    position:absolute!important; top:0!important; right:0!important; bottom:0!important; left:auto!important;
+    width:clamp(350px, 34vw, 440px)!important; height:100%!important; min-height:0!important;
+    max-height:none!important; margin:0!important; padding:0!important; transform:none!important;
+    display:flex!important; flex-direction:column!important; overflow:hidden!important;
+    border:0!important; border-left:1px solid #303030!important; border-radius:0!important;
+    background:#090a09f5!important; box-shadow:-16px 0 46px #0008!important;
+    backdrop-filter:blur(16px)!important; z-index:650!important;
+  }
+  .discovery-panel:not([hidden]) .panel-grip { display:none!important; }
+  .discovery-panel:not([hidden]) .panel-head { display:block!important; flex:none!important; padding:76px 25px 18px!important; }
+  .discovery-panel:not([hidden]) .panel-head h1,
+  .discovery-panel:not([hidden]) .panel-head h2 { font-size:clamp(24px, 2vw, 31px)!important; line-height:1.08!important; overflow-wrap:anywhere; }
+  .discovery-panel:not([hidden]) .panel-intro { display:block!important; max-width:100%!important; font-size:11px!important; line-height:1.7!important; }
+  .discovery-panel:not([hidden]) .archive-stats { display:flex!important; flex-wrap:wrap; gap:10px!important; }
+  .discovery-panel:not([hidden]) .panel-toolbar { display:flex!important; flex:none!important; min-height:48px; padding:0 25px!important; }
+  .discovery-panel:not([hidden]) .results { display:block!important; flex:1 1 0!important; min-height:0!important; overflow-y:auto!important; overflow-x:hidden!important; padding:4px 25px 20px!important; }
+  .discovery-panel:not([hidden]) .detail-view { display:block!important; flex:1 1 0!important; min-height:0!important; overflow-y:auto!important; overflow-x:hidden!important; padding:0 25px 24px!important; }
+  .discovery-panel:not([hidden]) .detail-view[hidden],
+  .discovery-panel:not([hidden]) .panel-toolbar[hidden],
+  .discovery-panel:not([hidden]) .results[hidden] { display:none!important; }
+  .discovery-panel:not([hidden]) .panel-footer { display:flex!important; flex:none!important; padding:14px 25px!important; }
+  .bottom-nav { left:50%!important; width:min(390px,calc(100% - 36px))!important; }
+  .navigation-panel { left:50%!important; width:min(520px,calc(100% - 32px))!important; }
+  .navigation-reopen { left:50%!important; }
+}

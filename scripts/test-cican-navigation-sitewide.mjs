@@ -69,5 +69,5 @@ test("navigation release cache versions are present", () => {
   const sw = read("preview/service-worker.js");
   const rootSw = read("service-worker.js");
   assert.ok(sw.includes("cican-dublin-app-v76"));
-  assert.ok(rootSw.includes("cican-dublin-root-v35"));
+  assert.ok(rootSw.includes("cican-dublin-root-v36"));
 });

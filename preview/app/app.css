@@ -824,3 +824,39 @@ body.photo-viewer-open{overflow:hidden}
 @media (min-width: 851px) {
   .discovery-panel:not([hidden]) { display:flex!important; }
 }
+
+/* CICAN identity + desktop glass archive: remove the opaque black column. */
+.brand { display:flex!important; align-items:center!important; justify-content:flex-start!important; width:auto!important; max-width:360px!important; min-width:0!important; text-decoration:none!important; }
+.brand-logo-image { display:block!important; width:178px!important; height:auto!important; max-width:100%!important; object-fit:contain!important; filter:drop-shadow(0 0 12px #ffffff18)!important; }
+@media (max-width:850px) { .brand-logo-image { width:150px!important; } }
+@media (min-width:851px) {
+  .discovery-panel[hidden] { display:none!important; }
+  .discovery-panel:not([hidden]) {
+    position:absolute!important; top:82px!important; right:22px!important; bottom:84px!important; left:auto!important;
+    width:min(440px,38vw)!important; height:auto!important; max-height:calc(100% - 166px)!important;
+    min-height:0!important; margin:0!important; padding:0!important;
+    display:flex!important; flex-direction:column!important; overflow:hidden!important;
+    border:1px solid #ffffff2b!important; border-radius:20px!important;
+    background:rgba(5,8,7,.66)!important; box-shadow:0 18px 58px rgba(0,0,0,.32)!important;
+    backdrop-filter:blur(22px) saturate(115%)!important; -webkit-backdrop-filter:blur(22px) saturate(115%)!important;
+    z-index:680!important;
+  }
+  .discovery-panel:not([hidden]) .panel-head { padding:24px 24px 16px!important; flex:none!important; }
+  .discovery-panel:not([hidden]) .panel-head h1,
+  .discovery-panel:not([hidden]) .panel-head h2 { font-size:clamp(23px,2vw,30px)!important; line-height:1.12!important; }
+  .discovery-panel:not([hidden]) .panel-intro { font-size:11px!important; line-height:1.65!important; color:#e0e3df!important; }
+  .discovery-panel:not([hidden]) .archive-stats { gap:10px!important; margin-top:14px!important; }
+  .discovery-panel:not([hidden]) .archive-stats b { font-size:21px!important; }
+  .discovery-panel:not([hidden]) .panel-toolbar { min-height:46px!important; padding:0 24px!important; background:rgba(0,0,0,.14)!important; }
+  .discovery-panel:not([hidden]) .results { flex:1 1 0!important; min-height:0!important; overflow:auto!important; padding:4px 24px 18px!important; background:transparent!important; }
+  .discovery-panel:not([hidden]) .detail-view { flex:1 1 0!important; min-height:0!important; overflow:auto!important; padding:0 24px 22px!important; background:transparent!important; }
+  .discovery-panel:not([hidden]) .panel-footer { padding:12px 24px!important; background:rgba(0,0,0,.12)!important; }
+}
+@media (min-width:851px) and (max-width:1100px) {
+  .discovery-panel:not([hidden]) { width:min(390px,39vw)!important; right:16px!important; }
+  .discovery-panel:not([hidden]) .panel-head { padding:20px!important; }
+  .discovery-panel:not([hidden]) .panel-toolbar,
+  .discovery-panel:not([hidden]) .results,
+  .discovery-panel:not([hidden]) .detail-view,
+  .discovery-panel:not([hidden]) .panel-footer { padding-left:20px!important; padding-right:20px!important; }
+}

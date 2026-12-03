@@ -71,7 +71,7 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 test("app cache is refreshed for the navigation release", () => {
   assert.match(sw, /cican-dublin-app-v76/);
   assert.match(rootSw, /cican-dublin-root-v36/);
-  assert.match(rootSw, /const isAppAsset=\/\\\.(css\|js)\$\/i\.test\(url\.pathname\)/);
+  assert.ok(rootSw.includes("const isAppAsset=/\\\\.(css|js)$/i.test(url.pathname);"));
   assert.match(rootSw, /if\(isArchiveData\|\|isNavigation\|\|isAppAsset\)/);
 });
 

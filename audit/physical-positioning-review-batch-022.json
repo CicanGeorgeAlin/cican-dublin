@@ -1,0 +1,246 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-022",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five additional NIAH street-furniture registrations selected from the latest official-footprint review queue: three post/milestone records and two historic water/street objects.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "NIAH individual-page coordinate pairs are not labelled with a CRS on the page. Their transformations below assume Irish National Grid EPSG:29902 provisionally. Fingal/South Dublin EIAR ITM pairs are explicitly labelled ITM and transformed from EPSG:2157. The official NIAH download page states that the dataset supplies ITM, Lat/Long and National Grid; verify the downloadable CSV/GIS metadata before any production correction. Distances are WGS84 geodesic comparisons. Building-footprint distances are review-only and not a substitute for object-level GPS."
+  },
+  "records": [
+    {
+      "registration_number": "11323011",
+      "archive_id": "DUB-INF-0148",
+      "catalogue_title": "Lusk — c.1925 Tonge and Taggart cast-iron water pump",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.525674,
+        "longitude": -6.165842
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11323011",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11323011/church-road-lusk-lusk-dublin",
+        "source_detail": "NIAH identifies a freestanding cast-iron 'cow tail' water pump c.1925 on Church Road/Main Street, Lusk. It has a panelled shaft and pedestal, acorn-finial-topped fluted cap, and the Balrothery Rural District Council and Déanta I nÉirinn emblems. It is now disused and street-fronted. Published coordinate pair 321685,254415.",
+        "raw_coordinates": {
+          "easting": 321685,
+          "northing": 254415,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.5258053661,
+          "longitude": -6.1658615267,
+          "distance_to_current_catalogue_point_m": 14.7
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59846,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Main Street, Lusk",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 13.5,
+        "centroid_distance_m_review_only": 170.4,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.5272025351,
+          "longitude": -6.1660359455
+        },
+        "note": "The matched polygon is an unnamed Main Street building footprint. The pump is a freestanding street-fronted object; the polygon centroid is approximately 170 m away and is not an appropriate reference. Current point is approximately 13.5 m from the polygon boundary."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_TRANSFORM_APPROX_14.7M_FROM_CURRENT; FREESTANDING_STREET_FURNITURE; BUILDING_CENTROID_NOT_APPLICABLE",
+      "recommended_action": "Retain current point provisionally. Field-check the acorn finial, panelled pedestal and the Balrothery/Déanta I nÉirinn emblems on Church Road. Record GPS at the pump base and photograph its relationship to the street frontage. Do not use the unrelated Main Street footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11202020",
+      "archive_id": "DUB-STR-0211",
+      "catalogue_title": "Old Lucan Road, Palmerstown — c.1775 monolithic granite milestone",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.356285,
+        "longitude": -6.398323
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11202020",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11202020/old-lucan-road-palmerstown-ba-w-by-co-dublin",
+        "source_detail": "NIAH identifies a monolithic granite milestone c.1775 with initials carved on top and distances inscribed on its north, west and east sides, now largely illegible. A concrete boundary wall abuts its west side. NIAH describes it as prominent street furniture in Quarryvale village. Published coordinate pair 306715,235168.",
+        "raw_coordinates": {
+          "easting": 306715,
+          "northing": 235168,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3561916059,
+          "longitude": -6.3980073089,
+          "distance_to_current_catalogue_point_m": 23.4
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Lucan to City Centre Core Bus Corridor Scheme, EIAR Appendix A16.1–A16.3, page 40",
+        "source_url": "https://lucanscheme.ie/wp-content/uploads/sites/7/2022/10/Appendix-A16.1-A16.3-Architecture.pdf",
+        "source_detail": "The EIAR identifies NIAH 11202020 as CBC0006MS002 and SDCC RPS 074, locating it at the milestone at Deadman's Inn, Old Lucan Road, Palmerstown. It dates it c.1775 and includes a photograph showing a weathered upright granite milestone beside a roadside wall and bollard. This independently corroborates the local setting and physical form but does not publish an exact GPS coordinate."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56127,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Old Lucan Road",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 20,
+        "centroid_distance_m_review_only": 24.5,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3561610773,
+          "longitude": -6.3980181403
+        },
+        "note": "The feature is a granite roadside milestone, not a building. The nearby unnamed footprint centroid is approximately 24.5 m away and has no relevance to the exact stone location."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_TRANSFORM_APPROX_23.4M_FROM_CURRENT; SDCC_RPS_074_AND_EIAR_PHOTOGRAPH_CORROBORATE_DEADMANS_INN_SETTING; MILESTONE_MICROFEATURE",
+      "recommended_action": "Retain current point provisionally. Compare the EIAR photograph with the granite stone at Deadman's Inn/Old Lucan Road and field-record GPS at the base of the milestone. Record its three inscription faces and adjacent boundary wall as attributes, not separate duplicate registrations unless independently catalogued. Do not use footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11308007",
+      "archive_id": "DUB-BLD-2888",
+      "catalogue_title": "Hazardstown — c.1885 Queen Victoria wall-mounted post box",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.593956,
+        "longitude": -6.268428
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11308007",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11308007/hazardstown-co-dublin",
+        "source_detail": "NIAH identifies a wall-mounted cast-iron post box c.1885 with a VR monogram, set into the roughcast-rendered boundary wall of Reynoldstown House. It is recorded as still in use. Published coordinate pair 314673,261815.",
+        "raw_coordinates": {
+          "easting": 314673,
+          "northing": 261815,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.5938366732,
+          "longitude": -6.2688279351,
+          "distance_to_current_catalogue_point_m": 29.6
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Reynoldstown Architectural Conservation Area Built Heritage Statement, Fingal County Council",
+        "source_url": "https://consult.fingal.ie/ga/system/files/materials/22444/26052/Reynoldstown%20ACA%20Buit%20Heritage.pdf",
+        "source_detail": "The Council's ACA statement separately lists NIAH 11308007 and reproduces the description of the VR-monogram wall box set into Reynoldstown House's roughcast boundary wall. It discusses the associated Reynoldstown House and gate lodge as separate structures. This corroborates the correct wall/estate association, not an exact GPS point."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59662,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "No useful address populated",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 24,
+        "centroid_distance_m_review_only": 28.2,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.5938848771,
+          "longitude": -6.26883752397
+        },
+        "note": "The only matched polygon is unnamed and has no useful address. A wall-mounted post box belongs to the boundary wall, not the footprint centroid. The current point is about 29.6 m from the provisional NIAH page-coordinate transform."
+      },
+      "assessment": "NIAH_AND_FINGAL_ACA_CONFIRM_WALL_BOX_IN_REYNOLDSTOWN_BOUNDARY_WALL; PROVISIONAL_PAGE_TRANSFORM_APPROX_29.6M_FROM_CURRENT; WALL_COMPONENT_REQUIRES_FIELD_POSITION",
+      "recommended_action": "Retain current point provisionally. Field-check the VR monogram box and its exact position within the Reynoldstown House boundary wall. Confirm that the current wall fabric and box remain in place and distinguish the post box from the gate lodge and main house. Record GPS at the wall-box centre, not at a building centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11213002",
+      "archive_id": "DUB-BLD-5996",
+      "catalogue_title": "Ballynakelly, Newcastle — c.1960 cast-iron pillar post box",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.296245,
+        "longitude": -6.492537
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11213002",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11213002/ballynakelly-newcastle-dublin",
+        "source_detail": "NIAH identifies a cast-iron pillar post box c.1960 with a P & T mark, located roadside in Ballynakelly, Newcastle. Published coordinate pair 300549,228371.",
+        "raw_coordinates": {
+          "easting": 300549,
+          "northing": 228371,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.296348736,
+          "longitude": -6.4927310101,
+          "distance_to_current_catalogue_point_m": 17.3
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Newcastle Strategic Housing Development EIAR, Appendix 14.B, RPS/NIAH sites in surrounding area",
+        "source_url": "https://www.pleanala.ie/publicaccess/EIAR-NIS/305343/Newcastle%20SHD/EIAR/EIAR/Ch%2014%20Cultural%20Heritage.pdf",
+        "source_detail": "The EIAR independently lists NIAH 11213002 in Ballynakelly, classification Post Box, and gives ITM coordinates E700478,N728397. It describes the c.1960 cast-iron pillar box with P & T mark to roadside and notes its streetscape setting beside the busy filling station. Transforming the explicit ITM pair gives approximately 53.2963337521,-6.4927348202, about 16.5 m from the current archive point; it is within about 2 m of the provisional NIAH page-coordinate transformation."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56521,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Newcastle",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 15.7,
+        "centroid_distance_m_review_only": 25.3,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.296040391,
+          "longitude": -6.4927046211
+        },
+        "note": "The matched polygon is an unnamed building footprint in Newcastle. The post box is roadside street furniture; the footprint centroid is not the correct target. The two independent coordinate representations agree closely with each other, though both are about 16–17 m from the current archive point."
+      },
+      "assessment": "INDEPENDENT_NIAH_PAGE_AND_EIAR_ITM_COORDINATES_AGREE_WITHIN_APPROX_2M; BOTH_APPROX_16_17M_FROM_CURRENT_POINT; ROADSIDЕ_POST_BOX_MICROFEATURE",
+      "recommended_action": "Retain current point pending a controlled source-coordinate review. Verify the official CSV/GIS CRS metadata and compare the EIAR site plan/photograph with the pillar beside the filling station. Field GPS should be recorded at the centre of the post-box base. Do not move the production point solely from the page/EIAR discrepancy.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11344043",
+      "archive_id": "DUB-STR-0143",
+      "catalogue_title": "Dublin Road, Auburn, Malahide — c.1850 cast-iron GPO milestone",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.442008,
+        "longitude": -6.174787
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11344043",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11344043/dublin-road-auburn-malahide-co-dublin",
+        "source_detail": "NIAH identifies a freestanding cast-iron milestone c.1850 with a cut-granite surround, inscribed 'GPO/Dublin/8/Malahide/1'. Published coordinate pair 321318,245055.",
+        "raw_coordinates": {
+          "easting": 321318,
+          "northing": 245055,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.4418353488,
+          "longitude": -6.1750053942,
+          "distance_to_current_catalogue_point_m": 24.1
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Fingal Broadmeadow Way EIAR Appendix E, distribution of architectural heritage types",
+        "source_url": "https://consult.fingal.ie/ga/system/files/materials/12446/Broadmeadow%20Way-Vol%204A-EIAR%20Constraints%20Report%20Appendix%201%20%28May%202019%29.pdf",
+        "source_detail": "Fingal's Appendix E explicitly identifies AHC item 13 as a milestone in Auburn, NIAH 11344043, RPS 447, with ITM East 721241 and ITM North 745080. Transforming the explicit ITM pair gives approximately 53.4418450415,-6.1750325809, about 24.4 m from the current point. The Fingal ITM and provisional NIAH-page transformations are within approximately 2.2 m of each other, strongly corroborating the source location."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60151,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Dublin Road, Malahide",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 22.6,
+        "centroid_distance_m_review_only": 16.7,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.4419932149,
+          "longitude": -6.1750386554
+        },
+        "note": "The matched polygon is an unnamed Dublin Road building footprint. The milestone is freestanding street furniture. Current point is approximately 16.7 m from the polygon centroid and 22.6 m from its boundary; the centroid is not a suitable reference for the milestone."
+      },
+      "assessment": "INDEPENDENT_FINGAL_ITM_AND_NIAH_PAGE_COORDINATES_AGREE_WITHIN_APPROX_2.2M; BOTH_APPROX_24M_FROM_CURRENT_POINT; RPS_447_CONFIRMS_MILESTONE_IDENTITY",
+      "recommended_action": "Retain current point provisionally. The source-derived position is independently corroborated by NIAH and Fingal's explicit ITM coordinate. Field-check the cast-iron marker, cut-granite surround and inscription 'GPO/Dublin/8/Malahide/1'; record GPS at the base of the milestone. Do not snap to the nearby building footprint centroid.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five street-furniture records reviewed. Lusk pump 11323011 has a provisional NIAH page-coordinate offset of about 14.7 m; its nearby building polygon is not a valid reference. Palmerstown milestone 11202020 has a provisional offset of about 23.4 m and is independently located by the BusConnects EIAR at Deadman's Inn with a photograph (SDCC RPS 074). Hazardstown wall box 11308007 is independently described by Fingal's Reynoldstown ACA statement; provisional page transform is about 29.6 m from current. Ballynakelly post box 11213002 has independent NIAH and EIAR coordinates agreeing within about 2 m, both about 16–17 m from current. Malahide milestone 11344043 has NIAH and Fingal ITM coordinates agreeing within about 2.2 m, both about 24 m from current, and Fingal identifies it as RPS 447. No production coordinates or pins changed."
+}

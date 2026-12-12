@@ -1,0 +1,237 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-015",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five boundary-contact NIAH records reviewed against official NIAH individual records and Fingal County Council heritage/planning evidence.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "NIAH individual-page coordinate pairs are provisionally interpreted as Irish Grid EPSG:29902. Fingal Way coordinates are explicitly ITM EPSG:2157. Transforms and distances are approximate and must not be treated as survey-grade GPS. The official NIAH CSV/GIS metadata remains the preferred authority for final CRS confirmation."
+  },
+  "records": [
+    {
+      "registration_number": "11336002",
+      "archive_id": "DUB-STR-0206",
+      "catalogue_title": "Newbridge House — c.1770 vermiculated granite entrance gate piers",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.480422,
+        "longitude": -6.162346
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11336002",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11336002/newbridge-house-newbridge-demesne-donabate-co-dublin",
+        "source_detail": "NIAH identifies original use as demesne walls/gates/railings, dated 1750–1790, and describes vermiculated granite entrance gate piers c.1770 with crown finials and smaller pedestrian piers. Published pair 322049,249367.",
+        "raw_coordinates": {
+          "easting": 322049,
+          "northing": 249367,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.480389394,
+          "longitude": -6.162338456,
+          "distance_to_current_catalogue_point_m": 3.7
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Fingal Way Constraints Study and Broadmeadow Way EIAR Appendix 2",
+        "source_urls": [
+          "https://www.fingal.ie/sites/default/files/2021-04/fcw-constraints-study.pdf",
+          "https://consult.fingal.ie/en/system/files/materials/12446/Broadmeadow%20Way-Vol%204B-EIAR%20%20Route%20Options%20Report%20Appendix%202%20%28May%202019%29%20LR.pdf"
+        ],
+        "source_detail": "Fingal Way table identifies NIAH 11336002 as demesne walls/gates/railings in Newbridge Demesne and gives X 721973, Y 749390. Broadmeadow Way EIAR identifies the gate entrance, NIAH 11336002, and the same feature type, with ITM East 721969, North 749393.",
+        "explicit_itm_coordinates": {
+          "easting": 721973,
+          "northing": 749390,
+          "crs": "EPSG:2157"
+        },
+        "itm_transform": {
+          "latitude": 53.480389242,
+          "longitude": -6.162348995,
+          "distance_to_current_catalogue_point_m": 3.7
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60000,
+        "matched_footprint_name": "Newbridge Demense",
+        "point_polygon_relation": "BOUNDARY",
+        "boundary_distance_m_review_only": 0,
+        "centroid_distance_m_review_only": 1.7,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.4804356661,
+          "longitude": -6.1623570613
+        }
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_BY_NIAH_AND_TWO_FINGAL_SOURCES; CURRENT_POINT_LIES_ON_MATCHED_DEMESNE_FOOTPRINT_BOUNDARY; OBJECT_IS_ENTRANCE_PIERS_NOT_MAIN_HOUSE",
+      "recommended_action": "Retain current point provisionally. Field-check the principal vehicular entrance piers and smaller pedestrian piers at the Hearse Road/Kilcrea Road junction. If the archive's single point is intended to identify the pair of main piers, document that reference convention before any adjustment.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11305009",
+      "archive_id": "DUB-BLD-0223",
+      "catalogue_title": "Balbriggan Martello Tower",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.615936,
+        "longitude": -6.183335
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11305009",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11305009/balbriggan-martello-tower-bath-road-tankardstown-balbriggan-co-dublin",
+        "source_detail": "NIAH identifies a Martello tower c.1805, circular in plan with tapered profile, coursed limestone walls and surviving corbelled platform brackets. Published pair 320265,264414.",
+        "raw_coordinates": {
+          "easting": 320265,
+          "northing": 264414,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.615924296,
+          "longitude": -6.183415506,
+          "distance_to_current_catalogue_point_m": 5.5
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59597,
+        "matched_footprint_name": "Balbriggan Martello Tower",
+        "point_polygon_relation": "BOUNDARY",
+        "boundary_distance_m_review_only": 0.6,
+        "centroid_distance_m_review_only": 15.5,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.6158047623,
+          "longitude": -6.1834122727
+        }
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED; NIAH_TRANSFORM_WITHIN_APPROX_5.5M; CURRENT_POINT_0.6M_FROM_FOOTPRINT_BOUNDARY",
+      "recommended_action": "Retain current point. Do not snap to polygon centroid. Field-check the circular tower base and determine whether the reference should be the centre of the tower footprint or the public access/door threshold.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201055",
+      "archive_id": "DUB-BLD-0249",
+      "catalogue_title": "Lucan Family Centre",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.357869,
+        "longitude": -6.449163
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201055",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201055/lucan-family-centre-2-hanbury-lane-lucan-and-pettycanon-lucan-co-dublin",
+        "source_detail": "NIAH identifies the original use as a house, now a community centre, dated c.1905–1915. It describes a terraced three-bay single-storey red-brick former house at 2 Hanbury Lane. Published pair 303305,235278.",
+        "raw_coordinates": {
+          "easting": 303305,
+          "northing": 235278,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.357856041,
+          "longitude": -6.449164583,
+          "distance_to_current_catalogue_point_m": 1.4
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56096,
+        "matched_footprint_name": "Lucan Family Centre",
+        "matched_footprint_address": "2 Hanbury Lane, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "boundary_distance_m_review_only": 2.5,
+        "centroid_distance_m_review_only": 13.5,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3579890159,
+          "longitude": -6.4491976255
+        }
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_BY_NIAH_PAGE_TRANSFORM_AND_NAMED_MATCHED_FOOTPRINT; POINT_IS_ON_OR_WITHIN_APPROX_2.5M_OF_BOUNDARY",
+      "recommended_action": "Retain current point. Field-check the historic building frontage and main entrance; do not move the point to the footprint centroid because the existing point is already corroborated to approximately 1.4 m by the provisional NIAH transform.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201011",
+      "archive_id": "DUB-BLD-0276",
+      "catalogue_title": "2 Cooldrinagh Lane",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.36048,
+        "longitude": -6.482111
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201011",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201011/2-cooldrinagh-lane-cooldrinagh-co-dublin",
+        "source_detail": "NIAH identifies a terraced three-bay two-storey house c.1830 at 2 Cooldrinagh Lane, with surviving timber sash windows, cast-iron arched entrance hood and street railings. Published pair 301106,235524.",
+        "raw_coordinates": {
+          "easting": 301106,
+          "northing": 235524,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.360490161,
+          "longitude": -6.482100712,
+          "distance_to_current_catalogue_point_m": 1.3
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56016,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "2 Cooldrinagh Lane",
+        "point_polygon_relation": "BOUNDARY",
+        "boundary_distance_m_review_only": 2.2,
+        "centroid_distance_m_review_only": 2.4,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3605011814,
+          "longitude": -6.4821131121
+        }
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_BY_NIAH_PAGE_TRANSFORM_AND_ADDRESS_MATCHED_FOOTPRINT; EXACT_FACADE_REFERENCE_REMAINS_FIELD_CHECK",
+      "recommended_action": "Retain current point. On field visit, record the house frontage, entrance hood and original railings as distinct visual details if the archive's object model supports component references. Do not treat the polygon centroid as a doorway coordinate.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201031",
+      "archive_id": "DUB-BLD-0337",
+      "catalogue_title": "Lucan Road / Adamstown Road — house (NIAH 11201031)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.356305,
+        "longitude": -6.44974
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201031",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201031/lucan-road-adamstown-road-lucan-and-pettycanon-lucan-dublin",
+        "source_detail": "NIAH identifies a detached two-bay single-storey-with-attic house c.1860, coursed limestone walls and projecting gabled entrance porch. Published pair 303271,235104.",
+        "raw_coordinates": {
+          "easting": 303271,
+          "northing": 235104,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.356299863,
+          "longitude": -6.449731776,
+          "distance_to_current_catalogue_point_m": 0.8
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56144,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Lucan Road, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "boundary_distance_m_review_only": 3.1,
+        "centroid_distance_m_review_only": 3.7,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3562718618,
+          "longitude": -6.4497431757
+        }
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED; NIAH_PAGE_TRANSFORM_WITHIN_APPROX_0.8M; MATCHED_FOOTPRINT_CENTROID_WITHIN_APPROX_3.7M",
+      "recommended_action": "Retain current point. Field-check the projecting gabled entrance porch and the building's relationship to the Lucan Road/Adamstown Road junction. The NIAH coordinate is already an exceptionally close corroboration; no automatic snapping is justified.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five boundary-contact records have strong cross-layer positional corroboration. The Newbridge gate piers are independently located by NIAH and two Fingal authority sources. The other four records have NIAH page-coordinate transformations within approximately 0.8–5.5 m of their current archive points. All five points remain provisional pending field GPS. No production coordinates or pins changed."
+}

@@ -1,0 +1,228 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-018",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five further Lucan/Quarryvale NIAH records reviewed against official NIAH individual records, the Lucan to City Centre Core Bus Corridor EIAR, and the completed official-footprint audit.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "NIAH individual-page coordinate pairs are provisionally interpreted as Irish Grid EPSG:29902 because the pages do not state a CRS. Transforms use easting/northing axis order and WGS84 geodesic distance. NIAH's official download page states that location data is supplied in ITM, Lat/Long and National Grid; the downloadable CSV/GIS metadata is the final CRS authority. For the post box, the EIAR provides a named locality and field photograph but no exact coordinate in the retrieved passage. Footprint centroids are review aids only."
+  },
+  "records": [
+    {
+      "registration_number": "11201104",
+      "archive_id": "DUB-BLD-0393",
+      "catalogue_title": "NIAH 11201104 — house — Lucan",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.360307,
+        "longitude": -6.448065
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201104",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201104/11-weirview-laraghcon-lucan-co-dublin",
+        "source_detail": "NIAH identifies an end-of-terrace two-bay two-storey house c.1890, with roughcast render, raised red-brick surrounds and quoins, timber sash windows, a plain timber door with overlight and a later projecting open-brick porch. The appraisal describes it as part of a group of twenty terraced houses overlooking the River Liffey, weir and sluice. NIAH notes it has been amalgamated with the neighbour to the left.",
+        "raw_coordinates": {
+          "easting": 303372,
+          "northing": 235554,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.360321902,
+          "longitude": -6.44806859,
+          "distance_to_current_catalogue_point_m": 1.7
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 55992,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "11 Weirview, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 2,
+        "centroid_distance_m_review_only": 1.6,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.360296535,
+          "longitude": -6.448082507
+        },
+        "note": "The NIAH page transform, current point and address-matched footprint centroid are all within approximately 2 m. The fact that the property has been amalgamated with its neighbour is an identity/component warning, not a reason to merge its archive record with the adjoining registration."
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_BY_NIAH_PAGE_TRANSFORM_AND_ADDRESS_MATCHED_FOOTPRINT; ADJOINING_HOUSE_AMALGAMATION_REQUIRES_RECORD_SEPARATION",
+      "recommended_action": "Retain current point. Field-check No.11's frontage and projecting porch; record the visible boundary between the registered house and its neighbour. Preserve NIAH 11201104 as a distinct registration and do not collapse it into the adjoining house.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201141",
+      "archive_id": "DUB-LND-0015",
+      "catalogue_title": "Lucan House — principal demesne entrance (NIAH 11201141)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.358047,
+        "longitude": -6.450154
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201141",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201141/lucan-house-demesne-main-street-lucan-demesne-lucan-co-dublin",
+        "source_detail": "NIAH identifies the principal entrance to Lucan Demesne, c.1775, with a pair of channelled granite ashlar gate piers with Coade-stone roundels to the capstones and a replacement sliding gate. The entrance is set within a rubble-stone boundary wall stretching from Vesey Bridge to the former Lucan Parish School; the page also describes a pedestrian cast-iron gate with granite lintel at the eastern extreme.",
+        "raw_coordinates": {
+          "easting": 303297,
+          "northing": 235371,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.358692898,
+          "longitude": -6.449254352,
+          "distance_to_current_catalogue_point_m": 93.6
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56023,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Lucan House Demesne, Main Street, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0,
+        "centroid_distance_m_review_only": 93.9,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.358704506,
+          "longitude": -6.449266599
+        },
+        "note": "The NIAH transformed page point is only about 0.5 m from the matched footprint centroid, but both are about 94 m from the current archive point. The current point touches the same large/linear footprint boundary. The NIAH asset includes a long wall and multiple gateways, so this is a reference-component conflict rather than proof that one point should simply replace the other."
+      },
+      "assessment": "HIGH_PRIORITY_REFERENCE_POINT_CONFLICT; NIAH_PAGE_POINT_AND_FOOTPRINT_CENTROID_AGREE; CURRENT_POINT_APPROX_93.6M_AWAY; FEATURE_IS_A_LONG_WALL_AND_MULTI_GATE_ENTRANCE",
+      "recommended_action": "Do not move the point automatically. Field-check the principal granite gate piers and sliding gate, the pedestrian gateway at the eastern extreme, the famine hole and the full wall run toward Vesey Bridge. Decide whether the archive object is the principal entrance, a specific gate, or the whole boundary-wall ensemble. If the record is intended to represent the entrance, a controlled point review is warranted after exact feature identity and CRS are confirmed.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201147",
+      "archive_id": "DUB-LND-0017",
+      "catalogue_title": "Lucan House — former orchard boundary wall (NIAH 11201147)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.355236,
+        "longitude": -6.457605
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201147",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201147/lucan-house-lucan-demesne-lucan-co-dublin",
+        "source_detail": "NIAH identifies a coursed and uncoursed limestone-rubble boundary wall c.1785, containing numerous blocked former openings. A low-level segmental arch with a quarry-faced keystone marks the site of a tunnel to the former orchard south of Leixlip Road. The appraisal describes the wall as an imposing constituent of Lucan Demesne and the approach to Lucan village.",
+        "raw_coordinates": {
+          "easting": 302750,
+          "northing": 234974,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.355233623,
+          "longitude": -6.457595625,
+          "distance_to_current_catalogue_point_m": 0.7
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56149,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Lucan House Demesne, Leixlip Road, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.1,
+        "centroid_distance_m_review_only": 40.4,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.355522366,
+          "longitude": -6.457229574
+        },
+        "note": "The NIAH transform agrees with the current point to about 0.7 m. The centroid is approximately 40 m away, illustrating why centroid snapping would be inappropriate for a long boundary wall."
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_BY_NIAH_PAGE_TRANSFORM; LINEAR_WALL_CENTROID_IS_NOT_A_VALID_REFERENCE_POINT",
+      "recommended_action": "Retain current point. Field-check the low-level segmental arch and quarry-faced keystone marking the former tunnel, as well as the wall alignment. If the archive aims to capture the tunnel opening as a micro-feature, document that exact feature separately from the full wall registration.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11202025",
+      "archive_id": "DUB-LND-0023",
+      "catalogue_title": "Avondale — wrought-iron entrance gates and screen walls (NIAH 11202025)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.356231,
+        "longitude": -6.39349
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11202025",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11202025/avondale-old-lucan-road-quarryvale-dublin",
+        "source_detail": "NIAH identifies a set of wrought-iron entrance gates c.1910 with flanking rendered ruled-and-lined screen walls, four piers, granite coping and pier caps surmounted by white-painted urns. The appraisal says the ensemble provides context for the associated gate lodge and recalls the former estate.",
+        "raw_coordinates": {
+          "easting": 307013,
+          "northing": 235175,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.356194318,
+          "longitude": -6.393531271,
+          "distance_to_current_catalogue_point_m": 4.9
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56124,
+        "matched_footprint_name": "Avondale",
+        "matched_footprint_address": "Old Lucan Road, Quarryvale",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.2,
+        "centroid_distance_m_review_only": 22.1,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.356424716,
+          "longitude": -6.393563321
+        },
+        "note": "The current point is about 0.2 m from the matched Avondale footprint boundary and the provisional NIAH transform is about 4.9 m away. The record is a gate-and-screen-wall ensemble; its centroid is not the gate threshold."
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED_AT_ENTRANCE_ENSEMBLE_LEVEL; NIAH_TRANSFORM_APPROX_4.9M_FROM_CURRENT_POINT; FEATURE_SPECIFIC_GATE_REFERENCE_REQUIRED",
+      "recommended_action": "Retain current point. Field-check the wrought-iron gates, four piers, urn finials and flanking screen walls. Record the central gate threshold separately if the archive wants a navigable entrance point; keep the associated gate lodge as its own NIAH registration.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11202027",
+      "archive_id": "DUB-STR-0212",
+      "catalogue_title": "NIAH 11202027 — post box — Quarryvale",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.35677,
+        "longitude": -6.389868
+      },
+      "official_niah_evidence": {
+        "source": "NIAH Survey listing and Lucan to City Centre Core Bus Corridor EIAR, Appendix A16.1–A16.3",
+        "source_urls": [
+          "https://www.buildingsofireland.ie/buildings-search/?county=&date_from=&date_to=&group=&location_type=building&query=lucan&search_page=10&type=",
+          "https://lucanscheme.ie/wp-content/uploads/sites/7/2022/10/Appendix-A16.1-A16.3-Architecture.pdf"
+        ],
+        "source_detail": "NIAH identifies a cast-iron pillar post box c.1960 on Old Lucan Road, Quarryvale. The 2022 Lucan to City Centre Core Bus Corridor EIAR identifies NIAH 11202027 at Brooklawn, Old Lucan Road, Dublin 20, with additional identifier CBC0006PB001, and includes a field photograph showing a freestanding green pillar box beside a roadside paved area and stone wall. The retrieved EIAR table does not supply a precise coordinate.",
+        "raw_coordinates": null,
+        "provisional_transform": null
+      },
+      "independent_authority_evidence": {
+        "source": "Lucan to City Centre Core Bus Corridor EIAR, Chapter 16 and Appendix A16.1–A16.3",
+        "source_urls": [
+          "https://lucanscheme.ie/wp-content/uploads/sites/7/2022/10/Chapter-16-Architectural-Heritage-1.pdf",
+          "https://lucanscheme.ie/wp-content/uploads/sites/7/2022/10/Appendix-A16.1-A16.3-Architecture.pdf"
+        ],
+        "source_detail": "The EIAR's post-box inventory lists the registration, additional identifier CBC0006PB001, Brooklawn/Old Lucan Road locality, c.1960 date and cast-iron pillar form. Its appendix photograph provides a visual field reference, but not a georeferenced point."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56103,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Old Lucan Road, Quarryvale",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 3.4,
+        "centroid_distance_m_review_only": 30,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.357039622,
+          "longitude": -6.389867474
+        },
+        "note": "A building footprint is not an appropriate primary test for a freestanding pillar post box. The audit point is close to the polygon boundary, while the centroid is 30 m away. The EIAR photograph/locality is stronger asset-specific evidence than the unrelated polygon centroid."
+      },
+      "assessment": "POST_BOX_IDENTITY_AND_BROOKLAWN_LOCALITY_CORROBORATED_BY_EIAR; EXACT_PILLAR_BASE_COORDINATE_NOT_PUBLISHED_IN_RETRIEVED_SOURCE; BUILDING_FOOTPRINT_TEST_NOT_APPLICABLE",
+      "recommended_action": "Retain current point provisionally. Use the EIAR field photograph to identify the actual box at Brooklawn, Old Lucan Road. Field-check the pillar base and capture GPS at the plinth/base, not at a nearby building centroid. Confirm the current box has not been moved or replaced since the EIAR survey.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five additional Lucan/Quarryvale registrations reviewed. 11201104, 11201147 and 11202025 have NIAH page coordinate transforms within approximately 1.7 m, 0.7 m and 4.9 m of current points respectively. 11201141 has a high-priority 93.6 m discrepancy between the current archive point and NIAH page coordinate/footprint centroid; the feature is a long wall with multiple gateways, so component identity must be resolved. 11202027 has strong EIAR locality and photographic corroboration but no precise published coordinate in the retrieved source. No production coordinates or pins changed."
+}

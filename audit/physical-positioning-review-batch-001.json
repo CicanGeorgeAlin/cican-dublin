@@ -1,0 +1,109 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-001",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Four highest-priority outside-footprint records independently checked against local-authority or archaeological evidence.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified": false,
+    "coordinate_promotions": false,
+    "rule": "Independent source corroboration is not founder field GPS verification. Keep original provenance and record conflicts; do not silently replace coordinates."
+  },
+  "records": [
+    {
+      "registration_number": "11304008",
+      "archive_title": "Catholic Church of the Assumption, Balscaddan",
+      "current_catalogue_point_wgs84": {"latitude": 53.618573, "longitude": -6.23129},
+      "independent_evidence": {
+        "source": "Fingal Historic Graveyards Project, Volume 2, FHG 14 — St Mary's, Balscadden",
+        "source_url": "https://www.fingal.ie/sites/default/files/2019-03/Fingal%20Historic%20Graveyards%20Project%20Volume%202.pdf",
+        "source_detail": "The local-authority survey identifies NIAH 11304008 as the church and records X 317099, Y 264607 for St Mary's, Balscadden. The coordinate reference system is not stated in the extracted record.",
+        "raw_coordinates": {"x": 317099, "y": 264607, "crs": "UNSPECIFIED"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.618374, "longitude": -6.231159, "distance_to_catalogue_point_m": 23.8}
+      },
+      "conflicting_evidence": {
+        "niah_record_url": "https://www.buildingsofireland.ie/buildings-search/building/11304008/catholic-church-of-the-assumption-common-2nd-division-balscaddan-dublin",
+        "niah_page_coordinates": "315167, 255281",
+        "footprint_centroid_wgs84": {"latitude": 53.53506360706137, "longitude": -6.263782358378684},
+        "distance_catalogue_to_footprint_centroid_m": 9530.8,
+        "note": "The NIAH page coordinate and matched footprint centroid are close to one another but materially separated from the Fingal graveyard survey coordinate and the archive point."
+      },
+      "assessment": "CURRENT_POINT_INDEPENDENTLY_CORROBORATED_PROVISIONALLY",
+      "recommended_action": "Retain the current catalogue point provisionally. Confirm the local survey coordinate reference system and inspect the church/yard against larger-scale mapping before any promotion. Flag the NIAH page/footprint position as a source conflict.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11324016",
+      "archive_title": "Chapel Green Windmill / Millbank, Rush",
+      "current_catalogue_point_wgs84": {"latitude": 53.521382, "longitude": -6.10455},
+      "independent_evidence": {
+        "source": "Excavations.ie, 2023:821 — Millbank, Rush, archaeological monitoring",
+        "source_url": "https://excavations.ie/report/2023/Dublin/0035129/",
+        "source_detail": "The archaeological report explicitly identifies Millbank, Rush as NIAH 11324016 and publishes ITM E 725687, N 754052 and latitude/longitude 53.521389, -6.104559.",
+        "raw_coordinates": {"easting": 725687, "northing": 754052, "crs": "EPSG:2157"},
+        "published_wgs84": {"latitude": 53.521389, "longitude": -6.104559},
+        "distance_to_catalogue_point_m": 1.0
+      },
+      "conflicting_evidence": {
+        "niah_record_url": "https://www.buildingsofireland.ie/buildings-search/building/11324016/chapel-green-rush-rush",
+        "niah_page_coordinates": "323084, 250874",
+        "footprint_centroid_wgs84": {"latitude": 53.493712509641966, "longitude": -6.146174343257159},
+        "distance_catalogue_to_footprint_centroid_m": 4130.6,
+        "note": "The NIAH page coordinate and matched footprint centroid agree with one another but conflict with the archaeological monitoring report, which explicitly identifies the same NIAH registration and publishes ITM coordinates."
+      },
+      "assessment": "CURRENT_POINT_STRONGLY_CORROBORATED_BY_ARCHAEOLOGICAL_REPORT",
+      "recommended_action": "Retain the current catalogue point provisionally. Flag the footprint polygon and NIAH page coordinate for source investigation; do not move the pin to the footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11324023",
+      "archive_title": "Rush Martello Tower",
+      "current_catalogue_point_wgs84": {"latitude": 53.521023, "longitude": -6.076372},
+      "independent_evidence": {
+        "source": "Fingal Way Constraints Study, Appendix B — cultural heritage / Martello tower inventory",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-04/fcw-constraints-study.pdf",
+        "source_detail": "The study lists DU008-015 at ITM E 727556, N 754062 as a Martello tower, North No. 8 Rush. The transformed position is within 1.2 m of the current archive point.",
+        "raw_coordinates": {"easting": 727556, "northing": 754062, "crs": "EPSG:2157"},
+        "published_wgs84": {"latitude": 53.521029, "longitude": -6.076387},
+        "distance_to_catalogue_point_m": 1.2
+      },
+      "additional_authority_warning": {
+        "source": "Fingal Cultural Heritage Risk Assessment Report",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail": "The report explicitly identifies NIAH 11324023, Rush Martello Tower, as being at a wrong location in the NIAH point dataset."
+      },
+      "conflicting_evidence": {
+        "niah_record_url": "https://www.buildingsofireland.ie/buildings-search/building/11324023/rush-martello-tower-tower-street-rush-rush-dublin",
+        "niah_page_coordinates": "325763, 254030",
+        "footprint_centroid_wgs84": {"latitude": 53.52116152434261, "longitude": -6.104539731140733},
+        "distance_catalogue_to_footprint_centroid_m": 1862.2,
+        "note": "The NIAH page and matched footprint point are displaced from the Fingal Way Martello-tower location. The same Fingal study separately lists the nearby windmill at Chapel Green, so registration/feature association must be reviewed carefully."
+      },
+      "assessment": "CURRENT_POINT_CORROBORATED_BY_FINGAL_ITM_SURVEY; OFFICIAL_NIAH_POINT_REPORTED_WRONG",
+      "recommended_action": "Retain the current catalogue point provisionally as the best-supported tower location. Preserve the Fingal authority warning and escalate the NIAH registration/footprint association for formal source review. Do not treat this as field GPS verification.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11336009",
+      "archive_title": "Seafield House — demesne walls, gates and railings",
+      "current_catalogue_point_wgs84": {"latitude": 53.47239, "longitude": -6.182712},
+      "independent_evidence": {
+        "source": "Donabate–Portrane Heritage Audit Report, Appendix 2 — NIAH sites",
+        "source_url": "https://www.fingal.ie/sites/default/files/2023-03/Donabate%20Portrane%20Heritage%20Audit%20Report%20FINAL%2019.09.2022.pdf",
+        "source_detail": "Fingal's heritage audit lists Demesne walls/gates/railings, Ballymadrough, Donabate, NIAH 11336009, coordinates 315587, 245904. The coordinate reference system is not stated in the table.",
+        "raw_coordinates": {"x": 315587, "y": 245904, "crs": "UNSPECIFIED"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.450746, "longitude": -6.260896, "distance_to_catalogue_point_m": 5708.0}
+      },
+      "footprint_evidence": {
+        "footprint_centroid_wgs84": {"latitude": 53.45088798243246, "longitude": -6.26091527680298},
+        "distance_to_provisional_heritage_audit_transform_m": 15.8,
+        "distance_catalogue_to_footprint_centroid_m": 5702.6
+      },
+      "assessment": "HIGH_PRIORITY_SOURCE_CONFLICT; LOCAL_AUTHORITY_AUDIT_AND_FOOTPRINT_ALIGN_PROVISIONALLY",
+      "recommended_action": "Do not change the production pin yet. Confirm the heritage audit coordinate reference system and compare the exact demesne-wall feature against larger-scale mapping and imagery. If the CRS and feature identity are confirmed, prepare a reviewed correction proposal.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "The outside-footprint queue contains genuine source conflicts in both directions. Some current archive points are independently corroborated despite being outside the footprint polygon; another record has local-authority and footprint evidence aligned against the current point. Therefore, outside-footprint status is a review trigger, never an automatic correction instruction."
+}

@@ -1,0 +1,145 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-002",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Seven additional high-priority records assessed for independent evidence and whether building-footprint comparison is appropriate.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "Do not interpret a building-footprint mismatch as a location error for bridges, milestones, walls, linear features or complex sites. Independent published survey coordinates are corroboration, not founder GPS verification."
+  },
+  "records": [
+    {
+      "registration_number": "11335016",
+      "archive_title": "38–40 North Street, Swords",
+      "asset_form": "House",
+      "current_catalogue_point_wgs84": {"latitude": 53.461085, "longitude": -6.218444},
+      "independent_evidence": {
+        "source": "Fingal County Council — Carnegie Library, Swords Archaeological, Architectural and Cultural Heritage Impact Assessment, March 2021",
+        "source_url": "https://consult.fingal.ie/ga/system/files/materials/20752/Carnegie%20Library%20Swords_Archaeological%20Impact%20Assessment.pdf",
+        "source_detail": "The assessment identifies NIAH 11335016 as the 38–40 North Street house and publishes ITM E 718303, N 747147. The coordinate transforms to within approximately 1.4 m of the current archive point.",
+        "coordinates": {"easting": 718303, "northing": 747147, "crs": "EPSG:2157"},
+        "distance_to_catalogue_point_m": 1.4
+      },
+      "footprint_evidence": {
+        "matched_footprint_count": 2,
+        "nearest_footprint_centroid_distance_m": 602.1,
+        "note": "The matched footprint layer contains two polygons for this registration. The closest centroid is still about 602 m from the source point; the second is farther away. The independent ITM assessment supports the current source point."
+      },
+      "assessment": "CURRENT_POINT_STRONGLY_CORROBORATED_BY_FINGAL_ITM",
+      "recommended_action": "Retain the current point provisionally. Review the two footprint matches and their registration associations; do not move the pin to either centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11359042",
+      "archive_title": "Ireland's Eye Martello Tower",
+      "asset_form": "Martello tower",
+      "current_catalogue_point_wgs84": {"latitude": 53.408239, "longitude": -6.069606},
+      "independent_evidence": {
+        "source": "Fingal County Council — Cultural Heritage Study of Ireland's Eye, January 2017",
+        "source_url": "https://www.fingal.ie/sites/default/files/2020-06/cultural-heritage-study-irelands-eye.pdf",
+        "source_detail": "The report identifies NIAH 11359042 as the island's Martello Tower. Its Table 2 gives the tower's ITM coordinate as E 728345, N 741526. The report's methodology states that a GPS device was used to record the location of each feature encountered during its field survey.",
+        "coordinates": {"easting": 728345, "northing": 741526, "crs": "EPSG:2157"},
+        "distance_to_catalogue_point_m": 0.6
+      },
+      "footprint_evidence": {
+        "nearest_footprint_centroid_distance_m": 569.2,
+        "note": "The source point aligns with the Fingal field-survey coordinate, while the matched building-footprint centroid is over half a kilometre away."
+      },
+      "assessment": "CURRENT_POINT_STRONGLY_CORROBORATED_BY_FINGAL_FIELD_SURVEY",
+      "recommended_action": "Retain the current point provisionally. Preserve the Fingal GPS survey as independent evidence and investigate why the footprint polygon is displaced.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11358058",
+      "archive_title": "Howth Castle",
+      "asset_form": "Castle / fortified house",
+      "current_catalogue_point_wgs84": {"latitude": 53.386269, "longitude": -6.079179},
+      "independent_evidence": {
+        "source": "Fingal County Council — Fingal Cultural Heritage & Climate Change Risk Assessment, Appendix D",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail": "The report explicitly lists NIAH 11358058 among examples where the same asset is present at two different locations. It also says the Howth Castle area required manual review across multiple NIAH, RPS, SMR and landscape designations to determine assumed asset matches."
+      },
+      "footprint_evidence": {
+        "nearest_footprint_centroid_distance_m": 931.8,
+        "note": "The matched footprint and current catalogue point are about 932 m apart, but the local-authority report confirms a duplicate-location problem for this NIAH registration. Neither point can be selected as the correct physical target without identifying the exact registered component."
+      },
+      "assessment": "DUPLICATE_LOCATION_AND_ASSET_IDENTITY_CONFLICT",
+      "recommended_action": "Do not correct either point yet. Reconcile the exact NIAH description and component within the Howth Castle complex, compare the local-authority GIS/designation records and historic mapping, and retain both candidate locations in the review record until resolved.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11343021",
+      "archive_title": "Saint Finian's Roman Catholic Church, Swords",
+      "asset_form": "Church",
+      "current_catalogue_point_wgs84": {"latitude": 53.453216, "longitude": -6.240855},
+      "independent_evidence": {
+        "source": "Fingal County Council — Cultural Heritage Risk Assessment, Heritage Risk Register",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail": "The risk register independently identifies NIAH 11343021 as Saint Finian's Roman Catholic Church. The cited register entry does not publish an exact coordinate, so it confirms identity but does not independently verify the point."
+      },
+      "footprint_evidence": {
+        "nearest_footprint_centroid_distance_m": 690.0
+      },
+      "assessment": "IDENTITY_CORROBORATED_POSITION_UNRESOLVED",
+      "recommended_action": "Keep the current point unchanged pending a coordinate-bearing planning, conservation or survey source. Compare the church footprint, address and site entrance before proposing any correction.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11209089",
+      "archive_title": "Gunpowder Mills, Corkagh Park",
+      "asset_form": "Industrial heritage complex",
+      "current_catalogue_point_wgs84": {"latitude": 53.306112, "longitude": -6.421148},
+      "independent_evidence": {
+        "source": "South Dublin County Council — Corkagh Park EIA Screening Report, December 2021",
+        "source_url": "https://consult.sdublincoco.ie/en/system/files/materials/7409/Corkagh%20Park%20EIA%20Screening%20Report.pdf",
+        "source_detail": "The report lists Gunpowder Mills (NIAH 11209089) among the heritage structures within Corkagh Park. The cited text establishes the park/site association but does not give a precise coordinate for the individual mill feature."
+      },
+      "footprint_evidence": {
+        "matched_footprint_count": 2,
+        "nearest_footprint_centroid_distance_m": 627.4,
+        "note": "Two matched polygons may represent components of the industrial complex. A single centroid is not an adequate reference for a multi-structure historic site."
+      },
+      "assessment": "COMPLEX_SITE_POSITION_REQUIRES_COMPONENT_MAPPING",
+      "recommended_action": "Do not move the site point to either footprint centroid. Map the full gunpowder-mill complex and its component structures from the local-authority EIA, historic mapping and site-specific archaeological evidence.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11335020",
+      "archive_title": "Murray's Bridge, Balheary",
+      "asset_form": "Bridge",
+      "current_catalogue_point_wgs84": {"latitude": 53.484294, "longitude": -6.242232},
+      "independent_evidence": {
+        "source": "No coordinate-bearing independent source confirmed in this review batch.",
+        "source_detail": "The registered asset is a bridge. A building-footprint polygon is not an appropriate primary geometry for a bridge unless the bridge deck/structure is explicitly represented in the source layer."
+      },
+      "footprint_evidence": {
+        "nearest_footprint_centroid_distance_m": 3026.5,
+        "note": "The large distance is not evidence of a wrong bridge coordinate because the comparison source is a building-footprint layer."
+      },
+      "assessment": "NON_BUILDING_FEATURE_FOOTPRINT_COMPARISON_NOT_APPLICABLE",
+      "recommended_action": "Remove this record from building-footprint error prioritisation. Verify the bridge using road/river crossing geometry, historic OS mapping, local-authority bridge records and field photographs.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11358047",
+      "archive_title": "Sutton milestone, Dublin Road, Burrow",
+      "asset_form": "Milestone / micro-feature",
+      "current_catalogue_point_wgs84": {"latitude": 53.389094, "longitude": -6.114544},
+      "independent_evidence": {
+        "source": "No coordinate-bearing independent source confirmed in this review batch.",
+        "source_detail": "A milestone is a small roadside feature, not a building. The exact stone position must be established from roadside mapping, imagery or field GPS."
+      },
+      "footprint_evidence": {
+        "nearest_footprint_centroid_distance_m": 578.0,
+        "note": "The distance to a building-footprint centroid is not a valid test of the milestone's position."
+      },
+      "assessment": "MICRO_FEATURE_FOOTPRINT_COMPARISON_NOT_APPLICABLE",
+      "recommended_action": "Remove this record from building-footprint error prioritisation. Verify the actual milestone against road alignment, historic mapping, safe public vantage and field GPS.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "The building-footprint audit must be asset-form aware. The source point for 11335016 and 11359042 is independently corroborated to within about 1 m by Fingal coordinates; 11358058 has an official duplicate-location warning; 11335020 and 11358047 should not be judged against building footprints; 11209089 is a complex site; and 11343021 remains a building-level discrepancy needing a coordinate-bearing source."
+}

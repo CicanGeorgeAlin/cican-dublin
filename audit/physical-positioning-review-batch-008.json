@@ -1,0 +1,125 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-008",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five further holy-well, harbour, post-box, former post-office and folly records reviewed using Fingal technical assessments and official NIAH records.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "Keep linear and compound assets distinct from single-point features. Confirm the physical target represented by each published coordinate before any change."
+  },
+  "records": [
+    {
+      "registration_number": "11360003",
+      "archive_title": "Saint Catherine's Holy Wells, Leixlip",
+      "asset_form": "Pair of historic holy wells",
+      "current_catalogue_point_wgs84": {"latitude": 53.366925, "longitude": -6.473045},
+      "independent_evidence": {
+        "source": "NIAH individual record 11360003",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11360003/saint-catherines-holy-wells-st-catherines-park-leixlip-dublin",
+        "source_detail": "The NIAH record identifies two pre-1700 holy wells comprising rubble-stone arched openings with collapsed headstones and publishes coordinates 301688, 236200. Provisional EPSG:29903 transformation gives 53.366450, -6.473145, about 53.2 m from the current archive point.",
+        "raw_coordinates": {"easting": 301688, "northing": 236200, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.366450, "longitude": -6.473145, "distance_to_catalogue_point_m": 53.2}
+      },
+      "additional_coordinate_reference": {
+        "source": "Wikidata item Q33123171, coordinate stated to be sourced from the NIAH database",
+        "source_url": "https://www.wikidata.org/wiki/Q33123171",
+        "published_wgs84": {"latitude": 53.366439, "longitude": -6.473150},
+        "note": "This reproduces the NIAH-derived location and is not an independent field survey."
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 54.7,
+        "nearest_footprint_boundary_distance_m_review_only": 50.7,
+        "note": "A pair of wells is a micro-feature/archaeological feature, not a building. Building-footprint distances are not a valid positional test."
+      },
+      "assessment": "NIAH_PAGE_AND_NIAH_DERIVED_WIKIDATA_COORDINATE_AGREE; CURRENT_POINT_DIFFERS_BY_APPROX_53M; TWO_WELL_REFERENCE_UNDEFINED",
+      "recommended_action": "Keep the current point provisional. Confirm whether the archive point should represent the pair midpoint or one specific arched opening. Inspect the wells and associated headstones on current imagery and historic mapping, then record each surviving feature separately with field GPS if appropriate.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11359041",
+      "archive_title": "Howth Harbour — East and West Piers",
+      "asset_form": "Historic harbour complex with two piers, sea walls and associated structures",
+      "current_catalogue_point_wgs84": {"latitude": 53.393164, "longitude": -6.067595},
+      "independent_evidence": {
+        "source": "Howth Harbour Fishery Centre, Underwater Archaeological Impact Assessment",
+        "source_url": "https://www.pleanala.ie/publicaccess/EIAR-NIS/314487/314487%20-%20eiar%20underwater%20archaeological%20impact%20assessment.pdf",
+        "source_detail": "The assessment lists NIAH 11359041 as Howth Harbour at ITM 728763E, 739669N. It separately associates the NIAH registration with RPS 595a East Pier and RPS 595b West Pier. The coordinate transforms to 53.391462, -6.064087, approximately 299.9 m from the current archive point.",
+        "raw_coordinates": {"easting": 728763, "northing": 739669, "crs": "EPSG:2157"},
+        "published_itm_transform": {"latitude": 53.391462, "longitude": -6.064087, "distance_to_catalogue_point_m": 299.9}
+      },
+      "official_record_comparison": {
+        "source": "NIAH individual record 11359041",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11359041/howth-harbour-fingal",
+        "raw_coordinates": {"easting": 328841, "northing": 239645, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"latitude": 53.391472, "longitude": -6.064068},
+        "note": "The NIAH page coordinate transforms to almost exactly the same location as the assessment's ITM coordinate. The two publications may derive from the same NIAH location and should not be treated as independent field fixes."
+      },
+      "assessment": "NIAH_AND_EIAR_COORDINATES_ALIGN; CURRENT_POINT_DIFFERS_BY_APPROX_300M; COMPLEX_HARBOUR_REFERENCE_POINT_UNDEFINED",
+      "recommended_action": "Do not move the production point to the transformed coordinate automatically. Establish whether the archive reference should be the harbour entrance, East Pier, West Pier, pier midpoint or a visitor access point. Compare pier geometry and the East/West pier RPS records, then field-verify the chosen anchor.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11324007",
+      "archive_title": "Whitestown Road, Rush — Edward VII post box",
+      "asset_form": "Wall-mounted cast-iron post box",
+      "current_catalogue_point_wgs84": {"latitude": 53.522828, "longitude": -6.100253},
+      "independent_evidence": {
+        "source": "Fingal County Council, Fingal Way Constraints Study, January 2020",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-04/fcw-constraints-study.pdf",
+        "source_detail": "The Fingal inventory lists NIAH 11324007 as a post box in Rush at ITM X 725922, Y 754208 and marks it visible above ground. The coordinate transforms to 53.522734, -6.100955, approximately 47.6 m from the current archive point.",
+        "raw_coordinates": {"easting": 725922, "northing": 754208, "crs": "EPSG:2157"},
+        "published_itm_transform": {"latitude": 53.522734, "longitude": -6.100955, "distance_to_catalogue_point_m": 47.6},
+        "visibility_status": "Visible above ground: Y"
+      },
+      "assessment": "LOCAL_AUTHORITY_ITM_INVENTORY_COORDINATE_DIFFERS_BY_APPROX_48M; WALL_MOUNTED_MICRO_FEATURE",
+      "recommended_action": "Do not use a nearby building footprint centroid. Locate the wall-mounted box along Whitestown Road using the Fingal ITM point and current imagery; field-check the exact wall and mounting position before changing the archive coordinate.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11323009",
+      "archive_title": "Lusk former post office, Post Office Road",
+      "asset_form": "Former post-office building with historic rendered shopfront",
+      "current_catalogue_point_wgs84": {"latitude": 53.527494, "longitude": -6.16774},
+      "independent_evidence": {
+        "source": "Fingal County Council, Barrack Lane, Lusk — Archaeological, Architectural and Cultural Heritage Impact Assessment, January 2020",
+        "source_url": "https://consult.fingal.ie/en/system/files/materials/14943/10%20-%20AACH%20-%20Impact%20Assessment%20and%20Testing.pdf",
+        "source_detail": "The Fingal-commissioned assessment identifies NIAH 11323009 as a detached three-bay two-storey former post office c.1860, with a rendered shopfront, and gives ITM easting 721431.2217 and northing 754634.2959. The transformed position is 53.527619, -6.168477, approximately 50.7 m from the current archive point.",
+        "raw_coordinates": {"easting": 721431.2217, "northing": 754634.2959, "crs": "EPSG:2157"},
+        "published_itm_transform": {"latitude": 53.527619, "longitude": -6.168477, "distance_to_catalogue_point_m": 50.7}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 52.7,
+        "nearest_footprint_boundary_distance_m_review_only": 45.8,
+        "note": "Unlike a post box, this is a building, so footprint comparison is relevant. The source coordinate, catalogue point and matched footprint are all within a short streetscape distance but do not yet identify the precise facade or entrance reference."
+      },
+      "assessment": "FINGAL_ITM_COORDINATE_DIFFERS_BY_APPROX_51M; BUILDING_LEVEL_TARGET_NEEDS_FACADE_REFERENCE",
+      "recommended_action": "Keep the current point provisional. Compare the former post-office facade and shopfront against the Fingal ITM coordinate, building footprint and current imagery. Field-verify whether the intended archive point is the building centroid, entrance or historic shopfront.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11362033",
+      "archive_title": "Farmleigh folly / Lord Iveagh's clock tower",
+      "asset_form": "Freestanding Italianate water and clock tower",
+      "current_catalogue_point_wgs84": {"latitude": 53.363407, "longitude": -6.362736},
+      "independent_evidence": {
+        "source": "NIAH individual record 11362033",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11362033/lord-iveaghs-clocktower-castleknock-without-phoenix-park-fingal",
+        "source_detail": "The NIAH record identifies a square-plan Italianate water and clock tower at Farmleigh, c.1880, with limestone walls, tapered profile, machicolations and copper roof. It publishes coordinates 308999, 235978. Provisional EPSG:29903 transformation gives 53.363001, -6.363441, about 65.0 m from the current archive point.",
+        "raw_coordinates": {"easting": 308999, "northing": 235978, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.363001, "longitude": -6.363441, "distance_to_catalogue_point_m": 65.0}
+      },
+      "footprint_context": {
+        "nearest_footprint_centroid_distance_m_review_only": 69.2,
+        "nearest_footprint_boundary_distance_m_review_only": 60.8,
+        "note": "The tower is a freestanding folly. The footprint mismatch is a review signal only; the tower itself must be identified, not a nearby building centroid."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_DIFFERS_BY_APPROX_65M; EXACT_TOWER_POINT_UNRESOLVED",
+      "recommended_action": "Do not change the pin yet. Identify the clock tower itself using the NIAH description, current aerial imagery and Farmleigh site mapping; confirm the coordinate CRS and field-verify the tower base.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "The Saint Catherine's wells have an NIAH-derived location about 53 m from the catalogue point, but the feature comprises two separate openings and needs a defined reference point. Howth Harbour's NIAH page and an underwater archaeological assessment align at a coordinate about 300 m from the catalogue point; because the asset comprises both East and West Piers, the correct anchor point must be defined before any correction. Fingal's ITM inventory coordinate for the Whitestown Road post box differs by about 48 m; its inventory says the box was visible above ground. Fingal's 2020 Lusk assessment gives a former post-office building coordinate about 51 m from the catalogue point. The Farmleigh clock tower NIAH page coordinate differs by about 65 m. No production coordinates or map pins were changed."
+}

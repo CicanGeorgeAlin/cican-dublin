@@ -1,0 +1,34 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-003",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "One remaining highest-priority building-form discrepancy: NIAH 11362031, Knockmaroon House gate lodge.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false
+  },
+  "record": {
+    "registration_number": "11362031",
+    "archive_title": "Knockmaroon House gate lodge, Tower Road, Castleknock",
+    "current_catalogue_point_wgs84": {"latitude": 53.362996, "longitude": -6.363435},
+    "current_catalogue_itm": {"easting": 708927, "northing": 736003, "crs": "EPSG:2157"},
+    "independent_locality_evidence": {
+      "source": "Fingal County Development Plan 2023–2029, Appendix 5 — Record of Protected Structures",
+      "source_url": "https://www.fingal.ie/sites/default/files/2023-04/Fingal%20Development%20Plan%202023-2029%20%20-%20APPENDICES%20-%20Interim%20Publication.pdf",
+      "source_detail": "RPS 0747b lists Front Lodge & Entrance Gates at Knockmaroon Estate, Tower Road, Castleknock, Dublin 15. The official NIAH record 11362031 describes a gate lodge on Tower Road in Castleknock. This supports the locality and asset form but the RPS entry does not publish an exact coordinate."
+    },
+    "conflicting_evidence": {
+      "niah_individual_record_url": "https://www.buildingsofireland.ie/buildings-search/building/11362031/knockmaroon-house-fingal",
+      "niah_page_coordinates": "327695, 236574",
+      "footprint_centroid_wgs84": {"latitude": 53.36426, "longitude": -6.082536},
+      "distance_current_point_to_footprint_centroid_m": 18600,
+      "note": "The NIAH page coordinate and matched footprint centroid agree with one another but lie approximately 18.6 km from the current national-catalogue point and the Tower Road, Castleknock locality. The old-grid coordinate interpretation is a provisional transformation; the page's coordinate reference metadata must be confirmed."
+    },
+    "assessment": "HIGH_PRIORITY_SOURCE_COORDINATE_CONFLICT; LOCALITY_SUPPORTED_BUT_EXACT_POINT_UNRESOLVED",
+    "recommended_action": "Keep the current national-catalogue point provisionally because it lies in the documented Tower Road, Castleknock locality, but do not label it exact. Escalate the 18.6 km NIAH-page/footprint conflict for source-owner clarification. Seek a coordinate-bearing Fingal conservation/planning record, larger-scale mapping and field GPS before changing either position.",
+    "field_verification_required": true
+  },
+  "batch_conclusion": "The NIAH individual page and footprint geometry agree with one another but conflict sharply with the national-dataset coordinate and the Fingal RPS locality. No coordinate should be promoted or replaced until the source coordinate reference and exact gate-lodge identity are reconciled."
+}

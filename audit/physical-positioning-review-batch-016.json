@@ -1,0 +1,198 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-016",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five additional Lucan and Neillstown boundary-contact records reviewed against official NIAH descriptions, available NIAH page coordinates, South Dublin County Council protected-structure evidence and the completed official-footprint audit.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "For NIAH page coordinate pairs 303198,235123 and 303220,235111, EPSG:29902 is a provisional interpretation because the individual pages do not state a CRS. Transformations use easting/northing axis order and WGS84 geodesic distance. The official NIAH download page states that location data is supplied in ITM, Lat/Long and National Grid; final CRS authority should come from the downloadable CSV/GIS metadata. Other records in this batch have no independently retrieved coordinate pair; no coordinate is inferred from a footprint centroid."
+  },
+  "records": [
+    {
+      "registration_number": "11205033",
+      "archive_id": "DUB-BLD-0187",
+      "catalogue_title": "Neillstown — nineteenth-century detached house",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.332863,
+        "longitude": -6.399883
+      },
+      "official_niah_evidence": {
+        "source": "NIAH Survey of Dublin search listing, registration 11205033",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/?county=DU&date_from=&date_to=&group=&location_type=building&query=&search_page=38&town=&townland=&type=",
+        "source_detail": "NIAH lists a detached single-storey house c.1860, currently unoccupied, with smooth rendered walls, boarded-up windows, steeply pitched slate roof, central chimney stack and a west-projecting gabled porch. The listing places the property in Neillstown. No page coordinate pair was independently retrieved for this review."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56250,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "No address populated in service",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.5,
+        "centroid_distance_m_review_only": 6,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3329084286,
+          "longitude": -6.399835005
+        },
+        "note": "The catalogue point is approximately on the boundary of one matched polygon, with the polygon centroid about 6 m away. The footprint has no identifying name/address, so geometry alone cannot establish that it is the correct building."
+      },
+      "assessment": "NIAH_ASSET_DESCRIPTION_CONFIRMED; UNNAMED_MATCHED_FOOTPRINT_CLOSE_TO_CURRENT_POINT; EXACT_COMPONENT_AND_SOURCE_COORDINATE_UNRESOLVED",
+      "recommended_action": "Retain the current point provisionally. Compare the NIAH description and west-facing gabled porch with historic/current imagery; identify the correct house footprint before treating the polygon as corroboration. Field GPS should be captured at the principal house entrance or another explicitly defined reference point.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201041",
+      "archive_id": "DUB-BLD-0341",
+      "catalogue_title": "Main Street — shop (NIAH 11201041)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.356515,
+        "longitude": -6.450801
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201041",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201041/main-street-lucan-demesne-lucan-co-dublin",
+        "source_detail": "NIAH identifies an end-of-terrace four-bay two-storey shop c.1815 on a triangular plan, now in use as two shops with a dwelling at first floor; it retains a pair of traditional-style timber shopfronts. Published coordinates 303198,235123.",
+        "raw_coordinates": {
+          "easting": 303198,
+          "northing": 235123,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3564847509,
+          "longitude": -6.4508215172,
+          "distance_to_current_catalogue_point_m": 3.6
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56141,
+        "matched_footprint_name": "Lynchs Fashions / Boylesports Bookmakers",
+        "matched_footprint_address": "Main Street, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 0.1,
+        "centroid_distance_m_review_only": 11.5,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3566150853,
+          "longitude": -6.4508428993
+        },
+        "note": "The matched footprint's current commercial name differs from the historic NIAH description but its Main Street location and boundary contact are consistent. The polygon centroid is not the entrance."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_TRANSFORM_APPROX_3.6M_FROM_CURRENT_POINT; CURRENT_POINT_APPROX_0.1M_FROM_MATCHED_FOOTPRINT_BOUNDARY; HISTORIC_SHOPFRONT_COMPONENT_REFERENCE_REQUIRED",
+      "recommended_action": "Retain the current point. Field-check the triangular-plan end-of-terrace building and identify the historic pair of shopfronts and current entrance arrangement. Do not snap to the polygon centroid or interpret the modern business label as the heritage asset name.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201048",
+      "archive_id": "DUB-INF-0209",
+      "catalogue_title": "Lucan — single-arch road bridge (NIAH 11201048)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.356377,
+        "longitude": -6.450484
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11201048",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11201048/lucan-and-pettycanon-lucan-dublin",
+        "source_detail": "NIAH identifies a single-arch road bridge over the canalised river c.1840, with ashlar walls, parapets and voussoirs and a benchmark on the southern face of the north parapet. Published coordinates 303220,235111.",
+        "raw_coordinates": {
+          "easting": 303220,
+          "northing": 235111,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3563726813,
+          "longitude": -6.450495146,
+          "distance_to_current_catalogue_point_m": 0.9
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "South Dublin County Council Record of Protected Structures, Schedule 3",
+        "source_url": "https://www.sdcc.ie/en/services/planning-building-control/heritage-and-conservation/protected-structures/record-of-protected-structures-schedule-3.pdf",
+        "source_detail": "The Council schedule lists Griffeen Bridge, Lucan as a protected bridge (entry 080), separately from the canalised section of river between Griffeen Bridge and Vesey Bridge (entry 069). This distinction matters because NIAH 11201048 is the bridge, not the entire canalised watercourse."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56142,
+        "matched_footprint_name": "Griffeen Bridge",
+        "matched_footprint_address": "Main Street / Leixlip Road, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 2.3,
+        "centroid_distance_m_review_only": 4.2,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3563403916,
+          "longitude": -6.4504986374
+        },
+        "note": "The footprint is explicitly named Griffeen Bridge. Building-footprint logic is not the primary positional test for a bridge; the close NIAH coordinate transformation and bridge-specific footprint are useful corroboration, not survey verification."
+      },
+      "assessment": "BRIDGE_IDENTITY_CORROBORATED_BY_NIAH_SDCC_RPS_AND_NAMED_FOOTPRINT; PROVISIONAL_NIAH_TRANSFORM_APPROX_0.9M_FROM_CURRENT_POINT",
+      "recommended_action": "Retain the current point. Field-check the single arch and benchmark on the southern face of the north parapet. If the archive intends a bridge-centre reference, define it separately from the benchmark or a pedestrian access point; do not treat the adjacent canalised river registration 11201047 as the same object.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201057",
+      "archive_id": "DUB-BLD-0354",
+      "catalogue_title": "4 Hanbury Lane — end-of-terrace house (NIAH 11201057)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.357866,
+        "longitude": -6.448964
+      },
+      "official_niah_evidence": {
+        "source": "NIAH Survey of Dublin search listing, registration 11201057",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/?county=DU&date_from=&date_to=&group=&location_type=building&query=&search_page=26&town=&townland=&type=",
+        "source_detail": "NIAH identifies 4 Hanbury Lane as an end-of-terrace three-bay single-storey house c.1910. The listing describes rendered walls originally red brick, timber windows with stone sills and external roller shutters, a semi-circular gable-end window and a pitched roof. No independent page coordinate pair was retrieved for this review."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56095,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "4 Hanbury Lane, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 2.6,
+        "centroid_distance_m_review_only": 18.5,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3580315323,
+          "longitude": -6.4489892815
+        },
+        "note": "The address attribute matches 4 Hanbury Lane, but the footprint centroid is 18.5 m from the current point. This is compatible with a point near the street frontage/entrance and an elongated or deep building footprint; it is not evidence of a misplaced point."
+      },
+      "assessment": "NIAH_ASSET_DESCRIPTION_AND_ADDRESS_MATCH; CURRENT_POINT_APPROX_2.6M_FROM_MATCHED_FOOTPRINT_BOUNDARY; CENTROID_OFFSET_NOT_A_COORDINATE_ERROR",
+      "recommended_action": "Retain the current point provisionally. Field-check the end-of-terrace house frontage, semi-circular gable window and main entrance. Do not move the point to the footprint centroid; record the source-derived point as unverified until GPS capture.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11201058",
+      "archive_id": "DUB-BLD-0355",
+      "catalogue_title": "1 Sarsfield Terrace (NIAH 11201058)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.358336,
+        "longitude": -6.44946
+      },
+      "official_niah_evidence": {
+        "source": "NIAH Survey of Dublin search listing, registration 11201058",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/?county=&date_from=&date_to=&group=&location_type=building&query=lucan&search_page=4&type=",
+        "source_detail": "NIAH identifies 1 Sarsfield Terrace, Main Street, Lucan as a terraced two-bay two-storey house c.1860. The listing notes an imitation-stone wall finish, enlarged window openings with aluminium casements, a replacement door in a later surround and a pitched slate roof with rendered chimney. No independent page coordinate pair was retrieved for this review."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56072,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "1 Sarsfield Terrace, Main Street, Lucan",
+        "point_polygon_relation": "BOUNDARY",
+        "nearest_boundary_distance_m_review_only": 1.6,
+        "centroid_distance_m_review_only": 16.4,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3584826313,
+          "longitude": -6.4494817288
+        },
+        "note": "The footprint address explicitly identifies No.1 Sarsfield Terrace. The point is close to the boundary while the centroid is farther away, consistent with a frontage reference rather than a building-centre point."
+      },
+      "assessment": "NIAH_ASSET_DESCRIPTION_AND_EXACT_ADDRESS_MATCH; CURRENT_POINT_APPROX_1.6M_FROM_MATCHED_FOOTPRINT_BOUNDARY; INDIVIDUAL_HOUSE_MUST_REMAIN_DISTINCT_FROM_ADJOINING_TERRACE_RECORDS",
+      "recommended_action": "Retain the current point provisionally. Field-check No.1's frontage and entrance, and ensure it remains a separate record from Nos.2–11 and other Sarsfield Terrace registrations. Do not use the footprint centroid as a doorway coordinate.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five additional Lucan/Neillstown records reviewed. NIAH page coordinate transforms corroborate 11201041 (approximately 3.6 m) and 11201048 (approximately 0.9 m) under a provisional EPSG:29902 interpretation. The other three have matching NIAH descriptions/address and close boundary-contact footprints, but no independently retrieved coordinate pair in this batch. The Griffeen Bridge identity is separately corroborated by the South Dublin protected-structure schedule. No coordinates or map pins changed."
+}

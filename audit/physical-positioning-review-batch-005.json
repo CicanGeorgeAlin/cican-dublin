@@ -1,0 +1,54 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-005",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Two further records with coordinate conflicts or feature-specific survey evidence, assessed without changing production positions.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "Do not replace an archive point solely because an NIAH page coordinate or footprint centroid differs. Confirm feature identity, coordinate reference system and physical target first."
+  },
+  "records": [
+    {
+      "registration_number": "11327002",
+      "archive_title": "Lispopple Bridge",
+      "asset_form": "Historic road bridge",
+      "current_catalogue_point_wgs84": {"latitude": 53.488962, "longitude": -6.285207},
+      "independent_evidence": {
+        "source": "Fingal County Council — Historic Road Bridges, Volume 2, Built Heritage & Ecological Inventory, entry FHBS07",
+        "source_url": "https://www.fingal.ie/sites/default/files/2019-04/Fingal%20Historic%20Bridges%20Volume%202.pdf",
+        "source_detail": "The Fingal bridge inventory explicitly identifies Lispopple Bridge, Fingal Bridge ID 495, NIAH 11327002, on Nurse's Road over the River Broadmeadow. It publishes grid coordinates easting 313877, northing 250431, and describes a two-arch stone road bridge. The report states that the bridge study included fieldwork and a photographic survey; the extracted coordinate reference system is not explicitly stated.",
+        "raw_coordinates": {"easting": 313877, "northing": 250431, "crs": "GRID; CRS UNSPECIFIED"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.491774, "longitude": -6.284983, "distance_to_catalogue_point_m": 313.1}
+      },
+      "assessment": "LOCAL_AUTHORITY_BRIDGE_IDENTITY_AND_SURVEY_COORDINATE; CRS_AND_POSITION_CONFLICT_UNRESOLVED",
+      "recommended_action": "Do not move the production point. Confirm the Fingal report's grid CRS and compare the bridge's two arches, Nurse's Road alignment and Broadmeadow River geometry against the current point. Because the source coordinate is about 313 m away, seek Fingal GIS clarification or field GPS before deciding which point identifies the bridge itself.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11359022",
+      "archive_title": "14 Main Street, Howth",
+      "asset_form": "Terraced house with historic shopfront",
+      "current_catalogue_point_wgs84": {"latitude": 53.385052, "longitude": -6.065217},
+      "independent_evidence": {
+        "source": "NIAH individual record 11359022",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11359022/14-main-street-howth-howth-co-dublin",
+        "source_detail": "The NIAH page identifies 14 Main Street, Howth, as registration 11359022 and publishes coordinates 329203, 238954. The description identifies a c.1905 terraced red-brick house with a shopfront, one of a pair with 11359023. Provisionally interpreting the coordinate as Irish Grid / EPSG:29903 gives 53.385179, -6.058913, about 418.3 m from the current archive point. The page does not explicitly state the coordinate reference system."
+      },
+      "footprint_evidence": {
+        "matched_footprint_count": 1,
+        "nearest_footprint_name": "Scissors Hair Studio",
+        "nearest_footprint_address": "14 Abbey Street, Howth",
+        "nearest_footprint_centroid_wgs84": {"latitude": 53.38516149182719, "longitude": -6.05892219503904},
+        "nearest_footprint_centroid_distance_to_current_point_m": 417.7,
+        "note": "The matched footprint centroid almost exactly coincides with the transformed NIAH page coordinate, but the footprint's address is 14 Abbey Street rather than the NIAH asset's 14 Main Street. This may be a wrong footprint-to-registration association and must not be used as proof of the target building's location."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_AND_MATCHED_FOOTPRINT_ALIGN; BOTH_CONFLICT_WITH_CURRENT_POINT; FOOTPRINT_ADDRESS_ASSOCIATION_SUSPECT",
+      "recommended_action": "Do not move the point to the footprint centroid. Verify the street/address and the pair relationship with NIAH 11359023 using Fingal planning records, street-level imagery and larger-scale mapping. Confirm whether the NIAH page coordinate is in the expected CRS and whether it identifies No. 14 Main Street or an unrelated Abbey Street building.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "The Lispopple Bridge review adds a coordinate-bearing Fingal bridge-inventory source but leaves a roughly 313 m discrepancy and an unstated CRS to resolve. The 14 Main Street review shows that the NIAH page coordinate and a matched footprint align with one another but the footprint carries a different street address; this is a possible registration-to-footprint association error, not grounds for automatic pin movement. No production coordinates or map pins were changed."
+}

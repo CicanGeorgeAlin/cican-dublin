@@ -1,0 +1,250 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-023",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five further NIAH records from the current outside-footprint review queue: two street pumps, a historic belfry, an estate byre and a country-house farmhouse.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "NIAH individual-page coordinate pairs do not identify their CRS. EPSG:29902 transformation is therefore provisional only. NIAH's official download page says location information is available in ITM, Lat/Long and National Grid; use official downloadable CSV/GIS metadata to settle CRS and official ITM coordinates before any production correction. Distances are WGS84 geodesic. Footprint centroids/boundaries are review-only and not substitute survey points."
+  },
+  "records": [
+    {
+      "registration_number": "11362051",
+      "archive_id": "DUB-INF-0405",
+      "catalogue_title": "College Road — c.1890 cast-iron water pump",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.372755,
+        "longitude": -6.362763
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11362051",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11362051/college-road-castleknock-without-phoenix-park-castleknock-dublin",
+        "source_detail": "NIAH identifies a cast-iron water pump c.1890, round in profile with a curved handle. Published coordinate pair 309006,237057.",
+        "raw_coordinates": {
+          "easting": 309006,
+          "northing": 237057,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3726904704,
+          "longitude": -6.3629640048,
+          "distance_to_current_catalogue_point_m": 15.2
+        }
+      },
+      "independent_context": {
+        "source": "Castleknock TidyTowns heritage tour, reported in Little Village (Dec 2021/Jan 2022)",
+        "source_url": "https://littlevillage.ie/wp-content/uploads/LV-DEC-2022-LO-RES.pdf",
+        "source_detail": "The local heritage-tour project, supported by Fingal County Council's Heritage Office, specifically includes the old Holy Well and water pump on College Road among Castleknock heritage features. This supports the street-level asset context but does not give a pump GPS coordinate."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60445,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "College Road, Castleknock",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 13.1,
+        "centroid_distance_m_review_only": 23.3,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3725836965,
+          "longitude": -6.3629650188
+        },
+        "note": "The matched polygon is an unnamed building footprint. A freestanding pump is street furniture and should be located by its base, not by the adjacent building centroid."
+      },
+      "assessment": "NIAH_PAGE_TRANSFORM_APPROX_15.2M_FROM_CURRENT; LOCAL_HERITAGE_TOUR_CONFIRMS_COLLEGE_ROAD_PUMP_CONTEXT; STREET_FURNITURE",
+      "recommended_action": "Retain current point provisionally. Identify the specific cast-iron pump in the Castleknock TidyTowns heritage-tour material and compare the current College Road streetscape. Field GPS at the pump base; do not use the adjacent building footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11323015",
+      "archive_id": "DUB-INF-0352",
+      "catalogue_title": "Main Street, Lusk — c.1900 cast-iron water pump",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.527673,
+        "longitude": -6.16666
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11323015",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11323015/main-street-greatcommon-lusk-co-dublin",
+        "source_detail": "NIAH identifies a cast-iron water pump c.1900, square in profile with a curved handle. Published coordinate pair 321617,254630.",
+        "raw_coordinates": {
+          "easting": 321617,
+          "northing": 254630,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.5277518138,
+          "longitude": -6.166802906,
+          "distance_to_current_catalogue_point_m": 12.9
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59834,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Skerries Road, Lusk",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 12,
+        "centroid_distance_m_review_only": 96.9,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.5268020699,
+          "longitude": -6.1667056406
+        },
+        "note": "The catalogue and NIAH identify the object on Main Street, but the only matched footprint is an unnamed building on Skerries Road. The centroid is almost 97 m away and is not applicable to a pump. This may be a spatial-association false match rather than evidence of a pump-position error."
+      },
+      "assessment": "NIAH_PAGE_TRANSFORM_APPROX_12.9M_FROM_CURRENT; FOOTPRINT_ADDRESS_SKERRIES_ROAD_CONFLICTS_WITH_MAIN_STREET_PUMP; MICROFEATURE",
+      "recommended_action": "Retain current point provisionally. Field-check the square-profile cast-iron pump and curved handle on Main Street, Lusk; record GPS at the base. Inspect the footprint association separately and do not infer a correction from the unrelated Skerries Road polygon.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11359018",
+      "archive_id": "DUB-BLD-1017",
+      "catalogue_title": "Howth Catholic Church — c.1830 limestone and yellow-brick belfry",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.386212,
+        "longitude": -6.066644
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11359018",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11359018/howth-catholic-church-church-street-howth-howth-dublin",
+        "source_detail": "NIAH classifies the structure's original use as bell tower/stand and describes a limestone and yellow-brick belfry c.1830, covered with ivy and abutting a boundary wall. Published coordinate pair 328681,239070.",
+        "raw_coordinates": {
+          "easting": 328681,
+          "northing": 239070,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3863474874,
+          "longitude": -6.0667060244,
+          "distance_to_current_catalogue_point_m": 15.6
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60313,
+        "matched_footprint_name": "Saint Mary's Belfry",
+        "matched_footprint_address": "Harbour View, Howth",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 13.4,
+        "centroid_distance_m_review_only": 13.8,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3863299478,
+          "longitude": -6.0667085715
+        },
+        "note": "The named footprint confirms the belfry asset, while the catalogue title associates it with Howth Catholic Church. NIAH record 11359017 is the separate church building. The belfry is a distinct asset and should not be merged into the church record or represented by the church centroid."
+      },
+      "assessment": "NAMED_BELFRY_FOOTPRINT; NIAH_PAGE_TRANSFORM_APPROX_15.6M_FROM_CURRENT; DISTINCT_FROM_CHURCH_REGISTRATION_11359017",
+      "recommended_action": "Retain current point provisionally. Field-check the limestone/yellow-brick belfry and its junction with the boundary wall; record GPS at the belfry base. Keep belfry registration 11359018 distinct from church 11359017. Resolve the local Harbour View vs Church Street address context without overwriting either source address.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11202008",
+      "archive_id": "DUB-BLD-0427",
+      "catalogue_title": "St Edmondsbury — c.1870 former byre/outbuilding",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.361733,
+        "longitude": -6.436791
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11202008",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11202008/lucan-road-south-dublin-county",
+        "source_detail": "NIAH identifies a detached irregular-bay double-height former byre c.1870, retaining roughcast-rendered walls, varied window openings, blocked openings, timber ventilation slats, south/east doorways, pitched slate roof and ridge ventilators. NIAH appraisal calls it an important part of the estate group retaining original form and character. Published coordinate pair 304138,235743.",
+        "raw_coordinates": {
+          "easting": 304138,
+          "northing": 235743,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3618692708,
+          "longitude": -6.4365056272,
+          "distance_to_current_catalogue_point_m": 24.3
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 55950,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Lucan Road",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 14.2,
+        "centroid_distance_m_review_only": 22.1,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.3618396551,
+          "longitude": -6.436509794
+        },
+        "note": "The only matched polygon is unnamed and associated broadly with Lucan Road. Current point is approximately 14.2 m outside its boundary; NIAH page transform is approximately 24.3 m from current. The NIAH appraisal identifies this as one element in an estate group; inspect all estate outbuildings before treating the nearest polygon as the correct structure."
+      },
+      "assessment": "NIAH_PAGE_TRANSFORM_APPROX_24.3M_FROM_CURRENT; ESTATE_GROUP_OUTBUILDING; UNNAMED_FOOTPRINT_AND_COMPONENT_ASSOCIATION_UNRESOLVED",
+      "recommended_action": "Retain current point provisionally. Match the byre's irregular-bay form, ventilation slats, blocked openings and south/east doorways to historic mapping and imagery. Determine the correct outbuilding footprint within the St Edmondsbury estate group; field GPS at a defined entrance/frontage. Do not snap to the unnamed footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11350007",
+      "archive_id": "DUB-BLD-0939",
+      "catalogue_title": "Kinsaley Hall — c.1810 farmhouse",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.426615,
+        "longitude": -6.164475
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11350007",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11350007/kinsaley-hall-kinsaley-fingal",
+        "source_detail": "NIAH describes a detached three-bay two-storey farmhouse c.1810 with two-bay two-storey wing, projecting entrance porch and c.1860 rear extension. Published coordinate pair 322106,243419.",
+        "raw_coordinates": {
+          "easting": 322106,
+          "northing": 243419,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.4269619409,
+          "longitude": -6.1637870523,
+          "distance_to_current_catalogue_point_m": 59.9
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Greater Dublin Drainage Alternative Sites Assessment Phase 2, Cultural Heritage Assessment, Appendix 6.13.2",
+        "source_url": "https://www.water.ie/sites/default/files/docs/greater-drainage-dublin/alternative-sites-assessment-phase2/Appendix-6_Cultural-Heritage-Assessment.pdf",
+        "source_detail": "The assessment identifies RPS 456 / NIAH 11350007 as Kinsaley Hall, Kinsaley, country house, with a coordinate pair 322088,243404 labelled NGR and the same detached three-bay two-storey house c.1810 description. Because the report's coordinate reference label and NIAH individual-page CRS are not fully reconciled here, no transformation or distance is claimed for the report pair. It is independent identity and locality evidence, and a source-coordinate difference requiring CRS verification."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 2,
+        "matched_footprints": [
+          {
+            "object_id": 60173,
+            "name": "Kinsaley Hall",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 51.7,
+            "centroid_distance_m_review_only": 62.2,
+            "centroid_wgs84_review_only": {
+              "latitude": 53.4270076023,
+              "longitude": -6.163805757
+            }
+          },
+          {
+            "object_id": 60174,
+            "name": "Kinsaley Hall",
+            "point_polygon_relation": "OUTSIDE",
+            "nearest_boundary_distance_m_review_only": 25.9,
+            "centroid_distance_m_review_only": 39.7,
+            "centroid_wgs84_review_only": {
+              "latitude": 53.4268798233,
+              "longitude": -6.1640739491
+            }
+          }
+        ],
+        "note": "Two named Kinsaley Hall footprint polygons were matched. The current point lies outside both. The provisional NIAH page transform is approximately 59.9 m from current and about 25–62 m from the two footprint centroids. Do not select one polygon or move the point until the farmhouse, side wing, rear extension and footprint geometries are reconciled."
+      },
+      "assessment": "HIGH_PRIORITY_SOURCE_COORDINATE_CONFLICT; PROVISIONAL_NIAH_PAGE_TRANSFORM_APPROX_59.9M_FROM_CURRENT; SECONDARY_REPORT_HAS_DIFFERENT_COORDINATE_PAIR_AND_LABELS_NGR; TWO_NAMED_FOOTPRINTS",
+      "recommended_action": "Do not change current point. Retrieve authoritative NIAH CSV/GIS ITM coordinates and metadata, inspect the Greater Dublin Drainage assessment's map/coordinate system, and reconcile both named footprint polygons against the c.1810 farmhouse, side wing and rear extension. Field-check the projecting entrance porch and record GPS. Keep separate from gate lodge 11350008 and principal Kinsaley House 11350009.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five records reviewed. College Road pump 11362051 has a provisional NIAH-page offset of about 15.2 m and local heritage-tour corroboration for the College Road pump context. Main Street Lusk pump 11323015 has a provisional offset of about 12.9 m; the matched Skerries Road building footprint is unrelated to the Main Street street-furniture target. Howth belfry 11359018 has a named footprint and provisional offset about 15.6 m; it is separate from church registration 11359017. St Edmondsbury byre 11202008 has a provisional offset about 24.3 m and requires estate-component reconciliation. Kinsaley Hall 11350007 has a significant source conflict: provisional NIAH page transform about 59.9 m from current, two named footprints, and a secondary heritage report with a different coordinate pair labelled NGR. No production coordinates or pins changed."
+}

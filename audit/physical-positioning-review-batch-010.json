@@ -1,0 +1,151 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-010",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five additional moderate-priority NIAH records reviewed against official NIAH individual records, Fingal protected-structure evidence and the live footprint-audit output.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "NIAH individual-page coordinates without explicit CRS metadata remain provisional. Footprint centroid alignment is supporting geometry context, not independent survey-grade GPS. Do not move production pins automatically."
+  },
+  "records": [
+    {
+      "registration_number": "11213020",
+      "archive_id": "DUB-BLD-4140",
+      "archive_title": "Main Street, Rathcoole — semi-detached house",
+      "asset_form": "Semi-detached four-bay two-storey house, c.1840, recorded as unoccupied, with ruined outbuilding to north",
+      "current_catalogue_point_wgs84": {"latitude": 53.281548, "longitude": -6.468117},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage, Dublin building survey search listing",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/?county=DU&date_from=&date_to=&group=&location_type=building&query=&search_page=49&town=&townland=&type=",
+        "source_detail": "The official NIAH search listing confirms registration 11213020 and describes a semi-detached four-bay two-storey house of c.1840, now unoccupied, with smooth rendered walls, boarded-up windows and doors, a hipped slate roof and a ruined outbuilding to the north. The search result did not expose a coordinate-bearing individual record, so no NIAH page coordinate is asserted in this review."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56702,
+        "matched_footprint_address": "Main Street, Rathcoole; footprint address fields otherwise blank",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 71.9,
+        "nearest_centroid_distance_m_review_only": 75.1,
+        "centroid_wgs84_review_only": {"latitude": 53.2814031290, "longitude": -6.4692206421}
+      },
+      "assessment": "IDENTITY_AND_ASSET_FORM_CONFIRMED; EXACT_NIAH_PAGE_COORDINATE_NOT_RETRIEVED; FOOTPRINT_MATCH_REQUIRES_FRONTAGE_AND_OUTBUILDING_REVIEW",
+      "recommended_action": "Keep the current point provisional. Inspect the four-bay frontage and northern outbuilding against the Main Street parcel and neighbouring NIAH registrations 11213019, 11213021 and 11213022. Obtain the coordinate-bearing NIAH record or South Dublin planning/RPS map evidence, then field-check the chosen reference point.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11321012",
+      "archive_id": "DUB-INF-0382",
+      "archive_title": "Clonswords water pump",
+      "asset_form": "Freestanding cast-iron water pump, c.1900, round profile with curved handle; maker Tonge & Taggart",
+      "current_catalogue_point_wgs84": {"latitude": 53.533054, "longitude": -6.270732},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11321012",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11321012/clonswords-dublin",
+        "source_detail": "NIAH identifies the asset as a cast-iron water pump dating c.1900, of round profile with a curved handle, made by Tonge & Taggart. The page publishes raw coordinates 314703, 255118. The page does not state the coordinate reference system.",
+        "raw_coordinates": {"easting": 314703, "northing": 255118, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.533687, "longitude": -6.270831, "distance_to_catalogue_point_m": 70.7}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59810,
+        "matched_footprint_address": "Ballyboghil; footprint name/address fields do not identify the pump",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 69.4,
+        "nearest_centroid_distance_m_review_only": 85.7,
+        "centroid_wgs84_review_only": {"latitude": 53.5322837548, "longitude": -6.2706769188},
+        "note": "A building footprint is not an appropriate primary geometry for a freestanding pump. The matched polygon is not evidence that the pump is inside that building."
+      },
+      "assessment": "NIAH_PAGE_COORDINATE_DIFFERS_BY_APPROX_71M; ASSET_IS_A_MICRO_FEATURE; NO_INDEPENDENT_EXACT_FIX_FOUND",
+      "recommended_action": "Do not move the pin based on the NIAH page alone. Seek historic roadside mapping, Fingal public-realm or water-services records, historic photographs and field GPS of the pump itself. Confirm that the pump survives and that the page coordinate CRS is correct.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11362033",
+      "archive_id": "DUB-BLD-1080",
+      "archive_title": "Farmleigh — Lord Iveagh's Clocktower",
+      "asset_form": "Freestanding square-plan Italianate water and clock tower, c.1880",
+      "current_catalogue_point_wgs84": {"latitude": 53.363407, "longitude": -6.362736},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11362033",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11362033/lord-iveaghs-clocktower-castleknock-without-phoenix-park-fingal",
+        "source_detail": "NIAH describes a square-plan Italianate water and clock tower at Farmleigh, c.1880, with limestone walls, tapered profile, machicolations and pyramidal copper roof. It publishes raw coordinates 308999, 235978; CRS is not stated.",
+        "raw_coordinates": {"easting": 308999, "northing": 235978, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.363001, "longitude": -6.363441, "distance_to_catalogue_point_m": 65.0}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60537,
+        "matched_footprint_name": "Lord Iveagh's Clocktower",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 60.8,
+        "nearest_centroid_distance_m_review_only": 69.2,
+        "centroid_wgs84_review_only": {"latitude": 53.3629470692, "longitude": -6.3634384902},
+        "note": "The provisional NIAH page transform is about 6 m from the matched footprint centroid, while the current archive point is about 69 m from it. This is strong cross-layer spatial alignment but does not prove the exact tower-centre or entrance reference."
+      },
+      "assessment": "PROVISIONAL_NIAH_COORDINATE_ALIGNS_WITH_NAMED_CLOCKTOWER_FOOTPRINT; CURRENT_POINT_APPROX_65M_AWAY",
+      "recommended_action": "Prioritise a field check of the actual tower base and decide whether the archive point denotes tower centre, principal entrance or another repeatable reference. Confirm the NIAH page CRS and inspect site imagery before any correction.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11362001",
+      "archive_id": "DUB-BLD-1057",
+      "archive_title": "Kilbride House, Castleknock Road",
+      "asset_form": "Detached three-bay two-storey house, c.1840, with attic accommodation and later extensions",
+      "current_catalogue_point_wgs84": {"latitude": 53.374519, "longitude": -6.363247},
+      "official_niah_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11362001",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11362001/kilbride-house-castleknock-road-castleknock-without-phoenix-park-castleknock-dublin",
+        "source_detail": "NIAH identifies Kilbride House as a detached three-bay two-storey house c.1840 with attic accommodation, a rear lean-to and later south/rear extensions. It publishes raw coordinates 308980, 237319; CRS is not stated.",
+        "raw_coordinates": {"easting": 308980, "northing": 237319, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.375049, "longitude": -6.363264, "distance_to_catalogue_point_m": 58.9}
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60426,
+        "matched_footprint_name": "Kilbride",
+        "matched_footprint_address": "Castleknock Road, Castleknock",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 51.8,
+        "nearest_centroid_distance_m_review_only": 60.3,
+        "centroid_wgs84_review_only": {"latitude": 53.3750606844, "longitude": -6.3632763730},
+        "note": "The provisional NIAH page transform is about 1.3 m from the footprint centroid; the current archive point is about 60 m from the centroid. This is cross-layer corroboration, not survey-grade positional proof."
+      },
+      "assessment": "PROVISIONAL_NIAH_COORDINATE_ALIGNS_WITH_NAMED_KILBRIDE_FOOTPRINT; CURRENT_POINT_APPROX_59M_AWAY",
+      "recommended_action": "High-priority field check: compare the NIAH point, building outline, main entrance and Castleknock Road frontage. Confirm the page CRS and use field GPS before considering a pin correction.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11324019",
+      "archive_id": "DUB-BLD-0848",
+      "archive_title": "Shamrock Cottage, Sandy Road, Rush",
+      "asset_form": "End-of-terrace four-bay single-storey thatched house, c.1850, with projecting entrance porch",
+      "current_catalogue_point_wgs84": {"latitude": 53.522496, "longitude": -6.096946},
+      "independent_evidence": {
+        "source": "National Inventory of Architectural Heritage individual record 11324019 and Fingal protected-structure schedule",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11324019/shamrock-cottage-sandy-road-rush-rush-dublin",
+        "source_detail": "NIAH describes an end-of-terrace four-bay single-storey thatched house c.1850 with projecting entrance porch and publishes raw coordinates 326304, 254202; CRS is not stated. Fingal's protected-structure schedule identifies Shamrock Cottage on Sandy Road at the junction with Main Street, Rush, corroborating the asset locality but not an exact GPS point.",
+        "raw_coordinates": {"easting": 326304, "northing": 254202, "crs": "UNSPECIFIED; EPSG:29903 interpretation provisional"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.522804, "longitude": -6.096339, "distance_to_catalogue_point_m": 52.7},
+        "authority_locality_source_url": "https://consult.fingal.ie/en/consultation/draft-fingal-development-plan-2017-%E2%80%93-2023-stage-2/chapter/appendix-2-record-protected"
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59857,
+        "matched_footprint_name": "Shamrock Cottage",
+        "matched_footprint_address": "Sandy Road, Rush",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 44.8,
+        "nearest_centroid_distance_m_review_only": 50.8,
+        "centroid_wgs84_review_only": {"latitude": 53.5227788379, "longitude": -6.0963421547},
+        "note": "The provisional NIAH page transform is about 2.8 m from the matched footprint centroid. The authority source confirms the Sandy Road/Main Street junction but not the exact porch or façade point."
+      },
+      "assessment": "NIAH_PAGE_TRANSFORM_ALIGNS_WITH_NAMED_COTTAGE_FOOTPRINT_AND_FINGAL_LOCALITY; CURRENT_POINT_APPROX_53M_AWAY",
+      "recommended_action": "Retain the current point provisionally pending fieldwork. Verify the cottage footprint, porch and street-facing frontage at the Sandy Road/Main Street junction; confirm the page CRS and record a repeatable field GPS reference.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five further records reviewed. Kilbride House (11362001), Farmleigh Clocktower (11362033) and Shamrock Cottage (11324019) show close alignment between provisional NIAH page-coordinate transformations and named footprint polygons, while their current catalogue points are approximately 53–65 m away. These are priority field-check candidates, not automatic corrections. Clonswords pump (11321012) is a micro-feature with a provisional NIAH page point about 71 m from the current point and no independent exact fix. Main Street house 11213020 is identity-confirmed but its coordinate-bearing individual record was not retrieved. No production coordinates or map pins were changed."
+}

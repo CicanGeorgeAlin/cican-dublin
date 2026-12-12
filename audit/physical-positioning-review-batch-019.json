@@ -1,0 +1,234 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-019",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Five further NIAH records selected from the latest official-footprint boundary/outside review queue.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "coordinate_method": "NIAH individual-page coordinate pairs are provisionally interpreted as EPSG:29902 because the pages do not state a CRS. Fingal Thatch Project coordinate is explicitly ITM (EPSG:2157). Transforms use easting/northing axis order and WGS84 geodesic distance. NIAH's official download page confirms several coordinate formats are supplied; CSV/GIS metadata is required to settle any page-coordinate CRS. Footprint centroids and boundaries are review aids only."
+  },
+  "records": [
+    {
+      "registration_number": "11343015",
+      "archive_id": "DUB-INF-0149",
+      "catalogue_title": "Dublin Road, Swords — c.1890 cast-iron water pump and stone trough",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.45496,
+        "longitude": -6.222785
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11343015",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11343015/dublin-road-townparks-ns-by-swords-co-dublin",
+        "source_detail": "NIAH identifies a c.1890 cast-iron water pump, now missing parts, with a cast-iron plaque bearing the Tonge and Taggart insignia and a freestanding cut-stone trough to its left. Published coordinate pair 318103,246456.",
+        "raw_coordinates": {
+          "easting": 318103,
+          "northing": 246456,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.455146354,
+          "longitude": -6.222837173,
+          "distance_to_current_catalogue_point_m": 21
+        }
+      },
+      "independent_authority_evidence": {
+        "source": "Fingal Sustainable Swords Town Health Check Technical Appendix (2021)",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-09/swords-town-health-check-technical-appendix-final-27.09.21.pdf",
+        "source_detail": "Fingal's heritage inventory lists NIAH 11343015 as 'Water Pump, Church Road' and describes the same cast-iron pump with Tonge and Taggart plaque and freestanding cut-stone trough. This conflicts with the NIAH page/catalogue address 'Dublin Road'. The Council map identifies the NIAH registration in the Church Road/Swords heritage context, but no exact ITM coordinate was retrieved."
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 60080,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Church Road, Swords",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 19.4,
+        "centroid_distance_m_review_only": 201.2,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.4567634171,
+          "longitude": -6.2230292998
+        },
+        "note": "The matched polygon is an unnamed building footprint with Church Road address; its centroid is over 200 m away and is not suitable for a freestanding pump. Resolve the physical pump and trough, not the building centroid."
+      },
+      "assessment": "HIGH_PRIORITY_ADDRESS_LOCALITY_CONFLICT_DUBLIN_ROAD_VS_CHURCH_ROAD; NIAH_PAGE_TRANSFORM_APPROX_21M_FROM_CURRENT_POINT; PUMP_MICROFEATURE_NOT_A_BUILDING_FOOTPRINT_TARGET",
+      "recommended_action": "Retain current point provisionally. Field-check the Tonge and Taggart plaque and stone trough; compare Dublin Road and Church Road references against original NIAH/Fingal maps. Record GPS at pump base and separately at trough if treated as a distinct object. Do not use the unrelated footprint centroid.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11214004",
+      "archive_id": "DUB-BLD-0668",
+      "catalogue_title": "Inistioge — detached house, Brownsbarn",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.297194,
+        "longitude": -6.421055
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11214004",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11214004/inistioge-brownsbarn-dublin",
+        "source_detail": "NIAH identifies a detached three-bay single-storey house c.1910 with timber sash windows, roughcast rendered walls, central recessed porch with glazed timber door, hipped slate roof and two rendered chimney stacks. A west-side single-storey flat-roofed extension dates c.1950. NIAH publishes coordinate pair 305311,228549.",
+        "raw_coordinates": {
+          "easting": 305311,
+          "northing": 228549,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.2970235633,
+          "longitude": -6.4212819248,
+          "distance_to_current_catalogue_point_m": 24.3
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56508,
+        "matched_footprint_name": "Inistioge",
+        "matched_footprint_address": "No address populated in service",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 18.9,
+        "centroid_distance_m_review_only": 37.3,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.2968858996,
+          "longitude": -6.421277238
+        },
+        "note": "The matched footprint name agrees with NIAH but has no address. Current point is approximately 18.9 m outside its boundary; NIAH provisional page coordinate is approximately 24.3 m from current point."
+      },
+      "assessment": "NIAH_IDENTITY_AND_NAMED_FOOTPRINT_AGREE; CURRENT_POINT_APPROX_24.3M_FROM_PROVISIONAL_PAGE_COORDINATE; CRS_AND_EXACT_ENTRANCE_REFERENCE_UNRESOLVED",
+      "recommended_action": "Retain current point provisionally. Confirm the named Inistioge house against the detached three-bay description and west-side extension. Obtain authoritative CSV/GIS coordinate metadata and field GPS at the central recessed porch before considering any point change.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11323005",
+      "archive_id": "DUB-BLD-0835",
+      "catalogue_title": "Lusk Community Hall (former Carnegie Free Library)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.528974,
+        "longitude": -6.170882
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11323005",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11323005/lusk-community-hall-the-green-greatcommon-lusk-fingal",
+        "source_detail": "NIAH identifies the former Lusk Carnegie Free Library, built 1908, now used as a community hall. The detached gable-fronted single-bay building has a recessed entrance bay to the right and a c.1997 extension to the left. The carved limestone tablet above the timber door bears the inscription 'Carnegie Free Library 1908'. NIAH publishes coordinate pair 321326,254777.",
+        "raw_coordinates": {
+          "easting": 321326,
+          "northing": 254777,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.5291390849,
+          "longitude": -6.1711317127,
+          "distance_to_current_catalogue_point_m": 24.7
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 59832,
+        "matched_footprint_name": "Lusk Community Hall",
+        "matched_footprint_address": "The Green, Lusk",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 18.3,
+        "centroid_distance_m_review_only": 15.6,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.5289873446,
+          "longitude": -6.1711163578
+        },
+        "note": "The named footprint identifies the correct community hall. Current point is about 18.3 m outside footprint; provisional NIAH coordinate is about 24.7 m from current point."
+      },
+      "assessment": "ASSET_IDENTITY_STRONGLY_CORROBORATED_BY_NIAH_AND_NAMED_FOOTPRINT; CURRENT_POINT_APPROX_24.7M_FROM_PROVISIONAL_PAGE_COORDINATE; COMPONENT_REFERENCE_UNRESOLVED",
+      "recommended_action": "Retain current point provisionally. Field-check original 1908 library block, right-hand recessed entrance bay and inscribed limestone tablet. Do not move to extension or polygon centroid without deciding whether archive point denotes original library entrance or whole building.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11324005",
+      "archive_id": "DUB-BLD-3756",
+      "catalogue_title": "Sandy Road — thatched house (NIAH 11324005)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.521541,
+        "longitude": -6.10165
+      },
+      "official_niah_evidence": {
+        "source": "Fingal Thatch Project 2022, record FCC-TS-24, cross-referencing NIAH 11324005; NIAH Survey listing",
+        "source_urls": [
+          "https://www.fingal.ie/sites/default/files/2023-02/Fingal%20Thatch%20Project%202022_Report.pdf",
+          "https://www.buildingsofireland.ie/search-vernacular-thatch-building-surveys/?county=&query=&search_page=11&thatch=truthy"
+        ],
+        "source_detail": "Fingal's field survey explicitly records NIAH 11324005, RPS 271, and ITM east 725900.6829, north 754082.8923. It describes a north-facing detached direct-entry three-bay single-storey thatched house fronting Sandy Road, with wheaten-straw roof, brick chimneystacks at each end, 3-over-6 sash windows and rubble-stone east gable. The report includes a field photograph and calls it one of the last five remaining buildings with intact early thatched roofs in Rush.",
+        "raw_coordinates": {
+          "easting": 725900.6829,
+          "northing": 754082.8923,
+          "crs": "EPSG:2157 ITM, explicitly identified by Fingal report"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:2157",
+          "latitude": 53.5216154011,
+          "longitude": -6.1013264273,
+          "distance_to_current_catalogue_point_m": 23
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprints_object_id": 59874,
+        "matched_footprint_name": "Unnamed footprint",
+        "matched_footprint_address": "Sandy Road, Rush",
+        "point_polygon_relation": "OUTSIDE",
+        "nearest_boundary_distance_m_review_only": 17.4,
+        "centroid_distance_m_review_only": 22,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.521589439,
+          "longitude": -6.1013278253
+        },
+        "note": "Fingal explicit ITM point and footprint centroid are close, but both are about 23 m from current archive point. Authority survey includes a ground-level photograph."
+      },
+      "assessment": "EXPLICIT_FINGAL_ITM_COORDINATE_AND_FIELD_SURVEY_PHOTOGRAPH; PROVISIONAL_TRANSFORM_APPROX_23M_FROM_CURRENT_POINT; HIGH_VALUE_FIELD_VERIFICATION_CANDIDATE",
+      "recommended_action": "Retain current point pending controlled review. Compare Fingal survey photograph and ITM point with current catalogue location and NIAH map. Field-check north-facing front elevation and record GPS at entrance/frontage. Preserve as a distinct thatched-house registration.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11204047",
+      "archive_id": "DUB-BLD-0591",
+      "catalogue_title": "Finnstown House — former gate lodge (NIAH 11204047)",
+      "current_catalogue_point_wgs84": {
+        "latitude": 53.339996,
+        "longitude": -6.453175
+      },
+      "official_niah_evidence": {
+        "source": "NIAH individual record 11204047",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11204047/finnstown-house-adamstown-road-finnstown-dublin",
+        "source_detail": "Although the NIAH page heading is 'Finnstown House', survey data explicitly records original use as Gate lodge and describes a detached three-bay single-storey former gate lodge c.1860, now a private house. It has a foliage-covered smooth-rendered façade, segmental-arched west window with Y-tracery, hipped slate roof and central chimney. It sits inside an entrance screen with gate piers surmounted by eagles, pedestrian gateways and wrought-iron gates. Published coordinates 303080,233285.",
+        "raw_coordinates": {
+          "easting": 303080,
+          "northing": 233285,
+          "crs": "Unstated on individual page; EPSG:29902 interpretation provisional"
+        },
+        "provisional_transform": {
+          "assumed_crs": "EPSG:29902",
+          "latitude": 53.3399993617,
+          "longitude": -6.4531909772,
+          "distance_to_current_catalogue_point_m": 1.1
+        }
+      },
+      "footprint_context": {
+        "matched_footprint_count": 1,
+        "matched_footprint_object_id": 56238,
+        "matched_footprint_name": "Finnstown House Gate Lodge",
+        "matched_footprint_address": "R120, Finnstown",
+        "point_polygon_relation": "INSIDE",
+        "nearest_boundary_distance_m_review_only": 3.1,
+        "centroid_distance_m_review_only": 2.1,
+        "centroid_wgs84_review_only": {
+          "latitude": 53.340003528,
+          "longitude": -6.4532033468
+        },
+        "note": "NIAH page transform is about 1.1 m from current point. Matched footprint is explicitly named Finnstown House Gate Lodge and current point is inside it. Principal country house is separate NIAH registration 11204046."
+      },
+      "assessment": "POSITION_STRONGLY_CORROBORATED; CATALOGUE_TITLE_AMBIGUOUS_AND_SHOULD_IDENTIFY_GATE_LODGE; DISTINCT_FROM_PRINCIPAL_HOUSE_REGISTRATION_11204046",
+      "recommended_action": "Retain current point. Propose controlled catalogue title clarification to 'Finnstown House — former gate lodge' while preserving original NIAH heading in source metadata. Keep registration 11204047 separate from principal house 11204046. Field-check lodge and entrance screen.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "Five additional records reviewed. Finnstown former gate lodge 11204047 is strongly corroborated (NIAH page transformation about 1.1 m from current point and named footprint contains the point), while catalogue title should distinguish it from principal country house 11204046. Rush thatched house has explicit Fingal ITM and field-photograph evidence about 23 m from current point. Lusk Community Hall and Inistioge each have provisional NIAH page coordinate offsets of about 25 m. Swords pump 11343015 has a material Dublin Road vs Church Road locality conflict and a non-applicable building-footprint match. No production coordinates or pins changed."
+}

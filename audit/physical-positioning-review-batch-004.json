@@ -1,0 +1,83 @@
+{
+  "batch_id": "PHYSICAL-POSITIONING-REVIEW-004",
+  "project": "CICAN DUBLIN",
+  "created_at": "2026-11-29",
+  "scope": "Three additional outside-footprint records reviewed using official NIAH pages, Fingal heritage records and a published cultural-heritage assessment.",
+  "safety": {
+    "production_coordinates_changed": false,
+    "map_pins_changed": false,
+    "field_gps_verified_by_founder": false,
+    "coordinate_promotions": false,
+    "rule": "A published coordinate is evidence, not automatic ground truth. Preserve coordinate provenance and source conflicts; do not silently replace production points."
+  },
+  "records": [
+    {
+      "registration_number": "11335020",
+      "archive_title": "Murray's Bridge, Balheary",
+      "asset_form": "Bridge",
+      "current_catalogue_point_wgs84": {"latitude": 53.484294, "longitude": -6.242232},
+      "independent_evidence": {
+        "source": "Greater Dublin Drainage, Alternative Sites Assessment Phase Two — Cultural Heritage Assessment, Appendix 6.14.2",
+        "source_url": "https://www.ringsendwwtpupgrade.ie/sites/default/files/docs/greater-drainage-dublin/alternative-sites-assessment-phase2/Appendix-6_Cultural-Heritage-Assessment.pdf",
+        "source_detail": "The assessment explicitly identifies NIAH 11335020 as Murrays Bridge, Balheary Road, Balheary, and publishes NGR 316729, 249669. Treating NGR as Irish Grid / EPSG:29903 gives approximately 53.484307, -6.242318, about 5.9 m from the current archive point. The report also describes the double-span granite bridge and associates it with RPS 373.",
+        "raw_coordinates": {"easting": 316729, "northing": 249669, "crs": "NGR; EPSG:29903 interpretation"},
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.4843068, "longitude": -6.2423181, "distance_to_catalogue_point_m": 5.9}
+      },
+      "conflicting_evidence": {
+        "source": "NIAH individual record 11335020",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11335020/murrays-bridge-balheary-co-dublin",
+        "niah_page_coordinates": "318381, 247123",
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.461074, "longitude": -6.218404},
+        "note": "The NIAH page coordinate transforms to almost exactly the current archive point for a different NIAH asset, 11335016, 38–40 North Street, Swords (53.461085, -6.218444). This suggests a possible coordinate-copy or record-association error in the individual NIAH page. The coordinate CRS metadata on that page is not explicitly stated."
+      },
+      "assessment": "CURRENT_POINT_STRONGLY_CORROBORATED_BY_COORDINATE_BEARING_HERITAGE_ASSESSMENT; NIAH_PAGE_COORDINATE_SUSPECT",
+      "recommended_action": "Retain the current archive point provisionally. Flag the NIAH individual-page coordinate for source-owner clarification and preserve the 2012 assessment coordinate as independent corroboration. Do not use building-footprint centroid comparison for this bridge. Field-check the bridge deck and both river spans before exact-location promotion.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11358047",
+      "archive_title": "Sutton milestone, Dublin Road, Burrow",
+      "asset_form": "Milestone / roadside micro-feature",
+      "current_catalogue_point_wgs84": {"latitude": 53.389094, "longitude": -6.114544},
+      "independent_evidence": {
+        "source": "Fingal County Council, Record of Protected Structures, RPS 0550",
+        "source_url": "https://www.fingal.ie/sites/default/files/2023-04/Fingal%20Development%20Plan%202023-2029%20%20-%20APPENDICES%20-%20Interim%20Publication.pdf",
+        "source_detail": "Fingal identifies a 19th-century cast-iron milestone in the boundary wall of 'Ominica' / 'Omnicia', No. 127 Dublin Road, Burrow, Sutton. This is address-level and feature-description evidence; the schedule does not publish coordinates."
+      },
+      "conflicting_evidence": {
+        "source": "NIAH individual record 11358047",
+        "source_url": "https://www.buildingsofireland.ie/buildings-search/building/11358047/dublin-road-burrow-co-by-howth-ed-sutton-dublin",
+        "niah_page_coordinates": "324918, 239225",
+        "provisional_transform": {"assumed_crs": "EPSG:29903", "latitude": 53.388642, "longitude": -6.123168, "distance_to_catalogue_point_m": 574.1},
+        "note": "The NIAH record describes the cast-iron milestone, granite surround and inscription 'P.O/Dublin/7/Howth/2'. Its published coordinate is about 574 m from the current archive point when provisionally interpreted as Irish Grid. The page does not explicitly state the coordinate reference system."
+      },
+      "assessment": "ADDRESS_LEVEL_LOCAL_AUTHORITY_EVIDENCE; EXACT_MICRO_FEATURE_POSITION_UNRESOLVED; NIAH_COORDINATE_CONFLICT",
+      "recommended_action": "Do not move the pin to the transformed NIAH page coordinate or retain the current point as exact. Locate No. 127 Dublin Road / the historic boundary wall using authoritative address mapping, then identify the actual stone and granite surround in current imagery or by safe field GPS. Keep the existing point provisional until the stone itself is identified.",
+      "field_verification_required": true
+    },
+    {
+      "registration_number": "11343021",
+      "archive_title": "Saint Finian's Roman Catholic Church, Swords",
+      "asset_form": "Church",
+      "current_catalogue_point_wgs84": {"latitude": 53.453216, "longitude": -6.240855},
+      "independent_evidence": {
+        "source": "Fingal County Council planning material — Mooretown Community and Social Infrastructure Report",
+        "source_url": "https://consult.fingal.ie/en/system/files/materials/34996/Mooretown_Social%20Infrastructure%20Report_Final.pdf",
+        "source_detail": "The report identifies St Finian's Church at River Valley Heights, Swords, as a Catholic church. Other Fingal planning records identify the River Valley Parish church and its planning site. These sources corroborate the church identity and locality but do not publish an independent coordinate for NIAH 11343021."
+      },
+      "additional_evidence": {
+        "source": "Fingal County Council Cultural Heritage Risk Assessment, Heritage Risk Register",
+        "source_url": "https://www.fingal.ie/sites/default/files/2021-07/fingal-cultural-heritage-risk-assessment-report_1.pdf",
+        "source_detail": "The risk register independently identifies NIAH 11343021 as Saint Finian's Roman Catholic Church; no exact coordinate is supplied in the cited entry."
+      },
+      "footprint_evidence": {
+        "nearest_footprint_centroid_distance_m": 690.0,
+        "note": "The matched building-footprint centroid is displaced from the current point, but a centroid is not an authoritative church entrance or building point. No coordinate-bearing source found in this batch resolves the discrepancy."
+      },
+      "assessment": "IDENTITY_AND_LOCALITY_CORROBORATED; POSITION_UNRESOLVED",
+      "recommended_action": "Keep the current point unchanged but unverified. Seek the church's exact building footprint and coordinate-bearing planning/site drawings or an authoritative Fingal GIS feature. Confirm that the mapped church is the NIAH-registered structure rather than a nearby parish facility before proposing a correction.",
+      "field_verification_required": true
+    }
+  ],
+  "batch_conclusion": "The Murray's Bridge review provides strong independent support for the current archive point and a specific reason to question the NIAH page coordinate. The Sutton milestone has a local-authority address description but still needs the actual stone located. Saint Finian's identity and River Valley locality are corroborated, but its coordinate remains unresolved. No production coordinates or pins were changed."
+}

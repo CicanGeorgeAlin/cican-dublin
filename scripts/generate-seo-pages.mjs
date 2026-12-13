@@ -4,6 +4,8 @@ import path from "node:path";
 const ROOT = process.cwd();
 const BASE = "https://cicangeorgealin.github.io/cican-dublin";
 const objects = JSON.parse(fs.readFileSync(path.join(ROOT, "data/niah-registered-objects.json"), "utf8"));
+// Keep the master NIAH dataset intact while excluding the Silver Penny site from public SEO pages and the sitemap.
+const PUBLIC_EXPERIENCE_EXCLUDED_IDS = new Set(["DUB-BLD-6106"]);
 const visualData = JSON.parse(fs.readFileSync(path.join(ROOT, "data/visual-assets.json"), "utf8"));
 const sources = JSON.parse(fs.readFileSync(path.join(ROOT, "data/sources.json"), "utf8"));
 const sourceById = new Map(sources.map(source => [source.id, source]));
@@ -21,6 +23,7 @@ fs.mkdirSync(placesDir, { recursive: true });
 
 for (const record of objects) {
   const id = compact(record.id);
+  if (PUBLIC_EXPERIENCE_EXCLUDED_IDS.has(id)) continue;
   if (!/^[A-Z0-9-]+$/.test(id)) throw new Error("Unsafe archive ID: " + id);
   const url = BASE + "/places/" + encodeURIComponent(id) + ".html";
   const rawTitleName = compact(record.name);
@@ -99,10 +102,10 @@ const urls = [
   { loc: BASE + "/" },
   { loc: BASE + "/archive.html" },
   { loc: BASE + "/about.html" },
-  ...objects.map(record => ({ loc: BASE + "/places/" + encodeURIComponent(record.id) + ".html" }))
+  ...objects.filter(record => !PUBLIC_EXPERIENCE_EXCLUDED_IDS.has(record.id)).map(record => ({ loc: BASE + "/places/" + encodeURIComponent(record.id) + ".html" }))
 ];
 const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map(item => '  <url><loc>' + item.loc + '</loc></url>').join("\n") +
   '\n</urlset>\n';
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), sitemap, "utf8");
-console.log("Generated " + objects.length + " NIAH-registered place pages and a sitemap with " + urls.length + " URLs.");
+console.log("Generated " + (objects.length - PUBLIC_EXPERIENCE_EXCLUDED_IDS.size) + " public NIAH place pages (one deliberately excluded) and a sitemap with " + urls.length + " URLs.");

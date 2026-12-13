@@ -4,7 +4,7 @@ const DATA_URL="../data/niah-registered-objects.json";
 const SOURCES_URL="../data/sources.json";
 const VISUALS_URL="../data/visual-assets.json";
 // Deliberate public-experience exclusion: The Silver Penny occupies the former 12B Lower Abbey Street bank (NIAH 50010288). Keep the source record in the master dataset; omit it from the interactive experience.
-const EXPERIENCE_EXCLUDED_IDS=new Set(["DUB-BLD-6106"]);
+const EXPERIENCE_EXCLUDED_IDS=new Set(["DUB-BLD-1197","DUB-BLD-6106"]);
 const $=id=>document.getElementById(id);
 const state={records:[],sources:[],sourceById:new Map(),visualById:new Map(),archivePhotoById:new Map(),founderPhotoRequests:new Map(),archiveLookups:new Set(),filtered:[],markers:new Map(),geojson:null,mapReady:false,selected:null,mode:"map",nearbyOrigin:null,nearbyActive:false,saved:new Set((()=>{try{const value=JSON.parse(localStorage.getItem("cican-map-saved")||"[]");return Array.isArray(value)?value.filter(x=>typeof x==="string"):[]}catch{return[]}})()),map:null,userMarker:null,locationWatchId:null,locationTracking:false,locationAnimationFrame:null,locationLastFix:null,locationSessionSamples:[],locationMotion:null,locationLastFrame:0,navigationLastRerouteAt:0,navigationRerouting:false,navigationCameraFollow:true,navigationHeadingUp:false,navigationDeviceHeading:null,navigationOrientationHandler:null,navigationOrientationEvent:null,navigationCameraFrame:null,navigationCameraLastBearing:null,navigationCameraLastCenter:null,locationDisplayFix:null,locationLastRenderPoint:null,navigationCurrentManeuver:0,returnFocus:null,photoViewerReturnFocus:null};
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

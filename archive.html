@@ -685,7 +685,7 @@ $("#pagination").addEventListener("click",event=>{const button=event.target.clos
 Promise.all(["niah-registered-objects","sources","visual-assets","research"].map(name=>fetch("./data/"+name+".json").then(response=>{if(!response.ok)throw Error("Could not load "+name+" catalogue (HTTP "+response.status+")");return response.json()}))).then(([objectData,sourceData,visualData,researchData])=>{
  if(!Array.isArray(objectData)||!Array.isArray(sourceData)||!visualData||!Array.isArray(visualData.records)||!Array.isArray(researchData))throw Error("The archive data format is invalid.");
  // Keep the full NIAH source dataset intact, but exclude the Silver Penny building from the public experience.
- objects=objectData.filter(record=>!["DUB-BLD-1197","DUB-BLD-6106"].includes(record.id));sources=sourceData;visualAssets=visualData;researchItems=researchData;renderResearch();
+ objects=objectData.filter(record=>record.id!=="DUB-BLD-1197");sources=sourceData;visualAssets=visualData;researchItems=researchData;renderResearch();
  const districts=[...new Set(objects.map(r=>r.district).filter(Boolean))].sort();
  const categories=[...new Set(objects.map(r=>r.category).filter(Boolean))].sort();
  $("#districtFilter").innerHTML='<option value="">All districts</option>'+districts.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join("");

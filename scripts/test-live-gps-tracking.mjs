@@ -19,6 +19,7 @@ function makeHarness() {
     hidden: true,
     dataset: {},
     setAttribute() {},
+    removeAttribute() {},
     querySelector(selector) {
       if (selector === ".live-location-coords") return { set textContent(value) { coords.coordinates = value; } };
       if (selector === ".live-location-accuracy") return { set textContent(value) { coords.accuracy = value; } };
@@ -203,7 +204,7 @@ test("temporary GPS timeouts and unavailable fixes keep the watch active", () =>
   h.callbacks.error({ code: 3 });
   assert.equal(h.state.locationTracking, true, "a timeout must not cancel the GPS watch");
   assert.deepEqual(h.calls.clearWatch, [], "temporary timeout must not clear the watch");
-  assert.match(h.status.textContent, /STILL SEARCHING FOR A FIX/);
+  assert.match(h.status.textContent, /KEEPING GPS WATCH ACTIVE/);
 
   h.callbacks.error({ code: 2 });
   assert.equal(h.state.locationTracking, true, "temporary position-unavailable errors must not cancel the GPS watch");

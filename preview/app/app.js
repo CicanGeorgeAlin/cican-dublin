@@ -263,7 +263,7 @@ async function start(){
   $("catalogue-status").textContent=requestedDestination&&state.records.some(record=>record.id===requestedDestination)
    ?state.records.length+" ARCHIVE RECORDS CONNECTED · DESTINATION LOADED"
    :state.records.length+" ARCHIVE RECORDS CONNECTED";
-  loadOptionalArchiveMetadata();
+  loadOptionalArchiveMetadata().catch(error=>console.warn("Optional archive metadata processing failed",error));
   setTimeout(()=>{if(!document.hidden)startArchivePhotoDiscovery();},10000);
  }catch(error){
   $("catalogue-status").textContent="ARCHIVE CONNECTION FAILED";

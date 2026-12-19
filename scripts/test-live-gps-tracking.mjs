@@ -9,7 +9,7 @@ const css = fs.readFileSync(new URL("../preview/app/app.css", import.meta.url), 
 
 function makeHarness() {
   const callbacks = {};
-  const calls = { watchOptions: null, clearWatch: [], mapMoves: [], markerPositions: [], markerRemoved: false };
+  const calls = { watchOptions: null, currentPositionOptions: null, clearWatch: [], mapMoves: [], markerPositions: [], markerRemoved: false };
   let now = 1000;
   let nextFrameId = 0;
   const frames = new Map();

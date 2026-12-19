@@ -33,12 +33,12 @@ test("all NIAH map points have valid coordinates and resolvable source reference
 
 test("the actual map GeoJSON builder includes the complete master archive, including non-NIAH discoveries", () => {
   assert.match(app, /const DATA_URL="\.\.\/data\/objects\.json"/, "the live map must load the complete master archive");
-  const validPointLine = app.split("\\n").find(line => line.startsWith("const isValidPoint="));
-  const featureLine = app.split("\\n").find(line => line.startsWith("function featureCollection("));
+  const validPointLine = app.split("\n").find(line => line.startsWith("const isValidPoint="));
+  const featureLine = app.split("\n").find(line => line.startsWith("function featureCollection("));
   assert.ok(validPointLine, "map's actual isValidPoint helper must exist");
   assert.ok(featureLine, "map's actual featureCollection builder must exist");
   const sandbox = {};
-  vm.runInNewContext(validPointLine + "\\n" + featureLine + "\\nglobalThis.buildFeatureCollection = featureCollection;", sandbox);
+  vm.runInNewContext(validPointLine + "\n" + featureLine + "\\nglobalThis.buildFeatureCollection = featureCollection;", sandbox);
   const publicMaster = master.filter(row => row.id !== "DUB-BLD-6106");
   const validMaster = publicMaster.filter(row => Number.isFinite(Number(row.latitude)) && Number.isFinite(Number(row.longitude)) && Math.abs(Number(row.latitude)) <= 90 && Math.abs(Number(row.longitude)) <= 180);
   const started = performance.now();

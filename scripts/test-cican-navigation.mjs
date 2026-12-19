@@ -31,7 +31,8 @@ test("archive place details use CICAN walking navigation, not Google Maps handof
   assert.doesNotMatch(app, /google\.com\/maps\/dir\//);
   assert.match(html, /id="navigation-panel"/);
   assert.match(html, /id="locate-button"/);
-  assert.match(app, /new URLSearchParams\(location\.search\)\.get\("destination"\)/);
+  assert.match(app, /const urlParams=new URLSearchParams\(location\.search\)/);
+  assert.match(app, /urlParams\.get\("destination"\)/);
 });
 
 test("walking route requests use live GPS origin and archived destination with pedestrian costing", () => {

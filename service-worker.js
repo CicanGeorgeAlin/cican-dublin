@@ -1,4 +1,4 @@
-const CACHE="cican-dublin-root-v38";
+const CACHE="cican-dublin-root-v39";
 const CACHE_PREFIX="cican-dublin-root-";
 const SHELL=[
   "./",
@@ -8,7 +8,7 @@ const SHELL=[
   "./preview/app/app.js",
   "./preview/manifest.webmanifest",
   "./preview/assets/favicon.svg",
-  "./data/niah-registered-objects.json",
+  "./data/objects.json",
   "./data/sources.json",
   "./data/visual-assets.json",
 ];

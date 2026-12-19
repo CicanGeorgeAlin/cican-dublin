@@ -56,6 +56,11 @@ function makeHarness() {
   }
   const navigator = {
     geolocation: {
+      getCurrentPosition(success, error, options) {
+        callbacks.currentPositionSuccess = success;
+        callbacks.currentPositionError = error;
+        calls.currentPositionOptions = options;
+      },
       watchPosition(success, error, options) {
         callbacks.success = success;
         callbacks.error = error;
@@ -105,8 +110,11 @@ test("live GPS starts high-accuracy watch, updates marker/readout, and stops cle
   assert.equal(h.state.locationTracking, true);
   assert.equal(h.state.locationWatchId, 17);
   assert.equal(h.calls.watchOptions.enableHighAccuracy, true);
-  assert.equal(h.calls.watchOptions.maximumAge, 15000);
-  assert.equal(h.calls.watchOptions.timeout, 60000);
+  assert.equal(h.calls.currentPositionOptions.enableHighAccuracy, true);
+  assert.equal(h.calls.currentPositionOptions.maximumAge, 0);
+  assert.equal(h.calls.currentPositionOptions.timeout, 25000);
+  assert.equal(h.calls.watchOptions.maximumAge, 0);
+  assert.equal(h.calls.watchOptions.timeout, 45000);
   assert.equal(h.button.attrs["aria-pressed"], "true");
   assert.match(h.status.textContent, /WAITING FOR LIVE GPS FIX/);
 

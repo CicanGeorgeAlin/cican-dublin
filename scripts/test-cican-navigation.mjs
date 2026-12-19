@@ -69,8 +69,8 @@ test("Valhalla polyline6 decoder accurately restores route coordinates", () => {
 });
 
 test("app cache is refreshed for the navigation release", () => {
-  assert.match(sw, /cican-dublin-app-v76/);
-  assert.match(rootSw, /cican-dublin-root-v36/);
+  assert.match(sw, /cican-dublin-app-v79/);
+  assert.match(rootSw, /cican-dublin-root-v39/);
   assert.ok(rootSw.includes("const isAppAsset=/\\.(css|js)$/i.test(url.pathname);"));
   assert.match(rootSw, /if\(isArchiveData\|\|isNavigation\|\|isAppAsset\)/);
 });
@@ -146,7 +146,7 @@ test("one-tap WALK THERE immediately switches to full-map navigation without a m
   assert.match(app,/discovery\.hidden=true/);
   assert.match(app,/if\(nav\)nav\.hidden=false/);
   assert.match(app,/if\(reopen\)reopen\.hidden=true/);
-  assert.match(app,/maximumAge:15000,timeout:60000/);
+  assert.match(app,/maximumAge:0,timeout:45000/);
 });
 
 test("walking navigation uses shorter camera transitions for faster perceived response",()=>{

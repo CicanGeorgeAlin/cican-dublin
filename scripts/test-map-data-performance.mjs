@@ -40,7 +40,7 @@ test("the actual map GeoJSON builder includes the complete master archive, inclu
   const sandbox = {};
   vm.runInNewContext(validPointLine + "\n" + featureLine + "\nglobalThis.buildFeatureCollection = featureCollection;", sandbox);
   const publicMaster = master.filter(row => row.id !== "DUB-BLD-6106");
-  const validMaster = publicMaster.filter(row => Number.isFinite(Number(row.latitude)) && Number.isFinite(Number(row.longitude)) && Math.abs(Number(row.latitude)) <= 90 && Math.abs(Number(row.longitude)) <= 180);
+  const validMaster = publicMaster.filter(row => row.latitude !== null && row.latitude !== "" && row.longitude !== null && row.longitude !== "" && Number.isFinite(Number(row.latitude)) && Number.isFinite(Number(row.longitude)) && Math.abs(Number(row.latitude)) <= 90 && Math.abs(Number(row.longitude)) <= 180);
   const started = performance.now();
   const geojson = sandbox.buildFeatureCollection(publicMaster);
   const elapsedMs = performance.now() - started;

@@ -38,7 +38,7 @@ test("the actual map GeoJSON builder includes the complete master archive, inclu
   assert.ok(validPointLine, "map's actual isValidPoint helper must exist");
   assert.ok(featureLine, "map's actual featureCollection builder must exist");
   const sandbox = {};
-  vm.runInNewContext(validPointLine + "\n" + featureLine + "\\nglobalThis.buildFeatureCollection = featureCollection;", sandbox);
+  vm.runInNewContext(validPointLine + "\n" + featureLine + "\nglobalThis.buildFeatureCollection = featureCollection;", sandbox);
   const publicMaster = master.filter(row => row.id !== "DUB-BLD-6106");
   const validMaster = publicMaster.filter(row => Number.isFinite(Number(row.latitude)) && Number.isFinite(Number(row.longitude)) && Math.abs(Number(row.latitude)) <= 90 && Math.abs(Number(row.longitude)) <= 180);
   const started = performance.now();

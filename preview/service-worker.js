@@ -1,7 +1,8 @@
 const CACHE="cican-dublin-app-v79";
 const CACHE_PREFIX="cican-dublin-app-";
-const SHELL=["./app.html","./app/app.css","./app/app.js","./manifest.webmanifest","../data/objects.json","../data/sources.json","../data/visual-assets.json","./assets/favicon.svg"];
-const SHELL_PATHS=new Set(SHELL.map(path=>new URL(path,self.registration.scope).pathname));
+const SHELL=["./app.html","./app/app.css","./app/app.js","./manifest.webmanifest","./assets/favicon.svg"];
+const DATA_ASSETS=["../data/objects.json","../data/sources.json","../data/visual-assets.json"];
+const SHELL_PATHS=new Set([...SHELL,...DATA_ASSETS].map(path=>new URL(path,self.registration.scope).pathname));
 
 self.addEventListener("install",event=>{
   event.waitUntil(

@@ -1,4 +1,4 @@
-const CACHE="cican-dublin-root-v38";
+const CACHE="cican-dublin-root-v39";
 const CACHE_PREFIX="cican-dublin-root-";
 const SHELL=[
   "./",
@@ -8,11 +8,13 @@ const SHELL=[
   "./preview/app/app.js",
   "./preview/manifest.webmanifest",
   "./preview/assets/favicon.svg",
-  "./data/niah-registered-objects.json",
+];
+const DATA_ASSETS=[
+  "./data/objects.json",
   "./data/sources.json",
   "./data/visual-assets.json",
 ];
-const SHELL_PATHS=new Set(SHELL.map(path=>new URL(path,self.registration.scope).pathname));
+const SHELL_PATHS=new Set([...SHELL,...DATA_ASSETS].map(path=>new URL(path,self.registration.scope).pathname));
 const HOME_URL=new URL("./",self.registration.scope).toString();
 const INDEX_URL=new URL("./index.html",self.registration.scope).toString();
 

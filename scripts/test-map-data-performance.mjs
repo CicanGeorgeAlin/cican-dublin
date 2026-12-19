@@ -31,27 +31,33 @@ test("all NIAH map points have valid coordinates and resolvable source reference
   assert.equal(incorrectlyClassified.length, 0, "all official NIAH map coordinates must be explicitly marked SOURCE_DERIVED with the national dataset as their source");
 });
 
-test("the actual map GeoJSON builder can represent the complete public NIAH catalogue", () => {
+test("the actual map GeoJSON builder includes the complete master archive, including non-NIAH discoveries", () => {
+  assert.match(app, /const DATA_URL="\.\.\/data\/objects\.json"/, "the live map must load the complete master archive");
   const validPointLine = app.split("\n").find(line => line.startsWith("const isValidPoint="));
   const featureLine = app.split("\n").find(line => line.startsWith("function featureCollection("));
   assert.ok(validPointLine, "map's actual isValidPoint helper must exist");
   assert.ok(featureLine, "map's actual featureCollection builder must exist");
   const sandbox = {};
   vm.runInNewContext(validPointLine + "\n" + featureLine + "\nglobalThis.buildFeatureCollection = featureCollection;", sandbox);
+  const publicMaster = master.filter(row => row.id !== "DUB-BLD-6106");
+  const validMaster = publicMaster.filter(row => row.latitude !== null && row.latitude !== "" && row.longitude !== null && row.longitude !== "" && Number.isFinite(Number(row.latitude)) && Number.isFinite(Number(row.longitude)) && Math.abs(Number(row.latitude)) <= 90 && Math.abs(Number(row.longitude)) <= 180);
   const started = performance.now();
-  const geojson = sandbox.buildFeatureCollection(niah);
+  const geojson = sandbox.buildFeatureCollection(publicMaster);
   const elapsedMs = performance.now() - started;
   const featureIds = new Set(geojson.features.map(feature => feature.properties.id));
-  const missingNiah = niah.filter(row => !featureIds.has(row.id));
+  const missingMaster = validMaster.filter(row => !featureIds.has(row.id));
+  const publicNiah = niah.filter(row => row.id !== "DUB-BLD-6106");
+  const missingNiah = publicNiah.filter(row => !featureIds.has(row.id));
   const bytes = Buffer.byteLength(JSON.stringify(geojson));
   assert.equal(geojson.type, "FeatureCollection");
-  assert.equal(missingNiah.length, 0, "every public NIAH record must reach the actual map GeoJSON");
-  assert.ok(geojson.features.length >= 7535, "the map must include at least all official NIAH points");
-  assert.ok(elapsedMs < 5000, "building map GeoJSON for the full NIAH catalogue must remain below five seconds");
+  assert.equal(missingMaster.length, 0, "every mapped master archive record must reach the actual map GeoJSON");
+  assert.equal(missingNiah.length, 0, "every non-excluded NIAH record must remain represented on the map");
+  assert.equal(geojson.features.length, validMaster.length, "all and only master records with valid coordinates must become map points");
+  assert.ok(geojson.features.length > 7535, "the map must include the additional non-NIAH discoveries, not only the NIAH subset");
+  assert.ok(elapsedMs < 5000, "building map GeoJSON for the full archive must remain below five seconds");
   assert.ok(bytes < 20 * 1024 * 1024, "map GeoJSON payload must remain below 20 MB");
   console.log("Map data: " + geojson.features.length + " features, " + bytes + " bytes, built in " + elapsedMs.toFixed(1) + " ms.");
 });
-
 test("large-map performance protections remain enabled", () => {
   assert.match(app, /cluster:true,clusterMaxZoom:14,clusterRadius:48/);
   assert.match(app, /\.slice\(0,28\)/, "DOM photo markers must remain capped at 28 visible records");

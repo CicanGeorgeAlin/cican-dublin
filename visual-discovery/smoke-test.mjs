@@ -3,11 +3,32 @@ import assert from "node:assert/strict";
 const niah = "https://services-eu1.arcgis.com/HyjXgkV6KGMSF3jt/ArcGIS/rest/services/NIAHBuildingsOpenData/FeatureServer/0/query";
 
 async function getJson(url, label) {
-  const response = await fetch(url, { headers: { "Accept": "application/json" } });
-  assert.equal(response.ok, true, label + " HTTP " + response.status);
-  const data = await response.json();
-  assert.equal(Boolean(data.error), false, label + " API error: " + JSON.stringify(data.error));
-  return data;
+  let lastError;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    try {
+      const response = await fetch(url, {
+        headers: {
+          "Accept": "application/json",
+          "User-Agent": "CICAN-Dublin-Visual-Discovery/1.0 (https://github.com/CicanGeorgeAlin/cican-dublin)"
+        },
+        signal: AbortSignal.timeout(20000)
+      });
+      if ([429, 500, 502, 503, 504].includes(response.status)) {
+        throw new Error(label + " temporary HTTP " + response.status);
+      }
+      assert.equal(response.ok, true, label + " HTTP " + response.status);
+      const data = await response.json();
+      const transient = ["cirrussearch-too-busy-error", "maxlag"].includes(data.error?.code);
+      if (transient) throw new Error(label + " temporary API response: " + data.error.code);
+      assert.equal(Boolean(data.error), false, label + " API error: " + JSON.stringify(data.error));
+      return data;
+    } catch (error) {
+      lastError = error;
+      if (attempt === 3) break;
+      await new Promise(resolve => setTimeout(resolve, 800 * (2 ** attempt)));
+    }
+  }
+  throw lastError;
 }
 
 const countUrl = new URL(niah);

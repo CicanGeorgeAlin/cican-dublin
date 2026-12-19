@@ -28,7 +28,7 @@ test("permanent place-page generator emits CICAN navigation, never Google direct
 });
 
 test("EVERY generated permanent place page has the correct navigation state", () => {
-  assert.equal(placeFiles.length, objects.length, "one generated page is required per archive record");
+  assert.equal(placeFiles.length, objects.filter(record => record.id !== "DUB-BLD-6106").length, "one generated page is required per publicly included NIAH archive record");
   const failures = [];
   let mapped = 0;
   let unmapped = 0;
@@ -54,7 +54,8 @@ test("EVERY generated permanent place page has the correct navigation state", ()
 
 test("CICAN map opens the requested archive record and starts native pedestrian routing", () => {
   assert.ok(mapHtml.includes('id="locate-button"'));
-  assert.ok(app.includes('new URLSearchParams(location.search).get("destination")'));
+  assert.ok(app.includes("const urlParams=new URLSearchParams(location.search);"));
+  assert.ok(app.includes('const requestedDestination=urlParams.get("destination");'));
   assert.ok(app.includes("openDetail(requestedRecord.id,false)"));
   assert.ok(app.includes('id="cican-walk-button"'));
   assert.ok(app.includes('walkButton.addEventListener("click",()=>requestWalkingNavigation(id))'));
@@ -68,6 +69,6 @@ test("CICAN map opens the requested archive record and starts native pedestrian 
 test("navigation release cache versions are present", () => {
   const sw = read("preview/service-worker.js");
   const rootSw = read("service-worker.js");
-  assert.ok(sw.includes("cican-dublin-app-v76"));
-  assert.ok(rootSw.includes("cican-dublin-root-v36"));
+  assert.ok(sw.includes("cican-dublin-app-v79"));
+  assert.ok(rootSw.includes("cican-dublin-root-v39"));
 });

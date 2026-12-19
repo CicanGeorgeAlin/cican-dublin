@@ -9,7 +9,7 @@ const css = fs.readFileSync(new URL("../preview/app/app.css", import.meta.url), 
 
 function makeHarness() {
   const callbacks = {};
-  const calls = { watchOptions: null, clearWatch: [], mapMoves: [], markerPositions: [], markerRemoved: false };
+  const calls = { watchOptions: null, currentPositionOptions: null, clearWatch: [], mapMoves: [], markerPositions: [], markerRemoved: false };
   let now = 1000;
   let nextFrameId = 0;
   const frames = new Map();
@@ -19,6 +19,7 @@ function makeHarness() {
     hidden: true,
     dataset: {},
     setAttribute() {},
+    removeAttribute() {},
     querySelector(selector) {
       if (selector === ".live-location-coords") return { set textContent(value) { coords.coordinates = value; } };
       if (selector === ".live-location-accuracy") return { set textContent(value) { coords.accuracy = value; } };
@@ -56,6 +57,11 @@ function makeHarness() {
   }
   const navigator = {
     geolocation: {
+      getCurrentPosition(success, error, options) {
+        callbacks.currentPositionSuccess = success;
+        callbacks.currentPositionError = error;
+        calls.currentPositionOptions = options;
+      },
       watchPosition(success, error, options) {
         callbacks.success = success;
         callbacks.error = error;
@@ -105,8 +111,11 @@ test("live GPS starts high-accuracy watch, updates marker/readout, and stops cle
   assert.equal(h.state.locationTracking, true);
   assert.equal(h.state.locationWatchId, 17);
   assert.equal(h.calls.watchOptions.enableHighAccuracy, true);
-  assert.equal(h.calls.watchOptions.maximumAge, 15000);
-  assert.equal(h.calls.watchOptions.timeout, 60000);
+  assert.equal(h.calls.currentPositionOptions.enableHighAccuracy, true);
+  assert.equal(h.calls.currentPositionOptions.maximumAge, 0);
+  assert.equal(h.calls.currentPositionOptions.timeout, 25000);
+  assert.equal(h.calls.watchOptions.maximumAge, 0);
+  assert.equal(h.calls.watchOptions.timeout, 45000);
   assert.equal(h.button.attrs["aria-pressed"], "true");
   assert.match(h.status.textContent, /WAITING FOR LIVE GPS FIX/);
 
@@ -195,7 +204,7 @@ test("temporary GPS timeouts and unavailable fixes keep the watch active", () =>
   h.callbacks.error({ code: 3 });
   assert.equal(h.state.locationTracking, true, "a timeout must not cancel the GPS watch");
   assert.deepEqual(h.calls.clearWatch, [], "temporary timeout must not clear the watch");
-  assert.match(h.status.textContent, /STILL SEARCHING FOR A FIX/);
+  assert.match(h.status.textContent, /KEEPING GPS WATCH ACTIVE/);
 
   h.callbacks.error({ code: 2 });
   assert.equal(h.state.locationTracking, true, "temporary position-unavailable errors must not cancel the GPS watch");

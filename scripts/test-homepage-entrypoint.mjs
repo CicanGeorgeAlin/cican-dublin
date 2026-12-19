@@ -17,8 +17,9 @@ test("public homepage resolves its map application through the preview base path
 });
 
 test("map application fetches the shared root data through the preview base path", () => {
-  assert.match(app, /const DATA_URL="\.\.\/data\/niah-registered-objects\.json"/);
-  assert.ok(fs.existsSync("data/niah-registered-objects.json"), "shared NIAH catalogue must exist");
+  assert.match(app, /const DATA_URL="\.\.\/data\/objects\.json"/);
+  assert.ok(fs.existsSync("data/objects.json"), "complete master archive catalogue must exist");
+  assert.ok(fs.existsSync("data/niah-registered-objects.json"), "NIAH registration subset must remain available for independent audit");
   assert.ok(fs.existsSync("data/sources.json"), "source catalogue must exist");
   assert.ok(fs.existsSync("data/visual-assets.json"), "visual inventory must exist");
 });

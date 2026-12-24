@@ -25,14 +25,21 @@ function encodePolyline6(points) {
   return output;
 }
 
-test("archive place details use CICAN walking navigation, not Google Maps handoff", () => {
+test("archive place details provide CICAN walking navigation and direct Google Maps directions", () => {
   assert.match(app, /WALK THERE WITH CICAN/);
-  assert.match(app, /requestWalkingNavigation\(id\)/);
-  assert.doesNotMatch(app, /google\.com\/maps\/dir\//);
+  assert.match(app, /requestWalkingNavigation\\(id\\)/);
+  assert.match(app, /google\\.com\\/maps\\/dir\\//);
+  assert.match(app, /OPEN DIRECTIONS · GOOGLE MAPS/);
   assert.match(html, /id="navigation-panel"/);
   assert.match(html, /id="locate-button"/);
-  assert.match(app, /const urlParams=new URLSearchParams\(location\.search\)/);
-  assert.match(app, /urlParams\.get\("destination"\)/);
+  assert.match(app, /const urlParams=new URLSearchParams\\(location\\.search\\)/);
+  assert.match(app, /urlParams\\.get\\("destination"\\)/);
+});
+test("map uses raster OpenStreetMap tiles and does not depend on the vector style",()=>{
+  assert.match(app,/cican-osm-raster/);
+  assert.match(app,/https:\\/\\/tile\\.openstreetmap\\.org\\/\\{z\\}\\/\\{x\\}\\/\\{y\\}\\.png/);
+  assert.doesNotMatch(app,/style:"https:\\/\\/tiles\\.openfreemap\\.org\\/styles\\/liberty"/);
+  assert.doesNotMatch(css,/filter:grayscale\\(1\\)/);
 });
 
 test("walking route requests use live GPS origin and archived destination with pedestrian costing", () => {

@@ -21,7 +21,7 @@ test("every archive object receives a Google Maps destination or search link",()
   for(const record of records){
     const url=new URL(context.buildUrl(record));
     assert.equal(url.origin,"https://www.google.com");
-    assert.equal(url.pathname,"/maps/"+(record.latitude!==null&&record.latitude!==""&&record.longitude!==null&&record.longitude!==""?"dir":"search")+"/");
+    assert.equal(url.pathname,"/maps/"+(context.validPoint(record)?"dir":"search")+"/");
     if(url.pathname.endsWith("/dir/")){
       directions++;
       assert.equal(url.searchParams.get("destination"),Number(record.latitude)+","+Number(record.longitude),record.id);

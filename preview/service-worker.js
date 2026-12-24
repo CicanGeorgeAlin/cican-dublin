@@ -1,4 +1,4 @@
-const CACHE="cican-dublin-app-v79";
+const CACHE="cican-dublin-app-v80";
 const CACHE_PREFIX="cican-dublin-app-";
 const SHELL=["./app.html","./app/app.css","./app/app.js","./manifest.webmanifest","./assets/favicon.svg"];
 const DATA_ASSETS=["../data/objects.json","../data/sources.json","../data/visual-assets.json"];

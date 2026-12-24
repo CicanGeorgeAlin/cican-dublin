@@ -63,7 +63,8 @@ test("CICAN map opens the requested archive record and starts native pedestrian 
   assert.ok(app.includes('VALHALLA_ROUTE_ENDPOINT="https://valhalla1.openstreetmap.de/route"'));
   assert.ok(app.includes('addSource("cican-navigation-route"'));
   assert.ok(app.includes("navigation-steps"));
-  assert.ok(app.includes("https://www.google.com/maps/dir/"));\n  assert.ok(app.includes("OPEN DIRECTIONS · GOOGLE MAPS"));
+  assert.ok(app.includes("https://www.google.com/maps/dir/"));
+  assert.ok(app.includes("OPEN DIRECTIONS · GOOGLE MAPS"));
 });
 
 test("navigation release cache versions are present", () => {

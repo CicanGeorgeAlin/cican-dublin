@@ -1,0 +1,33 @@
+name: Google Maps destination integrity
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "data/objects.json"
+      - "preview/app/app.js"
+      - "scripts/test-google-maps-links.mjs"
+      - ".github/workflows/google-maps-links.yml"
+  push:
+    branches: ["feature/google-maps-directions-every-poi"]
+    paths:
+      - "data/objects.json"
+      - "preview/app/app.js"
+      - "scripts/test-google-maps-links.mjs"
+      - ".github/workflows/google-maps-links.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  google-maps-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate JavaScript syntax
+        run: node --check preview/app/app.js
+      - name: Test Google Maps destination coverage across the complete master archive
+        run: node --test scripts/test-google-maps-links.mjs

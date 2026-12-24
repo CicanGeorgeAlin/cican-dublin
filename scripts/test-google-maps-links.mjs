@@ -15,7 +15,7 @@ test("every archive object receives a Google Maps destination or search link",()
   assert.ok(helper,"Google Maps URL builder must exist");
   const context={};
   vm.createContext(context);
-  vm.runInContext(validator+"\n"+helper+"\nglobalThis.buildUrl=googleMapsDestinationUrl;",context);
+  vm.runInContext(validator+"\n"+helper+"\nglobalThis.buildUrl=googleMapsDestinationUrl;globalThis.validPoint=isValidPoint;",context);
   assert.equal(records.length,7655);
   let directions=0,searches=0;
   for(const record of records){
